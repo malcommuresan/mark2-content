@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-10-future-you",
+ "language": "en",
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/aeuH8fy7AYj9u2PLqZ9z/R5sZGqUEX9mpOeLhbGBA/content.mp3?Expires=1796907600&KeyName=assets-cdn-key-1&Signature=CBsN_zDVMmcHwXcF5zUgAgrG7Wc=",
+ "lines": [
+  {"text": "Your brain thinks future you is a stranger.", "scene": "spotlight", "params": {"mood": "bad", "crowd": true}, "caption": {"pre": "Your brain thinks", "big": "FUTURE YOU", "post": "is a stranger.", "big_at": "future", "color": "red"}},
+  {"text": "Scientists scanned people's brains while they thought about themselves ten years from now.", "scene": "black"},
+  {"text": "The brain lit up... like they were thinking about someone else.", "scene": "black", "continue": true, "hot": ["else."]},
+  {"text": "That's why you push everything to tomorrow.", "scene": "couch_promise", "params": {"bubble": "I'LL DO IT TOMORROW..."}, "caption": {"pre": "That's why you push everything to", "big": "TOMORROW.", "big_at": "tomorrow", "color": "red"}},
+  {"text": "Tomorrow is someone else's problem.", "scene": "calendar_flip", "params": {"word": "TOMORROW"}, "caption": {"pre": "Tomorrow is", "big": "SOMEONE ELSE'S", "post": "problem.", "big_at": "someone", "color": "red"}},
+  {"text": "The gym. The project. The book. All dumped on a stranger.", "scene": "goal_list", "params": {"items": ["HIT THE GYM", "FINISH THE PROJECT", "READ THE BOOK", "SAVE MONEY", "WAKE UP EARLY", "LEARN A SKILL"]}, "caption": {"pre": "All dumped on", "big": "A STRANGER.", "big_at": "stranger", "color": "red"}},
+  {"text": "But that stranger... is you.", "scene": "neon_sign", "params": {"text": "YOU", "at_word": "you"}, "caption": {"pre": "But that stranger...", "big": "IS YOU.", "big_at": "is", "color": "red"}},
+  {"text": "So stop leaving your future self the mess.", "scene": "goal_list", "params": {"keep": 0, "keep_as": "1 MISSION · TODAY", "items": ["HIT THE GYM", "FINISH THE PROJECT", "READ THE BOOK", "SAVE MONEY", "WAKE UP EARLY", "LEARN A SKILL"]}, "caption": {"pre": "Stop leaving future you", "big": "THE MESS.", "big_at": "mess", "color": "cyan"}},
+  {"text": "Do one mission today.", "scene": "missions", "params": {"items": [["HIT THE GYM", "+20 XP"], ["READ 10 PAGES", "+10 XP"], ["1H ON THE PROJECT", "+40 XP"]]}, "caption": {"big": "ONE MISSION.", "post": "today.", "big_at": "one", "color": "cyan"}},
+  {"text": "Earn the XP.", "scene": "xp_gain", "params": {"items": [["HIT THE GYM", "+20 XP"], ["READ 10 PAGES", "+10 XP"], ["1H ON THE PROJECT", "+40 XP"]]}, "caption": {"pre": "Earn the", "big": "XP.", "big_at": "earn", "color": "orange"}},
+  {"text": "Level up.", "scene": "level_up", "caption": {"big": "LEVEL UP.", "big_at": "level", "color": "yellow"}},
+  {"text": "That's why I built... MARK II.", "scene": "phone_app", "caption": {"pre": "That's why I built", "big": "MARK II.", "big_at": "mark", "color": "cyan"}}
+ ],
+ "caption": "Your brain treats future you like a stranger. 🧠\n#selfimprovement #discipline #procrastination #psychology #levelup",
+ "cover": {"title": ["YOUR BRAIN THINKS", "FUTURE YOU IS", "A STRANGER"]}
+}
