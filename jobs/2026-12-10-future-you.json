@@ -1,6 +1,7 @@
 {
  "id": "2026-12-10-future-you",
  "language": "en",
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/aeuH8fy7AYj9u2PLqZ9z/R5sZGqUEX9mpOeLhbGBA/content.mp3?Expires=1796907600&KeyName=assets-cdn-key-1&Signature=CBsN_zDVMmcHwXcF5zUgAgrG7Wc=",
  "lines": [
   {"text": "Your brain thinks future you is a stranger.", "scene": "spotlight", "params": {"mood": "bad", "crowd": true}, "caption": {"pre": "Your brain thinks", "big": "FUTURE YOU", "post": "is a stranger.", "big_at": "future", "color": "red"}},

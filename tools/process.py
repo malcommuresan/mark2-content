@@ -11,7 +11,10 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'malcommuresan/mark2-content')
 def transcribe(audio, lang):
     from faster_whisper import WhisperModel
     model = WhisperModel('small.en' if lang == 'en' else 'small', device='cpu', compute_type='int8')
-    segs, _ = model.transcribe(audio, language=lang, word_timestamps=True, vad_filter=False, beam_size=5)
+    import numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', audio, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], capture_output=True, check=True).stdout
+    pcm = np.frombuffer(raw, np.int16).astype(np.float32) / 32768.0
+    segs, _ = model.transcribe(pcm, language=lang, word_timestamps=True, vad_filter=False, beam_size=5)
     words = []
     for s in segs:
         for w in (s.words or []):
@@ -20,7 +23,10 @@ def transcribe(audio, lang):
 
 def main():
     os.makedirs('status', exist_ok=True); os.makedirs('work', exist_ok=True)
-    todo = [p for p in sorted(glob.glob('jobs/*.json')) if not os.path.exists('status/' + os.path.basename(p))]
+    def done(p):
+        st = 'status/' + os.path.basename(p)
+        return os.path.exists(st) and json.load(open(st)).get('ok')
+    todo = [p for p in sorted(glob.glob('jobs/*.json')) if not done(p)]
     if not todo:
         print('nothing to render'); return
     for path in todo:
