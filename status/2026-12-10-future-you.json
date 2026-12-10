@@ -1,0 +1,5 @@
+{
+ "id": "2026-12-10-future-you",
+ "ok": false,
+ "error": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+}
