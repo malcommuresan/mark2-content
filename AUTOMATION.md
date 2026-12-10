@@ -8,7 +8,7 @@ Each daily run makes 2 new videos and schedules them in Metricool. Follow every 
 - Read this file, `engine/scenes.py` (PRESETS and their params) and the 3 most recent `jobs/*.json` (as format examples, and to avoid repeating topics).
 
 ## 1. Inspiration (free)
-- Monid: run `/free/tiktok/videos` (provider sft, body `{"handle": "...", "limit": 10}`, maxCost 0) on 2 of these handles (rotate by day): tothesummit1, humainement.smart, traitriche, whatopia4.
+- Monid: run `/free/tiktok/videos` (provider sft, body `{"handle": "...", "limit": 10}`, maxCost 0) on 2 of these handles (rotate by day): tothesummit1, humainement.smart, traitriche, whatopia4, cluberich.
 - Pick the 1–2 top-viewed videos and get `/free/tiktok/transcript` (body `{"url": "<video url>"}`) to study the mechanic: confrontational or counter-intuitive hook, a real study, story or number, a metaphor, 30–40 s.
 - NEVER copy or translate their scripts: only reuse the mechanic. Topics: discipline, procrastination, habits, dopamine, focus, self-image, consistency.
 - Check `jobs/` so no topic, study or metaphor is reused.
