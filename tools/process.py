@@ -35,6 +35,12 @@ def main():
         audio = f'work/{jid}.mp3'
         try:
             urllib.request.urlretrieve(job['audio_url'], audio)
+            m = job.get('music')
+            if m and not os.path.exists(m):
+                if not job.get('music_url'):
+                    raise RuntimeError(f'music file {m} missing and no music_url')
+                os.makedirs(os.path.dirname(m), exist_ok=True)
+                urllib.request.urlretrieve(job['music_url'], m)
             words = transcribe(audio, job.get('language', 'en'))
             json.dump(words, open(f'work/{jid}.words.json', 'w'))
             out, cover = f'work/{jid}.mp4', f'work/{jid}.jpg'

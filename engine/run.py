@@ -196,9 +196,21 @@ def main():
     p.stdin.close()
     if p.wait() != 0: raise SystemExit('encode failed')
     music = job.get('music')
-    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', a.audio, '-filter_complex',
-           f'[1:a]aresample=44100,aformat=channel_layouts=stereo,apad=whole_dur={total},loudnorm=I=-14:TP=-1.5:LRA=11[a]',
-           '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total}', a.out]
+    if music and os.path.exists(music):
+        # background bed: looped, pre-levelled well under the voice, ducked while the voice speaks
+        off = float(job.get('music_offset', 0)); g = float(job.get('music_gain_db', 0))
+        fo = max(total - 1.5, 0)
+        fc = (f'[1:a]aresample=44100,aformat=channel_layouts=stereo,apad=whole_dur={total},loudnorm=I=-16:TP=-2:LRA=11,asplit=2[v1][v2];'
+              f'[2:a]aresample=44100,aformat=channel_layouts=stereo,atrim=duration={total},asetpts=PTS-STARTPTS,'
+              f'loudnorm=I=-25:TP=-6:LRA=11,volume={g}dB,afade=t=in:d=0.3,afade=t=out:st={fo}:d=1.5[m0];'
+              f'[m0][v1]sidechaincompress=threshold=0.04:ratio=5:attack=20:release=300[m];'
+              f'[v2][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]')
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', a.audio, '-stream_loop', '-1', '-ss', f'{off}', '-i', music,
+               '-filter_complex', fc, '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total}', a.out]
+    else:
+        cmd = ['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-i', a.audio, '-filter_complex',
+               f'[1:a]aresample=44100,aformat=channel_layouts=stereo,apad=whole_dur={total},loudnorm=I=-14:TP=-1.5:LRA=11[a]',
+               '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-t', f'{total}', a.out]
     subprocess.run(cmd, check=True); os.remove(tmp)
     if a.cover:
         make_cover(job, spans, plan, total, a.cover)

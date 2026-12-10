@@ -1,0 +1,180 @@
+{
+ "id": "2026-12-10-couch-closer",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/9WYWtH81ngAefkJDHmpS/3i1kP0Ebm1ClS8z83HxF/content.mp3?Expires=1796911200&KeyName=assets-cdn-key-1&Signature=u_MaBnjQHTpHsckME7Tg1alh-XM=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not lazy. Your couch is just closer than your goals.",
+   "scene": "couch_promise",
+   "params": {
+    "bubble": "I'M NOT LAZY..."
+   },
+   "caption": {
+    "pre": "You're not lazy.",
+    "big": "YOUR COUCH IS CLOSER",
+    "post": "than your goals.",
+    "big_at": "couch",
+    "color": "red"
+   }
+  },
+  {
+   "text": "A Harvard psychologist proved it... with a guitar.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral"
+   },
+   "caption": {
+    "pre": "A Harvard psychologist proved it",
+    "big": "WITH A GUITAR.",
+    "big_at": "guitar",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "He wanted to practice every day. He quit after three days.",
+   "scene": "black",
+   "hot": [
+    "quit",
+    "three",
+    "days."
+   ]
+  },
+  {
+   "text": "Why? The guitar was in his closet. Twenty seconds away.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "20 SECONDS"
+   },
+   "caption": {
+    "pre": "In his closet.",
+    "big": "20 SECONDS",
+    "post": "away.",
+    "big_at": "twenty",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Twenty seconds. That's all it took to kill his discipline.",
+   "scene": "black",
+   "hot": [
+    "kill"
+   ]
+  },
+  {
+   "text": "So he put it on a stand, right next to his couch. He played twenty-one days straight.",
+   "scene": "day_streak",
+   "params": {
+    "days": 21
+   },
+   "caption": {
+    "pre": "Next to his couch:",
+    "big": "21 DAYS STRAIGHT.",
+    "big_at": "played",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Now look at your phone. Zero seconds away. Of course you scroll all day.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "SCROLLS",
+    "to": 200
+   },
+   "caption": {
+    "pre": "Your phone?",
+    "big": "0 SECONDS AWAY.",
+    "big_at": "zero",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, right in your pocket.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "PLAY GUITAR 15 MIN",
+      "+20 XP"
+     ],
+     [
+      "GYM BAG BY THE DOOR",
+      "+20 XP"
+     ],
+     [
+      "READ 10 PAGES",
+      "+10 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "So your goals are zero seconds away too.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "PLAY GUITAR 15 MIN",
+      "+20 XP"
+     ],
+     [
+      "GYM BAG BY THE DOOR",
+      "+20 XP"
+     ],
+     [
+      "READ 10 PAGES",
+      "+10 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "Your goals:",
+    "big": "0 SECONDS AWAY.",
+    "big_at": "zero",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Make it easy... or keep scrolling your life away.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "KEEP SCROLLING?"
+   },
+   "caption": {
+    "pre": "Make it easy...",
+    "big": "OR KEEP SCROLLING.",
+    "big_at": "keep",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "You're not lazy. Your couch is just closer than your goals. 🎸\n\n#habits #discipline #selfimprovement #productivity #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT LAZY.",
+   "YOUR COUCH IS",
+   "JUST CLOSER"
+  ]
+ }
+}

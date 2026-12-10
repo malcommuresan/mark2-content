@@ -1,0 +1,169 @@
+{
+ "id": "2026-12-10-brain-lies",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/l4gODae53klpANBwDnfW/BcZYXDaAs1ZnSmomNAAP/content.mp3?Expires=1796911200&KeyName=assets-cdn-key-1&Signature=GBpfsUAoS7Pc-Z_oPO0lqvVSGqg=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "Your brain is lying to you... every single night.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "Your brain is",
+    "big": "LYING TO YOU",
+    "post": "every single night.",
+    "big_at": "lying",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Scientists scanned people's brains while they pictured themselves ten years from now.",
+   "scene": "black"
+  },
+  {
+   "text": "The brain reacted... like they were looking at a total stranger.",
+   "scene": "black",
+   "continue": true,
+   "hot": [
+    "stranger."
+   ]
+  },
+  {
+   "text": "That's why you say tomorrow... and never mean it.",
+   "scene": "couch_promise",
+   "params": {
+    "bubble": "TOMORROW. I SWEAR."
+   },
+   "caption": {
+    "pre": "That's why you say",
+    "big": "TOMORROW.",
+    "post": "and never mean it.",
+    "big_at": "tomorrow",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You're not lazy. You're dumping your life on someone you don't even know.",
+   "scene": "goal_list",
+   "params": {
+    "items": [
+     "HIT THE GYM",
+     "BUILD THE BUSINESS",
+     "GET IN SHAPE",
+     "SAVE MONEY",
+     "WAKE UP EARLY",
+     "LEARN A SKILL"
+    ]
+   },
+   "caption": {
+    "pre": "You're not lazy. You're",
+    "big": "DUMPING YOUR LIFE",
+    "post": "on a stranger.",
+    "big_at": "dumping",
+    "color": "red"
+   }
+  },
+  {
+   "text": "The gym. The business. The body you keep promising. All on him.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "SOMEDAY"
+   },
+   "caption": {
+    "pre": "The gym. The business. The body.",
+    "big": "ALL ON HIM.",
+    "big_at": "all",
+    "color": "red"
+   }
+  },
+  {
+   "text": "And one day... you wake up as him.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "YOU",
+    "at_word": "wake",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "And one day...",
+    "big": "YOU WAKE UP AS HIM.",
+    "big_at": "wake",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Stop making future you pay for today's excuses.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "EXCUSES"
+   },
+   "caption": {
+    "pre": "Stop making future you",
+    "big": "PAY FOR YOUR EXCUSES.",
+    "big_at": "pay",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so today's you actually shows up.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "HIT THE GYM",
+      "+20 XP"
+     ],
+     [
+      "1H ON THE BUSINESS",
+      "+40 XP"
+     ],
+     [
+      "NO SUGAR TODAY",
+      "+15 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Every mission is XP. Every week, a new level.",
+   "scene": "level_up",
+   "caption": {
+    "pre": "Every mission is XP.",
+    "big": "LEVEL UP.",
+    "big_at": "week",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Your brain treats future you like a stranger. And it's costing you everything. 🧠\n\n#selfimprovement #discipline #procrastination #psychology #levelup",
+ "cover": {
+  "title": [
+   "YOUR BRAIN IS",
+   "LYING TO YOU",
+   "EVERY NIGHT"
+  ]
+ }
+}

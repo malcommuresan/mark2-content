@@ -15,7 +15,10 @@ Each daily run makes 2 new videos and schedules them in Metricool. Follow every 
 
 ## 2. Scripts (English)
 - Each script is 9–12 lines, ~75–95 words, 30–40 s once spoken.
-- Tone: aggressive, compelling, direct ("you"). Only cite studies that really exist; when unsure, use a story or metaphor instead.
+- Tone: PROVOCATIVE and aggressive. Call the viewer out ("You're not lazy. You're...", "Your brain is lying to you..."), challenge excuses, no soft motivation. Only cite studies that really exist; when unsure, use a story or metaphor instead.
+- HOOK (line 1, under 2.5 s, under 12 words): a confrontational or shocking claim aimed at the viewer that opens a loop. Line 2 teases the proof ("A Harvard psychologist proved it... with a guitar.") so viewers stay for the payoff. Then keep one open question alive until near the end, with a twist or punch every 3–4 s.
+- Every script includes ONE sentence explaining MARK II, placed just before the ending, for example: "MARK II turns your goals into daily missions, with XP and levels, so today's you actually shows up." (vary the wording, keep the idea: goals → daily missions → XP → levels).
+- Then one provocative closer ("Make it easy... or keep scrolling your life away."), then the final line.
 - The last line is always exactly: `That's why I built... MARK II.` (scene `phone_app`). Never say "link in bio" or any CTA; mention the app only in that last line.
 - Each line gets a `scene` from PRESETS (or `"black"` for a black screen with word-by-word subtitles; use `hot` for red words) and a `caption` {pre, big, post, big_at, color}. Use 1–2 black lines right after the hook.
 - Line 1 = hook. It must make sense with the sound off.
@@ -27,7 +30,7 @@ Each daily run makes 2 new videos and schedules them in Metricool. Follow every 
 - Budget: ~300 credits per video. Check `account_get_usage` first. If fewer than 700 credits are left, make only what fits and say so.
 
 ## 4. Render (GitHub Actions)
-- Write `jobs/<YYYY-MM-DD>-<slug>.json` with: id, language "en", rev 1, audio_url (preview_url), lines, caption (1 punchy line + emoji, a blank line, then 5 hashtags), cover.title (3 short rows, the last one is the payoff).
+- Write `jobs/<YYYY-MM-DD>-<slug>.json` with: id, language "en", rev 1, audio_url (preview_url), `"music": "assets/music/track.mp3"` and `"music_offset": 10.0` (ALWAYS: the user's own background track, the drop lands ~1.5 s in; never use another music), lines, caption (1 punchy line + emoji, a blank line, then 5 hashtags), cover.title (3 short rows, the last one is the payoff).
 - Smoke test before pushing: in `engine/`, call `scenes.PRESETS[scene](neon.Frame(), u, 3.0, params)` for each non-black line.
 - Push both jobs in one commit. The `render` workflow takes ~4–6 min.
 - Then `git pull` every minute until `status/<id>.json` exists (up to 20 min).
