@@ -79,7 +79,9 @@ def mfont(sz):
 
 def textscreen(t, page_spans, hot):
     im = Image.new('RGB', (W, H), (0, 0, 0)); d = ImageDraw.Draw(im)
-    f = mfont(92); x0, maxw, y = 72, 820, 250; lh = 103; x = x0
+    nchar = sum(len(tx) for _, tx in page_spans)
+    sz = 92 if nchar < 90 else (80 if nchar < 140 else 70)
+    f = mfont(sz); x0, maxw, y = 72, 900, 250; lh = int(sz * 1.12); x = x0
     for si, (span, text) in enumerate(page_spans):
         if si > 0: x = x0; y += lh  # each sentence on a new line
         raw = [w for w in re.sub(r'\[[^\]]*\]', ' ', text).split()]
@@ -210,7 +212,8 @@ def make_cover(job, spans, plan, total, path):
             t = min(P['end'] - .05, P['start'] + 1.2); break
     bg = Image.fromarray(render_frame(t or 1.0, job, spans, plan, total, captions=False)).convert('RGBA')
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
-    d.rectangle((0, 0, W, 900), fill=(0, 0, 0, 150))
+    for yy in range(0, 1000, 4):
+        d.rectangle((0, yy, W, yy + 4), fill=(0, 0, 0, int(170 * min(1, (1000 - yy) / 350))))
     title = job.get('cover', {}).get('title', ['', '', ''])
     f1 = ImageFont.truetype(neon.F_BLACK, 130); y = 330
     for i, row in enumerate(title):
