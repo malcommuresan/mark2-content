@@ -9,7 +9,8 @@ Each daily run makes 2 new videos and schedules them in Metricool. Follow every 
 
 ## 1. Inspiration (free)
 - Monid: run `/free/tiktok/videos` (provider sft, body `{"handle": "...", "limit": 10}`, maxCost 0) on 2 of these handles (rotate by day): tothesummit1, humainement.smart, traitriche, whatopia4, cluberich.
-- Pick the 1–2 top-viewed videos and get `/free/tiktok/transcript` (body `{"url": "<video url>"}`) to study the mechanic: confrontational or counter-intuitive hook, a real study, story or number, a metaphor, 30–40 s.
+- Pick the 1–2 top-viewed videos and get `/free/tiktok/transcript` (body `{"video": "<video url>"}`; 404 means the video has no speech, so pick another) to study the mechanic: confrontational or counter-intuitive hook, a real study, story or number, a metaphor, 30–40 s.
+- cluberich mechanic (11.9M, 340K and 294K views): a direct "bro" speech to the viewer, about 60–70 s, short punchy imperative lines ("Make the call. Start the business. Hit the gym."), "nobody's coming to save you", time running out, "one morning you wake up and 10 years are gone". Good for 1 of the 2 daily videos (a longer, rhythmic 'lock in' speech).
 - NEVER copy or translate their scripts: only reuse the mechanic. Topics: discipline, procrastination, habits, dopamine, focus, self-image, consistency.
 - Check `jobs/` so no topic, study or metaphor is reused.
 
