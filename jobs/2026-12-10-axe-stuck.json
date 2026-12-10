@@ -1,0 +1,204 @@
+{
+ "id": "2026-12-10-axe-stuck",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/pZkgDLzWjIxGh0SNcVaO/YARGzDHgla4G81j0dQMh/content.mp3?Expires=1796950800&KeyName=assets-cdn-key-1&Signature=CBo9if7T0DPdM-hdKo4Jz39CETA=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "When you throw an axe at a wooden target... it might get stuck.",
+   "scene": "axe3d",
+   "params": {
+    "hit_word": "target",
+    "hot": [
+     "axe",
+     "stuck"
+    ]
+   }
+  },
+  {
+   "text": "But where you don't wanna get stuck... is the same place you were last year.",
+   "scene": "black",
+   "hot": [
+    "stuck...",
+    "last",
+    "year."
+   ]
+  },
+  {
+   "text": "You said you'd get in shape.",
+   "scene": "axe_target",
+   "params": {
+    "hits": 0,
+    "at_word": "get"
+   },
+   "caption": {
+    "pre": "You said you'd...",
+    "big": "GET IN SHAPE.",
+    "big_at": "get",
+    "color": "white"
+   }
+  },
+  {
+   "text": "You said you'd quit.",
+   "scene": "axe_target",
+   "params": {
+    "hits": 1,
+    "at_word": "quit"
+   },
+   "caption": {
+    "pre": "You said you'd...",
+    "big": "QUIT.",
+    "big_at": "quit",
+    "color": "white"
+   }
+  },
+  {
+   "text": "You said you'd start.",
+   "scene": "axe_target",
+   "params": {
+    "hits": 2,
+    "at_word": "start"
+   },
+   "caption": {
+    "pre": "You said you'd...",
+    "big": "START.",
+    "big_at": "start",
+    "color": "white"
+   }
+  },
+  {
+   "text": "And every next year drives the blade deeper.",
+   "scene": "stump",
+   "params": {
+    "at_word": "drives",
+    "hits": 3
+   },
+   "caption": {
+    "pre": "Every \"next year\" drives the blade",
+    "big": "DEEPER.",
+    "big_at": "deeper",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Researchers tracked New Year's resolutions.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 19,
+    "at_word": "only",
+    "source": "NORCROSS & VANGARELLI, 1988 · 19% KEPT THEM AFTER 2 YEARS"
+   },
+   "caption": {
+    "big": "NEW YEAR'S RESOLUTIONS",
+    "big_at": "new",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Two years later... only nineteen percent kept them.",
+   "scene": "crowd_pct",
+   "continue": true,
+   "caption": {
+    "pre": "2 years later...",
+    "big": "ONLY 19%",
+    "big_at": "only",
+    "color": "red"
+   }
+  },
+  {
+   "text": "It never feels like failure. Just another month...",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "NEXT MONTH"
+   },
+   "caption": {
+    "pre": "It never feels like failure.",
+    "big": "JUST ANOTHER MONTH",
+    "big_at": "just",
+    "color": "red"
+   }
+  },
+  {
+   "text": "until it's another year. Every year looks the same...",
+   "scene": "year_targets",
+   "caption": {
+    "pre": "Every year looks",
+    "big": "THE SAME.",
+    "big_at": "same",
+    "color": "red"
+   }
+  },
+  {
+   "text": "because you keep throwing at the same target, the same way.",
+   "scene": "axe_target",
+   "params": {
+    "hits": 3,
+    "at_word": "target",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Because you keep throwing at",
+    "big": "THE SAME TARGET.",
+    "big_at": "same",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every day actually moves you.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "HIT THE GYM",
+      "+20 XP"
+     ],
+     [
+      "1H ON THE BUSINESS",
+      "+40 XP"
+     ],
+     [
+      "NO SCROLL BEFORE 10AM",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Stop throwing at last year. Start leveling up.",
+   "scene": "level_up",
+   "caption": {
+    "pre": "Stop throwing at last year.",
+    "big": "LEVEL UP.",
+    "big_at": "leveling",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Same target. Same place. Every single year. 🪓\n\n#newyear #resolutions #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "STUCK IN THE",
+   "SAME PLACE AS",
+   "LAST YEAR"
+  ]
+ }
+}
