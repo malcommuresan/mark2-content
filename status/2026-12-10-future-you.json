@@ -1,5 +1,9 @@
 {
  "id": "2026-12-10-future-you",
- "ok": false,
- "error": "TypeError(\"open() got an unexpected keyword argument 'metadata_errors'\")"
+ "ok": true,
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-10-future-you/2026-12-10-future-you.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-10-future-you/2026-12-10-future-you.jpg",
+ "caption": "Your brain treats future you like a stranger. \ud83e\udde0\n#selfimprovement #discipline #procrastination #psychology #levelup",
+ "publish_at": null,
+ "published": false
 }
