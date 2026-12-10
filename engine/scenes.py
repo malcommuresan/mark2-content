@@ -438,7 +438,136 @@ def text_badge(fr, u, d, p):
     draw_fig(fr.dl, pose_stand(p.get('pose', 'down')), CX, GY, YEL)
     if p.get('text'): badge(fr.dl, CX, GY + 75, p['text'], c, eo((u - .2) / .2), fs=36)
 
+
+# ---------- axe / target series ----------
+def axe2d(d, x, y, ang, s=1.0, a=255, head_only=False):
+    """axe with the blade edge at (x, y); ang = direction the blade points (radians, screen coords)."""
+    ca, sa = math.cos(ang), math.sin(ang)
+    P = lambda u, v: (x + (u * ca - v * sa) * s, y + (u * sa + v * ca) * s)
+    # handle runs from the head backwards/down: perpendicular to the blade direction
+    if not head_only:
+        line(d, [P(-40, 0), P(-40, 175)], (214, 160, 98), 13 * s, a)
+    head = [P(-62, -12), P(-30, -12), P(-12, -30), P(0, -34), P(4, 0), P(0, 34), P(-12, 30), P(-30, 12), P(-62, 12)]
+    d.polygon(head, fill=(70, 76, 88, a), outline=(225, 232, 244, a))
+    line(d, [P(0, -34), P(4, 0), P(0, 34)], (245, 248, 255), 5 * s, a)
+
+def target2d(d, x, y, r, a=255, legs=True):
+    if legs:
+        for dx, ex in ((-.55, -.95), (.55, .95)):
+            line(d, [(x + dx * r, y + .55 * r), (x + ex * r, GY)], (150, 104, 60), 12, a)
+    d.ellipse((x - r, y - r, x + r, y + r), fill=(18, 12, 8, a), outline=(214, 160, 98, a), width=10)
+    for k, c in ((.84, WHT), (.66, RED), (.48, WHT), (.30, RED), (.13, YEL)):
+        rr = r * k
+        d.ellipse((x - rr, y - rr, x + rr, y + rr), outline=c + (a,), width=9 if c != YEL else 0, fill=(c + (a,)) if c == YEL else None)
+
+AXE_SPOTS = [(-.06, .02, 2.55), (.1, -.07, 2.7), (.02, .12, 2.45), (-.12, -.1, 2.8), (.14, .1, 2.5)]
+def axe_target(fr, u, d, p):
+    """Stick figure throwing axes at a target: `hits` axes already stuck, `throw` adds one landing at `at`."""
+    mood(fr, p, 'neutral')
+    dd = fr.dl
+    fx, tx, ty, tr = CX - 300, CX + 220, GY - 330, 150
+    target2d(dd, tx, ty, tr)
+    hits = int(p.get('hits', 0)); at = p.get('at', .45)
+    throw = p.get('throw', True)
+    n = hits + (1 if throw and u >= at else 0)
+    for i in range(min(n, len(AXE_SPOTS))):
+        ox, oy, ang = AXE_SPOTS[i]
+        jolt = 0
+        if throw and i == n - 1 and u >= at: jolt = math.sin((u - at) * 45) * 10 * math.exp(-(u - at) * 7)
+        axe2d(dd, tx + ox * tr, ty + oy * tr, .35 + (ang - 2.6) * .5 + jolt * .02, 1.0)
+    # thrower
+    t0 = at - .4
+    if throw and t0 <= u < at:
+        k = (u - t0) / .4
+        sx, sy = fx + 60, GY - 380
+        ex, ey = tx - tr * .1, ty
+        x = sx + (ex - sx) * k; y = sy + (ey - sy) * k - 160 * math.sin(math.pi * k)
+        axe2d(dd, x, y, k * 2 * math.pi * 1.25 + .35, .95)
+        draw_fig(dd, pose_stand('point'), fx, GY, YEL)
+    elif throw and u < t0:
+        P = pose_stand('up'); P['re'] = (30, -330); P['rh'] = (10, -400)
+        draw_fig(dd, P, fx, GY, YEL)
+        axe2d(dd, fx + 10, GY - 430, -.6, .9)
+    else:
+        draw_fig(dd, pose_stand('point' if throw else 'down'), fx, GY, YEL)
+    if n > 0 and throw and 0 <= u - at < .15:
+        k = 1 - (u - at) / .15
+        for i in range(10):
+            a = i / 10 * 2 * math.pi
+            line(dd, [(tx + math.cos(a) * 40, ty + math.sin(a) * 40), (tx + math.cos(a) * (60 + 90 * (1 - k)), ty + math.sin(a) * (60 + 90 * (1 - k)))], YEL, 6, int(255 * k))
+
+def stump(fr, u, d, p):
+    """An axe in a stump; every impact drives the blade deeper (impacts at `at` + every .45 s)."""
+    fr.tint = RED; fr.tint_k = .45; fr.floor_c = RED; fr.floor_k = .5
+    dd = fr.dl
+    x0, x1, top = CX - 190, CX + 190, GY - 330
+    at = p.get('at', .3); hits = int(p.get('hits', 3))
+    k = 0.0; jolt = 0
+    for i in range(hits):
+        ti = at + i * .45
+        if u >= ti:
+            k += eo((u - ti) / .08) / hits
+            if u - ti < .2: jolt = math.sin((u - ti) * 60) * 8 * (1 - (u - ti) / .2)
+    depth = 20 + 80 * k
+    # stump body
+    dd.rectangle((x0, top, x1, GY), fill=(48, 30, 16, 255))
+    line(dd, [(x0, top), (x0, GY)], (214, 160, 98), 9); line(dd, [(x1, top), (x1, GY)], (214, 160, 98), 9)
+    for i in range(1, 5):
+        xx = x0 + (x1 - x0) * i / 5
+        line(dd, [(xx, top + 40), (xx + (8 if i % 2 else -6), GY - 10)], (120, 80, 44), 4, 200)
+    dd.ellipse((x0, top - 55, x1, top + 55), fill=(170, 118, 66, 255), outline=(230, 176, 110, 255), width=8)
+    for rr in (.75, .5, .25):
+        dd.ellipse((CX - 190 * rr, top - 55 * rr, CX + 190 * rr, top + 55 * rr), outline=(120, 80, 44, 255), width=4)
+    # cracks grow with depth
+    for i, (ang, ln) in enumerate(((-.2, 1.0), (3.4, .8), (1.3, .6))):
+        L = 40 + 120 * k * ln
+        line(dd, [(CX, top), (CX + math.cos(ang) * L, top + math.sin(ang) * L * .3 + (60 * k if i == 2 else 0))], (30, 16, 8), 5, 255)
+    # axe: blade pointing down into the wood, handle sticking out to the left
+    axe2d(dd, CX + jolt, top + depth, math.pi / 2, 1.25, head_only=False)
+    if jolt:
+        for i in range(8):
+            a = math.pi + i / 7 * math.pi
+            line(dd, [(CX + math.cos(a) * 60, top + math.sin(a) * 30), (CX + math.cos(a) * 140, top + math.sin(a) * 80)], RED, 6, 200)
+
+def crowd_pct(fr, u, d, p):
+    """A 10x10 crowd; at `at` everyone but `pct` % fades out."""
+    fr.floor_k = 0
+    dd = fr.dl
+    pct = int(p.get('pct', 19)); at = p.get('at', d * .6)
+    import random
+    rnd = random.Random(19); keep = set(rnd.sample(range(100), pct))
+    k = eo((u - at) / .5)
+    for i in range(100):
+        r, c = divmod(i, 10)
+        x = CX - 4.5 * 92 + c * 92; y = 780 + r * 100
+        ap = eo((u - (r * .04 + c * .01)) / .25)
+        if ap <= 0: continue
+        if i in keep:
+            col = YEL; a = 255 * ap
+        else:
+            col = mix(WHT, (70, 74, 84), k); a = 255 * ap * (1 - .65 * k)
+        draw_fig(dd, pose_stand('up' if (i in keep and k > .5) else 'down'), x, y + 80 - (abs(math.sin(u * 6 + i)) * 10 * k if i in keep else 0), col, s=.22, w=10, a=int(a), head_r=34)
+    src = p.get('source')
+    if src: text_c(fr.dt, (CX, 1830), src, font(MONO, 24), (150, 156, 168), 255 * eo((u - at) / .4))
+
+def year_targets(fr, u, d, p):
+    """One target per year, each with the axe stuck in the very same spot."""
+    fr.floor_k = .3
+    dd = fr.dl
+    years = p.get('years', ['2023', '2024', '2025', '2026'])
+    pos = [(CX - 190, 880), (CX + 190, 880), (CX - 190, 1260), (CX + 190, 1260)]
+    for i, yr in enumerate(years[:4]):
+        a = eo((u - .15 - i * .28) / .2)
+        if a <= 0: continue
+        x, y = pos[i]; sc = 1 + .2 * (1 - eo((u - .15 - i * .28) / .25))
+        target2d(dd, x, y, 120 * sc, int(255 * a), legs=False)
+        axe2d(dd, x + 6, y + 4, .35, .7 * sc, int(255 * a))
+        text_c(dd, (x, y + 175), yr, font(F_BLACK, 56), WHT if i < 3 else RED, 255 * a)
+
 PRESETS = {f.__name__: f for f in [spotlight, neon_sign, dreamer, couch_promise, calendar_flip, screen_time, standing_still,
                                    flame_dies, system_blocks, game_hud, missions, xp_gain, level_up, stairs, goal_list,
                                    domino_hesitate, domino_push, domino_cascade, ring_shot, ring_break, strike_objects,
-                                   day_streak, phone_app, text_badge]}
+                                   day_streak, phone_app, text_badge, axe_target, stump, crowd_pct, year_targets]}
+
+from axe3d import axe3d
+RAW = {'axe3d': axe3d}

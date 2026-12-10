@@ -144,8 +144,22 @@ def render_frame(t, job, spans, plan, total, captions=True):
             if spans[li]['start'] - .15 <= t or not page: page.append((spans[li], lines[li]['text']))
         hot = set(norm(w) for li in P['lines'] for w in lines[li].get('hot', []))
         return textscreen(t, page, hot)
-    fr = Frame(); u = t - P['start']; d = P['end'] - P['start']
+    u = t - P['start']; d = P['end'] - P['start']
     params = dict(L0.get('params', {}))
+    if L0.get('scene') in scenes.RAW:
+        for key in list(params):
+            if key.endswith('_word'):
+                params[key[:-5]] = word_time(spans[P['lines'][0]], params[key], P['start'] + d * .5) - P['start']
+        words = []
+        for li in P['lines']:
+            raw = re.sub(r'\[[^\]]*\]', ' ', lines[li]['text']).split()
+            toks = spans[li]['tok']
+            for wi, w in enumerate(raw):
+                words.append((toks[min(wi, len(toks) - 1)][1] - P['start'] if toks else 0, w))
+        img = scenes.RAW[L0['scene']](u, d, params, words, captions)
+        if t > total - .6: img = (img * max(0, (total - t) / .6)).astype(np.uint8)
+        return img
+    fr = Frame()
     # times given as a word ("at_word") become seconds into the scene
     for key in list(params):
         if key.endswith('_word'):
