@@ -1,0 +1,21 @@
+{
+ "id": "2026-12-10-twenty-seconds",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/UOrNeu4BLMvR5YOnXqFB/Whrr7rdy3GkKl5nHvZCh/content.mp3?Expires=1796911200&KeyName=assets-cdn-key-1&Signature=L_dtt-O3eff6Izl9TLtxKVinu2A=",
+ "lines": [
+  {"text": "A Harvard researcher wanted to learn guitar.", "scene": "spotlight", "params": {"mood": "neutral"}, "caption": {"pre": "A Harvard researcher wanted to", "big": "LEARN GUITAR.", "big_at": "learn", "color": "yellow"}},
+  {"text": "He quit after three days... because the guitar was in his closet.", "scene": "black", "hot": ["closet."]},
+  {"text": "Twenty seconds away. That was enough to kill the habit.", "scene": "text_badge", "params": {"mood": "bad", "text": "20 SECONDS"}, "caption": {"pre": "Just", "big": "20 SECONDS", "post": "away.", "big_at": "twenty", "color": "red"}},
+  {"text": "So he put it on a stand, right next to his couch.", "scene": "text_badge", "params": {"mood": "good", "text": "0 SECONDS AWAY"}, "caption": {"pre": "So he put it", "big": "NEXT TO HIS COUCH.", "big_at": "next", "color": "cyan"}},
+  {"text": "He played twenty-one days in a row.", "scene": "day_streak", "params": {"days": 21}, "caption": {"big": "21 DAYS", "post": "in a row.", "big_at": "twenty-one", "color": "yellow"}},
+  {"text": "That's the twenty-second rule.", "scene": "spotlight", "params": {"mood": "good"}, "caption": {"pre": "That's the", "big": "20-SECOND RULE.", "big_at": "twenty-second", "color": "yellow"}},
+  {"text": "Make good habits twenty seconds easier.", "scene": "missions", "params": {"items": [["GUITAR ON A STAND", "+20 XP"], ["GYM BAG BY THE DOOR", "+20 XP"], ["BOOK ON THE PILLOW", "+10 XP"]]}, "caption": {"pre": "Make good habits", "big": "EASIER.", "big_at": "easier", "color": "cyan"}},
+  {"text": "Make bad ones twenty seconds harder.", "scene": "text_badge", "params": {"mood": "bad", "text": "+20 SECONDS"}, "caption": {"pre": "Make bad ones", "big": "HARDER.", "big_at": "harder", "color": "red"}},
+  {"text": "Your phone? It's zero seconds away.", "scene": "standing_still", "params": {"counter": "SCROLLS", "to": 200}, "caption": {"pre": "Your phone?", "big": "0 SECONDS", "post": "away.", "big_at": "zero", "color": "red"}},
+  {"text": "So make your missions impossible to miss.", "scene": "missions", "params": {"check": true, "items": [["GUITAR ON A STAND", "+20 XP"], ["GYM BAG BY THE DOOR", "+20 XP"], ["BOOK ON THE PILLOW", "+10 XP"]]}, "caption": {"big": "IMPOSSIBLE TO MISS.", "big_at": "impossible", "color": "cyan"}},
+  {"text": "That's why I built... MARK II.", "scene": "phone_app", "caption": {"pre": "That's why I built", "big": "MARK II.", "big_at": "mark", "color": "cyan"}}
+ ],
+ "caption": "20 seconds decided if he'd keep the habit. 🎸\n#habits #discipline #selfimprovement #productivity #levelup",
+ "cover": {"title": ["WHY HE QUIT", "AFTER 3 DAYS:", "20 SECONDS"]}
+}
