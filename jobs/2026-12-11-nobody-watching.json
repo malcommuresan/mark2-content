@@ -1,0 +1,171 @@
+{
+ "id": "2026-12-11-nobody-watching",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/LFBtFLpW2CPKtNKwUssw/wv4GxuYzhiWRJQ6DJOEa/content.mp3?Expires=1796986800&KeyName=assets-cdn-key-1&Signature=Zb_MtpTptpYvYR3YiYXTsTsUTa0=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not scared of failing. You're scared of being watched.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "You're not scared of failing.",
+    "big": "YOU'RE SCARED OF BEING WATCHED.",
+    "big_at": "scared",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Cornell researchers proved nobody's looking... with one embarrassing T-shirt.",
+   "scene": "black",
+   "hot": [
+    "nobody's",
+    "t-shirt."
+   ]
+  },
+  {
+   "text": "Students walked into a room of strangers wearing a cringe pop-star shirt.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "down",
+    "text": "CRINGE SHIRT"
+   },
+   "caption": {
+    "pre": "Into a room of strangers, wearing",
+    "big": "A CRINGE SHIRT.",
+    "big_at": "cringe",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "They guessed half the room noticed.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "They guessed",
+    "big": "50% NOTICED.",
+    "big_at": "half",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "The real number? Less than one in four.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 23,
+    "at": 1.0,
+    "source": "GILOVICH, MEDVEC & SAVITSKY, 2000 · ~23% NOTICED THE SHIRT"
+   },
+   "caption": {
+    "pre": "The real number?",
+    "big": "LESS THAN 1 IN 4.",
+    "big_at": "less",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Everyone else was busy worrying about themselves.",
+   "scene": "black",
+   "hot": [
+    "themselves."
+   ]
+  },
+  {
+   "text": "That gym you're too shy to walk into? Nobody's watching.",
+   "scene": "strike_objects",
+   "params": {
+    "good": "gym",
+    "bad": "sofa"
+   },
+   "caption": {
+    "pre": "That gym you're too shy for?",
+    "big": "NOBODY'S WATCHING.",
+    "big_at": "nobody's",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "You're living small... for an empty room.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "SMALL",
+    "at_word": "small",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're living small for",
+    "big": "AN EMPTY ROOM.",
+    "big_at": "empty",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you play for yourself, not the crowd.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "WALK INTO THE GYM",
+      "+20 XP"
+     ],
+     [
+      "POST THE VIDEO",
+      "+30 XP"
+     ],
+     [
+      "PITCH ONE CLIENT",
+      "+40 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "So what's your excuse now?",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "NO AUDIENCE"
+   },
+   "caption": {
+    "pre": "So what's",
+    "big": "YOUR EXCUSE NOW?",
+    "big_at": "excuse",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "You're not scared of failing. You're scared of a crowd that isn't even looking. 👀\n\n#selfimprovement #confidence #mindset #psychology #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT SCARED",
+   "OF FAILING.",
+   "NOBODY'S WATCHING"
+  ]
+ }
+}

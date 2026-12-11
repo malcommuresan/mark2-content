@@ -1,0 +1,174 @@
+{
+ "id": "2026-12-11-no-time",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/ZdVhWmXFnDRVnIG1r8mb/Uc48H3VbKEMo9xauYuZC/content.mp3?Expires=1796986800&KeyName=assets-cdn-key-1&Signature=CNXA5m9PkUJLEGUMD8xKFcxFBcE=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You don't lack time. You lack the guts to use it.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "NO TIME",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You don't lack time. You lack",
+    "big": "THE GUTS TO USE IT.",
+    "big_at": "guts",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Check your screen time. Right now. I'll wait.",
+   "scene": "black",
+   "hot": [
+    "screen",
+    "time.",
+    "now."
+   ]
+  },
+  {
+   "text": "Five hours a day. That's seventy-six days a year... watching other people live.",
+   "scene": "screen_time",
+   "params": {
+    "minutes": 300
+   },
+   "caption": {
+    "pre": "5 hours a day =",
+    "big": "76 DAYS A YEAR.",
+    "post": "watching other people live.",
+    "big_at": "days",
+    "color": "red"
+   }
+  },
+  {
+   "text": "And you're too busy to train?",
+   "scene": "strike_objects",
+   "params": {
+    "good": "gym",
+    "bad": "phone"
+   },
+   "caption": {
+    "pre": "And you're",
+    "big": "TOO BUSY TO TRAIN?",
+    "big_at": "busy",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Too busy to read? Too busy to build the thing you won't shut up about?",
+   "scene": "goal_list",
+   "params": {
+    "items": [
+     "TRAIN",
+     "READ",
+     "BUILD THE BUSINESS",
+     "LEARN THE SKILL",
+     "WRITE THE BOOK",
+     "SAVE MONEY"
+    ]
+   },
+   "caption": {
+    "pre": "Too busy to read? Too busy to",
+    "big": "BUILD?",
+    "big_at": "build",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Nobody is going to hand you a free afternoon. Ever.",
+   "scene": "black",
+   "hot": [
+    "nobody",
+    "ever."
+   ]
+  },
+  {
+   "text": "One day you look up... and ten years got scrolled away.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "SCROLLED"
+   },
+   "caption": {
+    "pre": "One day you look up...",
+    "big": "10 YEARS. SCROLLED.",
+    "big_at": "years",
+    "color": "red"
+   }
+  },
+  {
+   "text": "So put the phone down. Lace the shoes. Open the laptop. Write the first page.",
+   "scene": "domino_push",
+   "params": {
+    "at": 0.8
+   },
+   "caption": {
+    "pre": "Phone down. Shoes on.",
+    "big": "FIRST PAGE.",
+    "big_at": "write",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so your hours finally go somewhere.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "1H PHONE-FREE",
+      "+20 XP"
+     ],
+     [
+      "RUN 3 KM",
+      "+20 XP"
+     ],
+     [
+      "WRITE 1 PAGE",
+      "+40 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Take your hours back... or keep donating them to strangers.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "HOURS LOST",
+    "to": 1825
+   },
+   "caption": {
+    "pre": "Take your hours back...",
+    "big": "OR KEEP DONATING THEM.",
+    "big_at": "donating",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "You're not busy. Your screen time says otherwise. ⏳\n\n#discipline #screentime #productivity #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU DON'T",
+   "LACK TIME.",
+   "YOU LACK GUTS"
+  ]
+ }
+}
