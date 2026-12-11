@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-11-comeback",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/4uOkAWK1kznL0NfN32C9/hzFFH8CDtIyW98vVU4lF/content.mp3?Expires=1796997600&KeyName=assets-cdn-key-1&Signature=NdADItKVwWgIR1Ggo2Cv_dd_A-E=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "Your comeback has to be so fucking brutal they won't recognize you.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "good",
+    "pose": "up"
+   },
+   "caption": {
+    "pre": "Your comeback has to be",
+    "big": "SO FUCKING BRUTAL",
+    "post": "they won't recognize you.",
+    "big_at": "fucking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Enough. You've burned enough years warming up.",
+   "scene": "black",
+   "hot": [
+    "burned",
+    "years"
+   ]
+  },
+  {
+   "text": "Meanwhile, people with half your talent... lapped you.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "People with half your talent",
+    "big": "LAPPED YOU.",
+    "big_at": "lapped",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Not because they were better. Because they showed up.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "THEY SHOWED UP"
+   },
+   "caption": {
+    "pre": "Not better. They just",
+    "big": "SHOWED UP.",
+    "big_at": "showed",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "You can't fix the last five years. But you own the next six months.",
+   "scene": "day_streak",
+   "params": {
+    "days": 180
+   },
+   "caption": {
+    "pre": "You own",
+    "big": "THE NEXT 6 MONTHS.",
+    "big_at": "own",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Go dark. Train like it's personal. Work like rent is due tomorrow.",
+   "scene": "system_blocks",
+   "caption": {
+    "pre": "Train like it's personal.",
+    "big": "GO DARK.",
+    "big_at": "dark",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Stop posting the plan. Let the results do the talking.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "RESULTS",
+    "mood": "good"
+   },
+   "caption": {
+    "pre": "Stop posting the plan.",
+    "big": "LET RESULTS TALK.",
+    "big_at": "results",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so the comeback happens one day at a time.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "TRAIN 45 MIN",
+      "+20 XP"
+     ],
+     [
+      "2H DEEP WORK",
+      "+40 XP"
+     ],
+     [
+      "NO POSTING, JUST DOING",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Make this year so fucking good... the bad ones become your origin story.",
+   "scene": "level_up",
+   "params": {
+    "from": "00",
+    "to": "01"
+   },
+   "caption": {
+    "pre": "Make this year so fucking good...",
+    "big": "YOUR ORIGIN STORY.",
+    "big_at": "origin",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Make the comeback so loud the bad years turn into your origin story. 🔥\n\n#comeback #discipline #selfimprovement #lockin #levelup",
+ "cover": {
+  "title": [
+   "THE COMEBACK",
+   "HAS TO BE",
+   "FUCKING BRUTAL"
+  ]
+ }
+}
