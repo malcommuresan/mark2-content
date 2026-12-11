@@ -1,6 +1,6 @@
-# Daily run: 2 MARK II videos
+# Daily run: 3 MARK II videos
 
-Each daily run makes 2 new videos and schedules them in Metricool. Follow every step; don't ask the user anything (nobody is watching). If a step fails, retry once, then finish what you can and report clearly.
+Each daily run makes 3 new videos (2 regular ones + 1 "F-bomb lock-in" speech, see 2b) and schedules them in Metricool. Follow every step; don't ask the user anything (nobody is watching). If a step fails, retry once, then finish what you can and report clearly.
 
 ## 0. Setup
 - add_repo malcommuresan/mark2-content with access "push", clone it, work inside it.
@@ -24,11 +24,18 @@ Each daily run makes 2 new videos and schedules them in Metricool. Follow every 
 - Each line gets a `scene` from PRESETS (or `"black"` for a black screen with word-by-word subtitles; use `hot` for red words) and a `caption` {pre, big, post, big_at, color}. Use 1–2 black lines right after the hook.
 - Line 1 = hook. It must make sense with the sound off.
 
+## 2b. Video 3: the "F-bomb lock-in" speech (English)
+- Pick one top-viewed direct "you" speech from the Monid results of step 1 (comeback, wasted time, people passing you, discipline) and get its transcript. Reuse ONLY its structure (the order of its beats) and its energy. Every sentence must be newly written: never copy or translate its lines or its payoff line.
+- Example of the target (2026-12-11-comeback): "Your comeback has to be so fucking brutal they won't recognize you. Enough. You've burned enough years warming up. Meanwhile, people with half your talent... lapped you. [...] Make this year so fucking good... the bad ones become your origin story."
+- Exactly 2 "fucking": one in the hook (line 1), one in the closer just before the final line. No other swearing, and never aimed at a group of people. Write "FUCKING" uncensored in captions/cover only where the voice says it.
+- 9–11 lines, ~95–110 words, ~40–45 s, short imperative lines. Same rules as step 2 otherwise: hook under 12 words, 1 black line after the hook, ONE MARK II sentence (goals → daily missions → XP → levels) just before the closer, last line exactly `That's why I built... MARK II.` (scene `phone_app`), no CTA.
+- Voice tag `[intense]`. Job id `<YYYY-MM-DD>-<slug>`, pushed in the same commit as videos 1 and 2.
+
 ## 3. Voice (ElevenLabs MCP)
 - `creative_generate_speech`: model `eleven_v4`, voice_id `QAmlwgbPtjxpk7u98Qs9` (Adam - Compelling), generations_count 1, flow_id `vqtDh9bXAbi8HG8zlhdx`.
 - Text = the lines joined with spaces, starting with an audio tag like `[serious]` or `[intense]`; add `[pause]` or `...` for drama.
 - Exactly ONE generation per script, never a retry call (it costs credits again). Then call `creative_get_generations` to get the `preview_url`. It expires after ~2 h, so render right away.
-- Budget: ~300 credits per video. Check `account_get_usage` first. If fewer than 700 credits are left, make only what fits and say so.
+- Budget: ~300–350 credits per video. Check `account_get_usage` first. If fewer than 1 100 credits are left, make only what fits (videos 1 and 2 first) and say so.
 
 ## 4. Render (GitHub Actions)
 - Write `jobs/<YYYY-MM-DD>-<slug>.json` with: id, language "en", rev 1, audio_url (preview_url), `"music": "assets/music/track.mp3"` and `"music_offset": 10.0` (ALWAYS: the user's own background track, the drop lands ~1.5 s in; never use another music), lines, caption (1 punchy line + emoji, a blank line, then 5 hashtags), cover.title (3 short rows, the last one is the payoff).
@@ -38,7 +45,7 @@ Each daily run makes 2 new videos and schedules them in Metricool. Follow every 
   - If `ok` is false: read the error, fix the job or the engine, bump `rev` and push again.
 
 ## 5. Schedule (Metricool MCP)
-`createScheduledPost` with blogId `8735876`. Video 1 goes at 12:30, video 2 at 18:30 (Europe/Paris, same day). `info` (JSON string):
+`createScheduledPost` with blogId `8735876`. Video 1 goes at 12:30, video 2 at 18:30, video 3 at 21:00 (Europe/Paris, same day). First check `getScheduledPosts` for the day: if a slot is already taken (e.g. 21:00 on 2026-12-12 holds the comeback video), skip making the video for that slot and say so. `info` (JSON string):
 ```
 {"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
  "media": ["<video_url>"], "videoThumbnailUrl": "<cover_url>", "mediaAltText": [], "shortener": false,
@@ -55,4 +62,4 @@ Each daily run makes 2 new videos and schedules them in Metricool. Follow every 
 
 ## 6. Finish
 - In `status/<id>.json`, set `"published": true`, add the Metricool post id, then commit.
-- Final message (in French, short): the 2 titles, their times, credits left.
+- Final message (in French, short): the titles, their times, credits left.
