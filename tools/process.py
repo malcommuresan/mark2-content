@@ -46,7 +46,10 @@ def main():
             out, cover = f'work/{jid}.mp4', f'work/{jid}.jpg'
             subprocess.run([sys.executable, 'engine/run.py', path, '--audio', audio, '--words', f'work/{jid}.words.json',
                             '--out', out, '--cover', cover], check=True)
-            subprocess.run(['gh', 'release', 'create', jid, out, cover, '--title', jid, '--notes', job.get('caption', '')], check=True)
+            if subprocess.run(['gh', 'release', 'view', jid], capture_output=True).returncode == 0:
+                subprocess.run(['gh', 'release', 'upload', jid, out, cover, '--clobber'], check=True)  # re-render (rev bump)
+            else:
+                subprocess.run(['gh', 'release', 'create', jid, out, cover, '--title', jid, '--notes', job.get('caption', '')], check=True)
             base = f'https://github.com/{REPO}/releases/download/{jid}'
             status = {'id': jid, 'ok': True, 'video_url': f'{base}/{jid}.mp4', 'cover_url': f'{base}/{jid}.jpg',
                       'caption': job.get('caption', ''), 'publish_at': job.get('publish_at'), 'published': False}

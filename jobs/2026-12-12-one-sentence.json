@@ -1,7 +1,7 @@
 {
  "id": "2026-12-12-one-sentence",
  "language": "en",
- "rev": 1,
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/GNNzfX8KenUYKhPcvGpQ/2uUrV7WsQj4aaisJNpEY/content.mp3?Expires=1797073200&KeyName=assets-cdn-key-1&Signature=1VcnFXtBUFBcSX4BsYIKq0trF-w=",
  "music": "assets/music/track.mp3",
  "music_offset": 10.0,
@@ -132,7 +132,7 @@
       "+20 XP"
      ],
      [
-      "TUE 9PM · READ 20 PAGES",
+      "TUE 9PM · READ 20 P.",
       "+10 XP"
      ],
      [
