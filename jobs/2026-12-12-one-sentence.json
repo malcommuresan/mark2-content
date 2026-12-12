@@ -1,0 +1,185 @@
+{
+ "id": "2026-12-12-one-sentence",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/GNNzfX8KenUYKhPcvGpQ/2uUrV7WsQj4aaisJNpEY/content.mp3?Expires=1797073200&KeyName=assets-cdn-key-1&Signature=1VcnFXtBUFBcSX4BsYIKq0trF-w=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "Stop waiting for motivation. It's useless.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "MOTIVATION",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Stop waiting for motivation.",
+    "big": "IT'S USELESS.",
+    "big_at": "useless.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "British psychologists proved it... with one sentence.",
+   "scene": "black",
+   "hot": [
+    "proved",
+    "sentence."
+   ]
+  },
+  {
+   "text": "Three groups of people trying to start working out.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "People trying to start working out.",
+    "big": "3 GROUPS.",
+    "big_at": "three",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Group one changed nothing: thirty-eight percent actually trained.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 38,
+    "at": 1.2
+   },
+   "caption": {
+    "pre": "Group 1 changed nothing:",
+    "big": "38% TRAINED.",
+    "big_at": "38%",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Group two got a pep talk on the benefits. Thirty-five percent.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 35,
+    "at": 1.6
+   },
+   "caption": {
+    "pre": "Group 2 got a pep talk:",
+    "big": "35%. WORSE.",
+    "big_at": "35%",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Group three wrote one line: day, time, place.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "text": "DAY · TIME · PLACE"
+   },
+   "caption": {
+    "pre": "Group 3 wrote one line:",
+    "big": "DAY. TIME. PLACE.",
+    "big_at": "day,",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Ninety-one percent.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 91,
+    "at": 0.4,
+    "source": "MILNE, ORBELL & SHEERAN, 2002 · 91% vs 38% EXERCISED"
+   },
+   "caption": {
+    "pre": "",
+    "big": "91%.",
+    "big_at": "91%",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "No extra willpower. No hype. One sentence.",
+   "scene": "black",
+   "hot": [
+    "willpower.",
+    "one",
+    "sentence."
+   ]
+  },
+  {
+   "text": "You don't lack drive. You live in someday.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "SOMEDAY"
+   },
+   "caption": {
+    "pre": "You don't lack drive.",
+    "big": "YOU LIVE IN SOMEDAY.",
+    "big_at": "someday.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so someday finally gets a date.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "MON 7AM · GYM",
+      "+20 XP"
+     ],
+     [
+      "TUE 9PM · READ 20 PAGES",
+      "+10 XP"
+     ],
+     [
+      "WED 8AM · DEEP WORK",
+      "+40 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions,",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Give it a day, an hour, a place... or stop pretending you want it.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "NO MORE SOMEDAY"
+   },
+   "caption": {
+    "pre": "Day. Hour. Place... or",
+    "big": "STOP PRETENDING.",
+    "big_at": "pretending",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Motivation got 35%. One sentence got 91%. 📅\n\n#discipline #motivation #habits #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "MOTIVATION",
+   "IS USELESS.",
+   "ONE SENTENCE WINS"
+  ]
+ }
+}

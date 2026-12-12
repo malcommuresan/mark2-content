@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-12-coin-flip",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/NSFhjL0o8yBVuuhbkOmo/OOxInDyfiOe9JuevbR8s/content.mp3?Expires=1797073200&KeyName=assets-cdn-key-1&Signature=tH-xJnI_KvjYUrQ9zUOapeTz9qg=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not careful. You're scared, and calling it careful.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "pose": "down"
+   },
+   "caption": {
+    "pre": "You're not careful.",
+    "big": "YOU'RE SCARED.",
+    "big_at": "scared,",
+    "color": "red"
+   }
+  },
+  {
+   "text": "An economist proved it... with a coin.",
+   "scene": "black",
+   "hot": [
+    "economist",
+    "coin."
+   ]
+  },
+  {
+   "text": "Thousands of people stuck on a life decision flipped a coin.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "FLIP A COIN"
+   },
+   "caption": {
+    "pre": "Stuck on a life decision?",
+    "big": "FLIP A COIN.",
+    "big_at": "flipped",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Heads: make the change. Tails: stay put.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "HEADS",
+    "mood": "good"
+   },
+   "caption": {
+    "pre": "Tails: stay put.",
+    "big": "HEADS: CHANGE.",
+    "big_at": "heads:",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Six months later, the ones who changed were happier.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "good",
+    "pose": "up"
+   },
+   "caption": {
+    "pre": "6 months later, the ones who changed were",
+    "big": "HAPPIER.",
+    "big_at": "happier.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "The ones who played it safe? Just older.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "DAY",
+    "to": 180
+   },
+   "caption": {
+    "pre": "The ones who played it safe?",
+    "big": "JUST OLDER.",
+    "big_at": "older.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Your brain screams about what you could lose.",
+   "scene": "black",
+   "hot": [
+    "screams",
+    "lose."
+   ]
+  },
+  {
+   "text": "It never mentions what staying is costing you.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "It never mentions",
+    "big": "WHAT STAYING COSTS.",
+    "big_at": "staying",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so the big move starts today.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "UPDATE THE CV",
+      "+20 XP"
+     ],
+     [
+      "APPLY TO 1 JOB",
+      "+40 XP"
+     ],
+     [
+      "SAVE 10 EUROS",
+      "+10 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions,",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Make the move... or keep calling your fear smart.",
+   "scene": "domino_push",
+   "params": {
+    "at": 0.6
+   },
+   "caption": {
+    "pre": "Make the move... or keep calling",
+    "big": "YOUR FEAR SMART.",
+    "big_at": "fear",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Playing it safe isn't smart. It's just slower regret. 🪙\n\n#mindset #takerisks #selfimprovement #discipline #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT",
+   "CAREFUL.",
+   "YOU'RE SCARED"
+  ]
+ }
+}
