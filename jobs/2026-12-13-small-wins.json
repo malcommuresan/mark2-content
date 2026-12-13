@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-13-small-wins",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/GyYaKWcMJRSBoQb5a4ms/AzXSsha0I3GiZRXb8Afn/content.mp3?Expires=1797159600&KeyName=assets-cdn-key-1&Signature=uF2tdzjBamvHc75dMdmwldIRbEM=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not unmotivated. You just never see yourself winning.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "pose": "down"
+   },
+   "caption": {
+    "pre": "You're not unmotivated.",
+    "big": "YOU NEVER SEE YOU WIN.",
+    "big_at": "never",
+    "color": "red"
+   }
+  },
+  {
+   "text": "A Harvard professor proved it... with twelve thousand diary entries.",
+   "scene": "black",
+   "hot": [
+    "harvard",
+    "twelve",
+    "thousand"
+   ]
+  },
+  {
+   "text": "Two hundred thirty-eight people journaled every workday.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "238 people wrote down",
+    "big": "EVERY WORKDAY.",
+    "big_at": "every",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Their best days had one thing in common.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "BEST DAYS = ?"
+   },
+   "caption": {
+    "pre": "Their best days had",
+    "big": "ONE THING IN COMMON.",
+    "big_at": "common.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Progress. Even tiny. One small step forward.",
+   "scene": "stairs",
+   "params": {
+    "from": "01",
+    "to": "02"
+   },
+   "caption": {
+    "pre": "",
+    "big": "PROGRESS.",
+    "post": "Even tiny.",
+    "big_at": "progress.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Now look at your goals. Get rich. Get shredded.",
+   "scene": "goal_list",
+   "params": {
+    "items": [
+     "GET RICH",
+     "GET SHREDDED",
+     "BE MORE CONFIDENT",
+     "BE PRODUCTIVE",
+     "FIX MY LIFE"
+    ]
+   },
+   "caption": {
+    "pre": "Now look at your goals.",
+    "big": "GET RICH. GET SHREDDED.",
+    "big_at": "rich.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "No scoreboard. No small wins. So you quit by Wednesday.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "No scoreboard. No small wins.",
+    "big": "YOU QUIT BY WEDNESDAY.",
+    "big_at": "quit",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you watch yourself win every day.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "10-MIN WALK",
+      "+10 XP"
+     ],
+     [
+      "1 PAGE WRITTEN",
+      "+20 XP"
+     ],
+     [
+      "1 CLIENT EMAIL",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions,",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Stack small wins... or keep quitting in the dark.",
+   "scene": "day_streak",
+   "params": {
+    "days": 7
+   },
+   "caption": {
+    "pre": "Stack small wins... or keep",
+    "big": "QUITTING IN THE DARK.",
+    "big_at": "quitting",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Motivation doesn't come first. Progress does. 📈\n\n#motivation #smallwins #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT",
+   "UNMOTIVATED.",
+   "YOU NEVER SEE WINS"
+  ]
+ }
+}

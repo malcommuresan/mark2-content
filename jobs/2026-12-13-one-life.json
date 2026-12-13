@@ -1,0 +1,166 @@
+{
+ "id": "2026-12-13-one-life",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/QUMXwYbPNlRJBzp4wEPM/9yxEzTfJK9YStkrN4mlI/content.mp3?Expires=1797159600&KeyName=assets-cdn-key-1&Signature=I7W2cKgFBnb7W2nAY1qjRLR1834=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You get one fucking life. Stop playing it on easy mode.",
+   "scene": "game_hud",
+   "caption": {
+    "pre": "You get one",
+    "big": "FUCKING LIFE.",
+    "post": "Stop playing it on easy mode.",
+    "big_at": "fucking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "No save point. No reload. No extra lives.",
+   "scene": "black",
+   "hot": [
+    "save",
+    "reload.",
+    "lives."
+   ]
+  },
+  {
+   "text": "Today is a level you only get to play once.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "TODAY · 1 TRY"
+   },
+   "caption": {
+    "pre": "Today is a level",
+    "big": "YOU PLAY ONCE.",
+    "big_at": "once.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "And you're burning it in the pause menu. Scrolling. Waiting.",
+   "scene": "screen_time",
+   "params": {
+    "label": "PAUSE MENU",
+    "minutes": 341
+   },
+   "caption": {
+    "pre": "Scrolling. Waiting.",
+    "big": "STUCK IN THE PAUSE MENU.",
+    "big_at": "pause",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Blink... and five years later, you're still level one.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "YEAR",
+    "to": 5
+   },
+   "caption": {
+    "pre": "Five years later...",
+    "big": "STILL LEVEL ONE.",
+    "big_at": "still",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Nobody else is holding your controller.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "pose": "down"
+   },
+   "caption": {
+    "pre": "Nobody else is holding",
+    "big": "YOUR CONTROLLER.",
+    "big_at": "controller.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "So grab it. Lift heavy. Send the pitch. Go to bed proud.",
+   "scene": "system_blocks",
+   "caption": {
+    "pre": "Lift heavy. Send the pitch.",
+    "big": "GO TO BED PROUD.",
+    "big_at": "bed",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "The clock doesn't pause when you do.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "The clock",
+    "big": "DOESN'T PAUSE.",
+    "big_at": "doesn't",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every day becomes a level cleared.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "LIFT HEAVY",
+      "+20 XP"
+     ],
+     [
+      "SEND THE PITCH",
+      "+40 XP"
+     ],
+     [
+      "IN BED BY 11",
+      "+10 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions,",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Play this one run so fucking hard... you'd never want a restart.",
+   "scene": "level_up",
+   "params": {
+    "from": "01",
+    "to": "02"
+   },
+   "caption": {
+    "pre": "Play this run so fucking hard...",
+    "big": "NEVER WANT A RESTART.",
+    "big_at": "restart.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "One life. No save point. Play it like it counts. 🎮\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU GET ONE",
+   "FUCKING LIFE.",
+   "NO EASY MODE"
+  ]
+ }
+}

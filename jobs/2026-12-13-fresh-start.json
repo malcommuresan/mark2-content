@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-13-fresh-start",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/WWqpaVnCqRWbV0wyC8Sk/BggC5yHFnZCh0KvdCK3D/content.mp3?Expires=1797159600&KeyName=assets-cdn-key-1&Signature=EaiJQlrYNVcZowOC8e5L18eG654=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not waiting for January. You're hiding behind it.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "JANUARY",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not waiting for January.",
+    "big": "YOU'RE HIDING.",
+    "big_at": "hiding",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Wharton researchers caught it... in gym check-ins.",
+   "scene": "black",
+   "hot": [
+    "wharton",
+    "gym",
+    "check-ins."
+   ]
+  },
+  {
+   "text": "Visits spike after every Monday. Every birthday. Every new year.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "MONDAY · BIRTHDAY · JAN 1"
+   },
+   "caption": {
+    "pre": "Gym visits spike after",
+    "big": "EVERY NEW YEAR.",
+    "big_at": "new",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Your brain wants a clean slate to feel brave.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "pose": "down"
+   },
+   "caption": {
+    "pre": "Your brain wants",
+    "big": "A CLEAN SLATE.",
+    "big_at": "clean",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "So it sells you one. Next Monday. Next year.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "NEXT YEAR"
+   },
+   "caption": {
+    "pre": "So it sells you one.",
+    "big": "NEXT MONDAY. NEXT YEAR.",
+    "big_at": "next",
+    "color": "red"
+   }
+  },
+  {
+   "text": "December thirteenth. Eighteen days you already wrote off.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "DEC",
+    "to": 31
+   },
+   "caption": {
+    "pre": "December 13th.",
+    "big": "18 DAYS WRITTEN OFF.",
+    "big_at": "eighteen",
+    "color": "red"
+   }
+  },
+  {
+   "text": "A fresh start isn't a date. It's the next rep.",
+   "scene": "domino_push",
+   "params": {
+    "at": 1.0
+   },
+   "caption": {
+    "pre": "A fresh start isn't a date.",
+    "big": "IT'S THE NEXT REP.",
+    "big_at": "next",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every morning is a fresh start.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "10 PUSH-UPS TONIGHT",
+      "+10 XP"
+     ],
+     [
+      "PLAN TOMORROW",
+      "+20 XP"
+     ],
+     [
+      "NO PHONE AFTER 11",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "post": "XP. Levels.",
+    "big_at": "missions,",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Start tonight... or bring the same excuses to January.",
+   "scene": "strike_objects",
+   "params": {
+    "good": "start",
+    "bad": "calendar",
+    "word": "JAN",
+    "at": 1.2
+   },
+   "caption": {
+    "pre": "Start tonight... or bring",
+    "big": "THE SAME EXCUSES.",
+    "big_at": "same",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "January won't save you. Tonight might. 🗓️\n\n#newyear #freshstart #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "NOT WAITING",
+   "FOR JANUARY.",
+   "YOU'RE HIDING"
+  ]
+ }
+}
