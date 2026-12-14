@@ -391,7 +391,7 @@ def strike_objects(fr, u, d, p):
     at = p.get('at', d * .5); k = eo((u - at) / .15)
     fr.cone = mix(YEL, RED, k); fr.cone_k = .85; fr.floor_c = mix(YEL, RED, k); fr.tint = RED; fr.tint_k = k * .5
     dd = fr.dl; good = p.get('good', 'desk'); bad = p.get('bad', 'phone')
-    if good == 'desk': desk(dd, CX + 150, 1 - k * .7)
+    if good == 'desk': desk(dd, CX + 150, book_on=1 - k * .7)
     elif good == 'gym':
         line(dd, [(CX - 330, GY - 120), (CX - 130, GY - 120)], (190, 198, 212), 8)
         line(dd, [(CX - 310, GY - 120), (CX - 310, GY)], (190, 198, 212), 8); line(dd, [(CX - 150, GY - 120), (CX - 150, GY)], (190, 198, 212), 8)

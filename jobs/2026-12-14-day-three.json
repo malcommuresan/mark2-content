@@ -1,0 +1,156 @@
+{
+ "id": "2026-12-14-day-three",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/iep5msi8QkmZbzZnJc8m/oK4q8WvF0ocHWRXKYUox/content.mp3?Expires=1797246000&KeyName=assets-cdn-key-1&Signature=FRJKWtu3YVhjE5tZ75QSCnd8cKg=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You didn't fail your new habit. You quit on day three.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "DAY 3",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You didn't fail your habit.",
+    "big": "YOU QUIT ON DAY 3.",
+    "big_at": "quit",
+    "color": "red"
+   }
+  },
+  {
+   "text": "London researchers clocked it... over twelve weeks.",
+   "scene": "black",
+   "hot": [
+    "london",
+    "twelve",
+    "weeks."
+   ]
+  },
+  {
+   "text": "Ninety-six people. One new habit each. Water. Sit-ups. Fruit.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "96 people.",
+    "big": "ONE NEW HABIT EACH.",
+    "big_at": "habit",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "How long until it ran on autopilot? Sixty-six days.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "AUTOPILOT = DAY 66"
+   },
+   "caption": {
+    "pre": "Autopilot after",
+    "big": "66 DAYS.",
+    "big_at": "days.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "And missing one day? It barely changed a thing.",
+   "scene": "domino_push",
+   "params": {
+    "at": 1.2
+   },
+   "caption": {
+    "pre": "Missing one day?",
+    "big": "BARELY MATTERED.",
+    "big_at": "barely",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Yet one bad day still feels like a verdict.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "Yet one bad day",
+    "big": "FEELS LIKE A VERDICT.",
+    "big_at": "verdict.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Day three isn't weakness. It's the boring part.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "DAY 3"
+   },
+   "caption": {
+    "pre": "Day 3 isn't weakness.",
+    "big": "IT'S THE BORING PART.",
+    "big_at": "boring",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you make it past day three.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "DRINK WATER AT LUNCH",
+      "+10 XP"
+     ],
+     [
+      "20 SIT-UPS",
+      "+20 XP"
+     ],
+     [
+      "NEVER MISS TWICE",
+      "+40 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Push through the boring part... or restart forever.",
+   "scene": "day_streak",
+   "params": {
+    "days": 66
+   },
+   "caption": {
+    "pre": "Push through the boring part...",
+    "big": "OR RESTART FOREVER.",
+    "big_at": "restart",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Day 3 isn't failure. It's the boring part. Push through it. 📆\n\n#habits #consistency #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU DIDN'T FAIL.",
+   "YOU QUIT ON",
+   "DAY THREE"
+  ]
+ }
+}

@@ -1,0 +1,151 @@
+{
+ "id": "2026-12-14-shock-button",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/lwfbO2yxup99yaJTl1q4/xDAltKg2B0uojgmtFoDz/content.mp3?Expires=1797246000&KeyName=assets-cdn-key-1&Signature=Opgt7ba_gbhTlC65psChP4C2Vp4=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not bored. You're scared to be alone with your thoughts.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "BORED",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not bored.",
+    "big": "YOU'RE SCARED.",
+    "big_at": "scared",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Virginia psychologists proved it... with a shock button.",
+   "scene": "black",
+   "hot": [
+    "virginia",
+    "shock",
+    "button."
+   ]
+  },
+  {
+   "text": "Alone in a bare room. No phone. Just their thoughts.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "pose": "down"
+   },
+   "caption": {
+    "pre": "Alone. No phone.",
+    "big": "JUST THEIR THOUGHTS.",
+    "big_at": "thoughts.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "The only distraction? A button that shocked them.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "PRESS = SHOCK"
+   },
+   "caption": {
+    "pre": "The only distraction?",
+    "big": "A SHOCK BUTTON.",
+    "big_at": "shocked",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Two out of three men pressed it. One man, a hundred ninety times.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 67,
+    "at": 1.4,
+    "source": "Wilson et al., Science, 2014"
+   },
+   "caption": {
+    "pre": "2 out of 3 men",
+    "big": "PRESSED IT.",
+    "big_at": "pressed",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You? You grab your phone at every red light.",
+   "scene": "screen_time",
+   "params": {
+    "label": "SCREEN TIME",
+    "minutes": 318
+   },
+   "caption": {
+    "pre": "You grab your phone at",
+    "big": "EVERY RED LIGHT.",
+    "big_at": "red",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so your next free minute has a mission.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "10 MIN, NO PHONE",
+      "+10 XP"
+     ],
+     [
+      "WALK WITHOUT MUSIC",
+      "+20 XP"
+     ],
+     [
+      "1H DEEP WORK",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Sit with the silence... or keep shocking your brain.",
+   "scene": "strike_objects",
+   "params": {
+    "good": "desk",
+    "bad": "phone",
+    "at": 1.3
+   },
+   "caption": {
+    "pre": "Sit with the silence... or keep",
+    "big": "SHOCKING YOUR BRAIN.",
+    "big_at": "shocking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "You'd rather get shocked than sit with your thoughts. Science checked. ⚡\n\n#focus #dopamine #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT BORED.",
+   "YOU'RE",
+   "SCARED OF SILENCE"
+  ]
+ }
+}

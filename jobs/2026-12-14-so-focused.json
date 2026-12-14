@@ -1,0 +1,153 @@
+{
+ "id": "2026-12-14-so-focused",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/vWaSWYnyZ0tWRgUg4azA/eJhdF996QmV5XACrOoGg/content.mp3?Expires=1797246000&KeyName=assets-cdn-key-1&Signature=4vj4jeIf0iMBOLNppIPO-aXn1SA=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "Get so fucking focused your phone forgets your name.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "good",
+    "pose": "up"
+   },
+   "caption": {
+    "pre": "Get so",
+    "big": "FUCKING FOCUSED",
+    "big_at": "fucking",
+    "color": "red",
+    "post": "your phone forgets your name."
+   }
+  },
+  {
+   "text": "No more half days. No more half effort.",
+   "scene": "black",
+   "hot": [
+    "half",
+    "effort."
+   ]
+  },
+  {
+   "text": "Shut the door. Kill the notifications. Pick one thing.",
+   "scene": "system_blocks",
+   "caption": {
+    "pre": "Shut the door. Kill the notifications.",
+    "big": "PICK ONE THING.",
+    "big_at": "pick",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Let it drag you out of bed. Let it bury your excuses.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "LOCK IN",
+    "mood": "good"
+   },
+   "caption": {
+    "pre": "Let it drag you out of bed.",
+    "big": "BURY YOUR EXCUSES.",
+    "big_at": "bury",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Because losing hurts less than knowing you held back.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "Losing hurts less than",
+    "big": "KNOWING YOU HELD BACK.",
+    "big_at": "held",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Lock in so hard people stop asking what you're doing... and start asking how.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "crowd": true
+   },
+   "caption": {
+    "pre": "They stop asking what...",
+    "big": "AND START ASKING HOW.",
+    "big_at": "how.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "While they scroll, you stack. While they talk, you build.",
+   "scene": "domino_cascade",
+   "params": {
+    "at": 0.2
+   },
+   "caption": {
+    "pre": "While they scroll,",
+    "big": "YOU STACK.",
+    "big_at": "stack.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every locked-in day counts.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "PHONE IN ANOTHER ROOM",
+      "+10 XP"
+     ],
+     [
+      "3H DEEP WORK",
+      "+40 XP"
+     ],
+     [
+      "TRAIN 45 MIN",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Lock in so fucking hard this winter... January has to catch up to you.",
+   "scene": "level_up",
+   "params": {
+    "from": "11",
+    "to": "12"
+   },
+   "caption": {
+    "pre": "Lock in so fucking hard...",
+    "big": "JANUARY CATCHES UP TO YOU.",
+    "big_at": "january",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Lock in this winter. Make January catch up to you. 🔒\n\n#lockin #focus #discipline #motivation #levelup",
+ "cover": {
+  "title": [
+   "GET SO",
+   "FUCKING FOCUSED",
+   "YOUR PHONE FORGETS"
+  ]
+ }
+}
