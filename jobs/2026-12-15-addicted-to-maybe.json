@@ -1,7 +1,7 @@
 {
  "id": "2026-12-15-addicted-to-maybe",
  "language": "en",
- "rev": 1,
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/URo3Wdj6u2MweNV2WzcQ/GBkH3A8AEFsmYrEmHuPO/content.mp3?Expires=1797332400&KeyName=assets-cdn-key-1&Signature=qTHkRJsMQJukgIcsImFNFC_l0Ho=",
  "music": "assets/music/track.mp3",
  "music_offset": 10.0,
@@ -107,7 +107,7 @@
    "params": {
     "items": [
      [
-      "30 MIN, PHONE IN A DRAWER",
+      "PHONE IN A DRAWER",
       "+10 XP"
      ],
      [
