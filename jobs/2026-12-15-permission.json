@@ -1,0 +1,160 @@
+{
+ "id": "2026-12-15-permission",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/2fZxVZpm8Dh4Egz12ZD0/N6uCxkKEuZGfaWghqcqY/content.mp3?Expires=1797332400&KeyName=assets-cdn-key-1&Signature=WexsifvuyFvUVb5245CUyynfO7Y=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "Stop waiting for fucking permission to change your life.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "pose": "down"
+   },
+   "caption": {
+    "pre": "Stop waiting for",
+    "big": "FUCKING PERMISSION.",
+    "big_at": "fucking",
+    "color": "red",
+    "post": "to change your life."
+   }
+  },
+  {
+   "text": "You've waited years for someone to say \"go\". They never did.",
+   "scene": "black",
+   "hot": [
+    "years",
+    "never",
+    "did."
+   ]
+  },
+  {
+   "text": "Same chair. Same routine. Same \"maybe later.\"",
+   "scene": "standing_still",
+   "params": {
+    "to": 365
+   },
+   "caption": {
+    "pre": "Same chair. Same routine.",
+    "big": "SAME \"MAYBE LATER.\"",
+    "big_at": "\"maybe",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You want to feel ready first. Know more. Plan more. Wait more.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "LOADING..."
+   },
+   "caption": {
+    "pre": "Know more. Plan more.",
+    "big": "WAIT MORE.",
+    "big_at": "wait",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Ready is a feeling that shows up after you start. Never before.",
+   "scene": "domino_push",
+   "params": {
+    "at": 1.0
+   },
+   "caption": {
+    "pre": "Ready shows up",
+    "big": "AFTER YOU START.",
+    "big_at": "after",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Waiting feels safe. It's the most expensive habit you have.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "SOMEDAY"
+   },
+   "caption": {
+    "pre": "Waiting feels safe.",
+    "big": "MOST EXPENSIVE HABIT.",
+    "big_at": "expensive",
+    "color": "red"
+   }
+  },
+  {
+   "text": "The people you admire? Beginners once. Clumsy first tries. Zero permission.",
+   "scene": "stairs",
+   "params": {
+    "from": "01",
+    "to": "50"
+   },
+   "caption": {
+    "pre": "The people you admire?",
+    "big": "BEGINNERS ONCE.",
+    "big_at": "beginners",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you start before you feel ready.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "SEND THE APPLICATION",
+      "+40 XP"
+     ],
+     [
+      "POST THE FIRST VIDEO",
+      "+20 XP"
+     ],
+     [
+      "10 MIN ON THE IDEA",
+      "+10 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Be so fucking done with waiting... that today becomes day one.",
+   "scene": "level_up",
+   "params": {
+    "from": "00",
+    "to": "01"
+   },
+   "caption": {
+    "pre": "Be so fucking done with waiting...",
+    "big": "TODAY IS DAY ONE.",
+    "big_at": "today",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Nobody's signing your permission slip. Start anyway. 🚦\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "STOP WAITING",
+   "FOR FUCKING",
+   "PERMISSION"
+  ]
+ }
+}

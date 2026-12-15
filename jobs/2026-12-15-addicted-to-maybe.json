@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-15-addicted-to-maybe",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/URo3Wdj6u2MweNV2WzcQ/GBkH3A8AEFsmYrEmHuPO/content.mp3?Expires=1797332400&KeyName=assets-cdn-key-1&Signature=qTHkRJsMQJukgIcsImFNFC_l0Ho=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not addicted to your phone. You're addicted to... maybe.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "MAYBE",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not addicted to your phone.",
+    "big": "YOU'RE ADDICTED TO MAYBE.",
+    "big_at": "maybe.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "A neuroscientist proved it... with monkeys and juice.",
+   "scene": "black",
+   "hot": [
+    "monkeys",
+    "juice."
+   ]
+  },
+  {
+   "text": "Sip of juice? Dopamine spikes. Normal.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "JUICE = SPIKE"
+   },
+   "caption": {
+    "pre": "Sip of juice?",
+    "big": "DOPAMINE SPIKES.",
+    "big_at": "spikes.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Then a light flashed before every sip. The spike moved... to the light.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "pose": "up"
+   },
+   "caption": {
+    "pre": "The spike moved...",
+    "big": "TO THE LIGHT.",
+    "big_at": "light.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Make the juice a fifty-fifty... and the waiting buzz peaked.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 50,
+    "at": 1.0,
+    "source": "Fiorillo, Tobler & Schultz, Science, 2003"
+   },
+   "caption": {
+    "pre": "Make it a 50/50...",
+    "big": "THE BUZZ PEAKS.",
+    "big_at": "peaked.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's your feed. Every refresh is a fifty-fifty.",
+   "scene": "screen_time",
+   "params": {
+    "label": "SCREEN TIME",
+    "minutes": 287
+   },
+   "caption": {
+    "pre": "Every refresh is",
+    "big": "A 50/50.",
+    "big_at": "fifty-fifty.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Your goals pay out in months. Your phone pays out in seconds.",
+   "scene": "strike_objects",
+   "params": {
+    "good": "desk",
+    "bad": "phone",
+    "at": 1.6
+   },
+   "caption": {
+    "pre": "Your goals pay out in months.",
+    "big": "YOUR PHONE IN SECONDS.",
+    "big_at": "seconds.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so progress pays out today.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "30 MIN, PHONE IN A DRAWER",
+      "+10 XP"
+     ],
+     [
+      "FINISH ONE CHAPTER",
+      "+20 XP"
+     ],
+     [
+      "1H DEEP WORK",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Give your brain real wins... or keep feeding it maybe.",
+   "scene": "level_up",
+   "params": {
+    "from": "04",
+    "to": "05"
+   },
+   "caption": {
+    "pre": "Give your brain real wins...",
+    "big": "OR KEEP FEEDING IT MAYBE.",
+    "big_at": "feeding",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Your phone doesn't hook you with rewards. It hooks you with maybe. 🎰\n\n#dopamine #focus #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "NOT ADDICTED",
+   "TO YOUR PHONE.",
+   "ADDICTED TO MAYBE"
+  ]
+ }
+}

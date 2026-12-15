@@ -1,0 +1,173 @@
+{
+ "id": "2026-12-15-fantasy-schedule",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/v5RqSIcQ9Swn3LsX5b7S/jKfNHmGZq08dvTGiK9Cr/content.mp3?Expires=1797332400&KeyName=assets-cdn-key-1&Signature=-ti1-Tf6-lJCTVYpOhHS42m1mwg=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not behind schedule. Your schedule was a fantasy.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "ON TIME?",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not behind.",
+    "big": "IT WAS A FANTASY.",
+    "big_at": "fantasy.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Psychologists caught it... with senior theses.",
+   "scene": "black",
+   "hot": [
+    "senior",
+    "theses."
+   ]
+  },
+  {
+   "text": "Students guessed their finish date: thirty-four days.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "GUESS: 34 DAYS"
+   },
+   "caption": {
+    "pre": "Their guess:",
+    "big": "34 DAYS.",
+    "big_at": "thirty-four",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Their worst-case guess? Forty-nine days.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "WORST CASE: 49 DAYS"
+   },
+   "caption": {
+    "pre": "Worst-case guess?",
+    "big": "49 DAYS.",
+    "big_at": "forty-nine",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Actual time: fifty-six days. Worse than their worst case.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "DAY 56"
+   },
+   "caption": {
+    "pre": "Actual: 56 days.",
+    "big": "WORSE THAN WORST CASE.",
+    "big_at": "worse",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Only three in ten finished on time.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 30,
+    "at": 0.8,
+    "source": "Buehler, Griffin & Ross, 1994"
+   },
+   "caption": {
+    "pre": "Only 3 in 10",
+    "big": "FINISHED ON TIME.",
+    "big_at": "finished",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's you. \"Done by Friday.\" Every single week.",
+   "scene": "couch_promise",
+   "params": {
+    "bubble": "DONE BY FRIDAY..."
+   },
+   "caption": {
+    "pre": "\"Done by Friday.\"",
+    "big": "EVERY SINGLE WEEK.",
+    "big_at": "every",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Your plan isn't the problem. Your plan assumes a perfect day.",
+   "scene": "domino_hesitate",
+   "params": {
+    "badge": "PERFECT DAY?"
+   },
+   "caption": {
+    "pre": "Your plan assumes",
+    "big": "A PERFECT DAY.",
+    "big_at": "perfect",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, built for your real day.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "WRITE 300 WORDS",
+      "+10 XP"
+     ],
+     [
+      "ONE HOUR, NO EXCUSES",
+      "+20 XP"
+     ],
+     [
+      "SHIP ONE SECTION",
+      "+40 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Plan for the real you... or keep missing fake deadlines.",
+   "scene": "day_streak",
+   "params": {
+    "days": 30
+   },
+   "caption": {
+    "pre": "Plan for the real you...",
+    "big": "OR KEEP MISSING DEADLINES.",
+    "big_at": "missing",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Your deadline wasn't missed. It was made up. 📅\n\n#procrastination #productivity #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT",
+   "BEHIND SCHEDULE.",
+   "IT WAS A FANTASY"
+  ]
+ }
+}
