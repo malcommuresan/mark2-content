@@ -1,7 +1,7 @@
 {
  "id": "2026-12-16-relentless",
  "language": "en",
- "rev": 1,
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/TPL5vYBFymAeJRddW7uV/JEFE6Bn2ILHf0JK99UHV/content.mp3?Expires=1797418800&KeyName=assets-cdn-key-1&Signature=JG2FsFwe1-KmRmCVQaqB-yLGKz8=",
  "music": "assets/music/track.mp3",
  "music_offset": 10.0,
@@ -75,7 +75,7 @@
    "text": "Let them call it obsessive. Average was never your plan.",
    "scene": "neon_sign",
    "params": {
-    "text": "OBSESSED",
+    "text": "ALL IN",
     "mood": "good"
    },
    "caption": {

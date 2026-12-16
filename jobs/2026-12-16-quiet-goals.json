@@ -1,7 +1,7 @@
 {
  "id": "2026-12-16-quiet-goals",
  "language": "en",
- "rev": 1,
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/IvQ3QSOLgmfZanVD7c1X/hldiIW6IKOccGG7KMcCy/content.mp3?Expires=1797418800&KeyName=assets-cdn-key-1&Signature=psu_kE0s07ABI07pqOgamWU1qZ8=",
  "music": "assets/music/track.mp3",
  "music_offset": 10.0,
@@ -10,7 +10,7 @@
    "text": "Stop announcing your goals. You're cashing in the applause early.",
    "scene": "neon_sign",
    "params": {
-    "text": "APPLAUSE",
+    "text": "LIKES",
     "mood": "bad"
    },
    "caption": {
@@ -117,7 +117,7 @@
    "params": {
     "items": [
      [
-      "NO ANNOUNCEMENT",
+      "STAY QUIET",
       "+10 XP"
      ],
      [
