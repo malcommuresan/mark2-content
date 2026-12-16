@@ -1,0 +1,162 @@
+{
+ "id": "2026-12-16-relentless",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/TPL5vYBFymAeJRddW7uV/JEFE6Bn2ILHf0JK99UHV/content.mp3?Expires=1797418800&KeyName=assets-cdn-key-1&Signature=JG2FsFwe1-KmRmCVQaqB-yLGKz8=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "Work so fucking hard your excuses run out of breath.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "pose": "down",
+    "badge": "NO EXCUSES"
+   },
+   "caption": {
+    "pre": "Work so",
+    "big": "FUCKING HARD",
+    "big_at": "fucking",
+    "color": "red",
+    "post": "your excuses run out of breath."
+   }
+  },
+  {
+   "text": "Not some days. Not when you feel like it. Every day.",
+   "scene": "black",
+   "hot": [
+    "every",
+    "day."
+   ]
+  },
+  {
+   "text": "Let the goal follow you. Into the gym. Into the shower. Into bed.",
+   "scene": "day_streak",
+   "params": {
+    "days": 30
+   },
+   "caption": {
+    "pre": "Let the goal follow you.",
+    "big": "INTO BED.",
+    "big_at": "bed.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Because failing hurts less than watching who you could've been... walk away.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "pose": "down"
+   },
+   "caption": {
+    "pre": "Failing hurts less than",
+    "big": "WATCHING IT WALK AWAY.",
+    "big_at": "walk",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Stack so many reps that winning stops being a surprise.",
+   "scene": "stairs",
+   "params": {
+    "from": "01",
+    "to": "99"
+   },
+   "caption": {
+    "pre": "Stack so many reps",
+    "big": "WINNING IS NO SURPRISE.",
+    "big_at": "surprise.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Let them call it obsessive. Average was never your plan.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "OBSESSED",
+    "mood": "good"
+   },
+   "caption": {
+    "pre": "Let them call it obsessive.",
+    "big": "AVERAGE WAS NEVER THE PLAN.",
+    "big_at": "average",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Potential is just talent that never clocked in.",
+   "scene": "domino_hesitate",
+   "params": {
+    "badge": "POTENTIAL"
+   },
+   "caption": {
+    "pre": "Potential is talent",
+    "big": "THAT NEVER CLOCKED IN.",
+    "big_at": "clocked",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II breaks your goals into daily missions, with XP and levels, so every rep counts.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "NO SNOOZE",
+      "+10 XP"
+     ],
+     [
+      "TRAIN HARD",
+      "+20 XP"
+     ],
+     [
+      "4H DEEP WORK",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II breaks your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Be so fucking relentless... your old self can't keep up.",
+   "scene": "level_up",
+   "params": {
+    "from": "09",
+    "to": "10"
+   },
+   "caption": {
+    "pre": "Be so fucking relentless...",
+    "big": "YOUR OLD SELF CAN'T KEEP UP.",
+    "big_at": "keep",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Outwork the version of you that keeps quitting. 🔥\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "WORK SO",
+   "FUCKING HARD",
+   "EXCUSES QUIT FIRST"
+  ]
+ }
+}

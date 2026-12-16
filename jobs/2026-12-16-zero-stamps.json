@@ -1,0 +1,163 @@
+{
+ "id": "2026-12-16-zero-stamps",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/6wv6Ae8NsL2pMXltQSTa/YDxqmkONkKYM8BpJmHYt/content.mp3?Expires=1797418800&KeyName=assets-cdn-key-1&Signature=2lmocBnYUxUpYu1TTBODF4A0U2M=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You're not a quitter. You just hate starting at zero.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "ZERO",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not a quitter.",
+    "big": "YOU HATE STARTING AT ZERO.",
+    "big_at": "zero.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Two researchers proved it... at a car wash.",
+   "scene": "black",
+   "hot": [
+    "car",
+    "wash."
+   ]
+  },
+  {
+   "text": "They handed out loyalty cards. Eight stamps, one free wash.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "8 STAMPS = FREE WASH"
+   },
+   "caption": {
+    "pre": "Loyalty card:",
+    "big": "8 STAMPS. 1 FREE WASH.",
+    "big_at": "eight",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Others got ten-stamp cards, two already stamped. Same eight washes.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "text": "10 STAMPS, 2 DONE"
+   },
+   "caption": {
+    "pre": "10-stamp cards,",
+    "big": "2 ALREADY STAMPED.",
+    "big_at": "already",
+    "color": "cyan",
+    "post": "Same 8 washes."
+   }
+  },
+  {
+   "text": "Starting from zero? Nineteen percent finished.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 19,
+    "at": 0.8,
+    "source": "Nunes & Dreze, J. Consumer Research, 2006"
+   },
+   "caption": {
+    "pre": "Starting from zero?",
+    "big": "19% FINISHED.",
+    "big_at": "nineteen",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Two free stamps? Thirty-four percent. Almost double.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 34,
+    "at": 0.8,
+    "source": "Nunes & Dreze, J. Consumer Research, 2006"
+   },
+   "caption": {
+    "pre": "2 free stamps?",
+    "big": "34%. ALMOST DOUBLE.",
+    "big_at": "thirty-four",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Your brain won't chase an empty bar.",
+   "scene": "game_hud",
+   "caption": {
+    "pre": "Your brain won't chase",
+    "big": "AN EMPTY BAR.",
+    "big_at": "empty",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so your bar is never empty.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "SHOES ON",
+      "+10 XP"
+     ],
+     [
+      "10 MIN WALK",
+      "+20 XP"
+     ],
+     [
+      "FIRST GYM SESSION",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Fill the first bar today... or keep staring at zero.",
+   "scene": "level_up",
+   "params": {
+    "from": "00",
+    "to": "01"
+   },
+   "caption": {
+    "pre": "Fill the first bar today...",
+    "big": "OR KEEP STARING AT ZERO.",
+    "big_at": "staring",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "You don't need more willpower. You need a head start. 🚗\n\n#motivation #habits #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT",
+   "A QUITTER.",
+   "YOU HATE ZERO"
+  ]
+ }
+}
