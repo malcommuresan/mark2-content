@@ -1,0 +1,165 @@
+{
+ "id": "2026-12-17-gym-bribe",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/arGdLnfdAYD5nVt98C1k/Ai1xN4rh7DrLMC9rCzrr/content.mp3?Expires=1797505200&KeyName=assets-cdn-key-1&Signature=W0WQDvoXGLf09MT0IzwQa1dQioo=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "You don't hate the gym. You made it a punishment.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "PAIN",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You don't hate the gym.",
+    "big": "YOU MADE IT A PUNISHMENT.",
+    "big_at": "punishment.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Wharton researchers fixed it... with The Hunger Games.",
+   "scene": "black",
+   "hot": [
+    "hunger",
+    "games."
+   ]
+  },
+  {
+   "text": "Page-turner audiobooks, locked to one place: the gym.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "AUDIOBOOKS: GYM ONLY"
+   },
+   "caption": {
+    "pre": "Page-turner audiobooks,",
+    "big": "GYM ONLY.",
+    "big_at": "gym.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Want the next chapter? Go train.",
+   "scene": "strike_objects",
+   "params": {
+    "good": "gym",
+    "bad": "sofa",
+    "at": 99
+   },
+   "caption": {
+    "pre": "Want the next chapter?",
+    "big": "GO TRAIN.",
+    "big_at": "train.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Gym visits jumped fifty-one percent.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "text": "+51% GYM VISITS"
+   },
+   "caption": {
+    "pre": "Gym visits",
+    "big": "+51%.",
+    "big_at": "fifty-one",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Most would even pay to keep the lock.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 61,
+    "at": 0.8,
+    "source": "Milkman, Minson & Volpp, Mgmt Science, 2014"
+   },
+   "caption": {
+    "pre": "Most would even",
+    "big": "PAY TO KEEP THE LOCK.",
+    "big_at": "pay",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Your brain won't sweat for \"someday.\" It wants a treat now.",
+   "scene": "domino_hesitate",
+   "params": {
+    "badge": "SOMEDAY?"
+   },
+   "caption": {
+    "pre": "Won't sweat for someday.",
+    "big": "IT WANTS A TREAT NOW.",
+    "big_at": "treat",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every rep pays you back the same day.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "SHOES ON",
+      "+10 XP"
+     ],
+     [
+      "20 MIN CARDIO",
+      "+20 XP"
+     ],
+     [
+      "LEG DAY DONE",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Bribe your brain... or keep losing to the couch.",
+   "scene": "level_up",
+   "params": {
+    "from": "05",
+    "to": "06"
+   },
+   "caption": {
+    "pre": "Bribe your brain...",
+    "big": "OR KEEP LOSING TO THE COUCH.",
+    "big_at": "losing",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Stop punishing yourself into the gym. Bribe your brain instead. 🎧\n\n#gymmotivation #habits #dopamine #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU DON'T",
+   "HATE THE GYM.",
+   "YOU PUNISH IT"
+  ]
+ }
+}

@@ -1,0 +1,155 @@
+{
+ "id": "2026-12-17-waiting-room",
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/u6W84blBIlwxHZ1NJDgJ/GQalHh5iIRbtYHHKjFaD/content.mp3?Expires=1797505200&KeyName=assets-cdn-key-1&Signature=1AcHdmZPuhvJuHLSiyn9MeD3NFM=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "lines": [
+  {
+   "text": "Your comfort zone is a fucking waiting room.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "WAIT",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Your comfort zone is a",
+    "big": "FUCKING WAITING ROOM.",
+    "big_at": "fucking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Get up. Years in that chair, waiting for someone to call your name.",
+   "scene": "black",
+   "hot": [
+    "get",
+    "up."
+   ]
+  },
+  {
+   "text": "Same desk. Same scroll. Same \"one day\" every December.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "DAY",
+    "to": 365
+   },
+   "caption": {
+    "pre": "Same desk. Same scroll.",
+    "big": "SAME \"ONE DAY\".",
+    "big_at": "same",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Staying put isn't safe. It's just losing in slow motion.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "Staying put isn't safe.",
+    "big": "IT'S LOSING IN SLOW MOTION.",
+    "big_at": "losing",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Failing won't wreck you. Ten more years in that chair will.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "2036"
+   },
+   "caption": {
+    "pre": "Failing won't wreck you.",
+    "big": "10 MORE YEARS IN THAT CHAIR WILL.",
+    "big_at": "ten",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Everyone you admire looked stupid first. Laughed at. Rejected. Then unstoppable.",
+   "scene": "stairs",
+   "params": {
+    "from": "01",
+    "to": "50"
+   },
+   "caption": {
+    "pre": "Your heroes looked stupid first.",
+    "big": "THEN UNSTOPPABLE.",
+    "big_at": "unstoppable.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Nobody is coming to call your name. Stand up and walk in.",
+   "scene": "domino_push",
+   "params": {
+    "at": 1.4
+   },
+   "caption": {
+    "pre": "Nobody's calling your name.",
+    "big": "STAND UP. WALK IN.",
+    "big_at": "stand",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you stop waiting and start playing.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "LEAVE THE CHAIR",
+      "+10 XP"
+     ],
+     [
+      "SEND THE PITCH",
+      "+40 XP"
+     ],
+     [
+      "TRAIN 45 MIN",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Leave that chair so fucking fast... it forgets your shape.",
+   "scene": "level_up",
+   "params": {
+    "from": "00",
+    "to": "01"
+   },
+   "caption": {
+    "pre": "Leave that chair so fucking fast...",
+    "big": "IT FORGETS YOUR SHAPE.",
+    "big_at": "forgets",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Nobody's calling your name. Walk in. 🚪\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOUR COMFORT ZONE",
+   "IS A FUCKING",
+   "WAITING ROOM"
+  ]
+ }
+}
