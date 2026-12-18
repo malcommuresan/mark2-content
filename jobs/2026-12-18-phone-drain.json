@@ -1,0 +1,162 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/Z6hHxtdqKDP9OZSTreo2/5CxKJ6NowpuEr1GPbnLB/content.mp3?Expires=1797591600&KeyName=assets-cdn-key-1&Signature=OgZzE0dZFsMh964psunsZXJRjn4=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-18-phone-drain",
+ "lines": [
+  {
+   "text": "Your phone drains your brain... even when you don't touch it.",
+   "scene": "strike_objects",
+   "params": {
+    "good": "desk",
+    "bad": "phone",
+    "at": 1.0
+   },
+   "caption": {
+    "pre": "Your phone drains your brain",
+    "big": "EVEN WHEN YOU DON'T TOUCH IT.",
+    "big_at": "even",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Texas researchers proved it... with nearly eight hundred people.",
+   "scene": "black",
+   "hot": [
+    "eight",
+    "hundred",
+    "people."
+   ]
+  },
+  {
+   "text": "Same brain tests. Only the phone moved.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "DESK · POCKET · OTHER ROOM"
+   },
+   "caption": {
+    "pre": "Same brain tests.",
+    "big": "ONLY THE PHONE MOVED.",
+    "big_at": "phone",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "On the desk? Lowest scores. Even face down and silent.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "ON THE DESK"
+   },
+   "caption": {
+    "pre": "Phone on the desk?",
+    "big": "LOWEST SCORES.",
+    "big_at": "lowest",
+    "color": "red",
+    "post": "Even face down. Silent."
+   }
+  },
+  {
+   "text": "In another room? The highest scores.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "text": "OTHER ROOM"
+   },
+   "caption": {
+    "pre": "In another room?",
+    "big": "HIGHEST SCORES.",
+    "big_at": "highest",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Part of your brain stays busy... not checking it.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "Part of your brain stays busy...",
+    "big": "NOT CHECKING IT.",
+    "big_at": "checking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You're not bad at focus. You're sitting next to a leak.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "FOCUS LEAK",
+    "to": 100
+   },
+   "caption": {
+    "pre": "You're not bad at focus.",
+    "big": "YOU'RE SITTING NEXT TO A LEAK.",
+    "big_at": "leak.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so your focus finally has a score.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "PHONE IN OTHER ROOM",
+      "+10 XP"
+     ],
+     [
+      "90 MIN DEEP WORK",
+      "+40 XP"
+     ],
+     [
+      "READ 20 PAGES",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Move it one room away... or keep renting your brain out.",
+   "scene": "level_up",
+   "params": {
+    "from": "03",
+    "to": "04"
+   },
+   "caption": {
+    "pre": "Move it one room away...",
+    "big": "OR KEEP RENTING YOUR BRAIN OUT.",
+    "big_at": "renting",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Face down and silent still costs you. Put it in another room. 📵\n\n#focus #phoneaddiction #productivity #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOUR PHONE",
+   "DRAINS YOUR BRAIN",
+   "EVEN FACE DOWN"
+  ]
+ }
+}

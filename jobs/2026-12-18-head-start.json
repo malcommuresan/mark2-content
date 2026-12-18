@@ -1,0 +1,156 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/cpXEp7tOV6n2lqt76vUo/5E0g8OnYKkyaVKiBhhXK/content.mp3?Expires=1797591600&KeyName=assets-cdn-key-1&Signature=oYXI-Ylr2FA2Tl2o8LjGeM3r_D0=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-18-head-start",
+ "lines": [
+  {
+   "text": "Everyone just hit pause. That's your fucking head start.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "PAUSE",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Everyone just hit pause.",
+    "big": "THAT'S YOUR FUCKING HEAD START.",
+    "big_at": "fucking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Thirteen days left. Gyms empty. Inboxes quiet.",
+   "scene": "black",
+   "hot": [
+    "thirteen",
+    "days"
+   ]
+  },
+  {
+   "text": "Everybody else is on the couch, promising January will be different.",
+   "scene": "couch_promise",
+   "params": {
+    "bubble": "JANUARY. FOR REAL."
+   },
+   "caption": {
+    "pre": "Everybody else is on the couch...",
+    "big": "\"JANUARY WILL BE DIFFERENT.\"",
+    "big_at": "january",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Same promise as last year. Dead by Valentine's Day.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "FEB"
+   },
+   "caption": {
+    "pre": "Same promise as last year.",
+    "big": "DEAD BY VALENTINE'S DAY.",
+    "big_at": "dead",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Let them rest. A new year won't change you. Reps will.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "good",
+    "crowd": true,
+    "pose": "up"
+   },
+   "caption": {
+    "pre": "A new year won't change you.",
+    "big": "REPS WILL.",
+    "big_at": "reps",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Start tonight and you hit January thirteen days deep.",
+   "scene": "day_streak",
+   "params": {
+    "days": 13
+   },
+   "caption": {
+    "pre": "Start tonight and you hit January",
+    "big": "13 DAYS DEEP.",
+    "big_at": "thirteen",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Train while it's empty. Build while it's quiet. Ship while they sleep.",
+   "scene": "system_blocks",
+   "caption": {
+    "pre": "Train while it's empty. Build while it's quiet.",
+    "big": "SHIP WHILE THEY SLEEP.",
+    "big_at": "ship",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so these thirteen days actually stack.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "6AM TRAINING",
+      "+20 XP"
+     ],
+     [
+      "2H ON THE PROJECT",
+      "+40 XP"
+     ],
+     [
+      "NO SCROLL NIGHT",
+      "+10 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Make these thirteen days so fucking loud... January hears you coming.",
+   "scene": "stairs",
+   "params": {
+    "from": "00",
+    "to": "13"
+   },
+   "caption": {
+    "pre": "Make these 13 days so fucking loud...",
+    "big": "JANUARY HEARS YOU COMING.",
+    "big_at": "hears",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "13 days left. Everyone's on pause. Go. 🔥\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "EVERYONE HIT PAUSE.",
+   "THAT'S YOUR",
+   "FUCKING HEAD START"
+  ]
+ }
+}

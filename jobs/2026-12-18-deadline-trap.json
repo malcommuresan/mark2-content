@@ -1,0 +1,171 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/LEJHRRqPBW89RE8PEcbP/pHz1KdEZtWUhbfwMiPJa/content.mp3?Expires=1797591600&KeyName=assets-cdn-key-1&Signature=56h4n563QseLThmAi45ULM5bRJk=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-18-deadline-trap",
+ "lines": [
+  {
+   "text": "Your \"someday\" deadline is why nothing gets done.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "SOMEDAY"
+   },
+   "caption": {
+    "pre": "Your \"someday\" deadline",
+    "big": "IS WHY NOTHING GETS DONE.",
+    "big_at": "nothing",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MIT researchers proved it... with paid proofreaders.",
+   "scene": "black",
+   "hot": [
+    "paid",
+    "proofreaders."
+   ]
+  },
+  {
+   "text": "Three long texts to fix. Three weeks.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "3 TEXTS · 3 WEEKS"
+   },
+   "caption": {
+    "pre": "Three long texts to fix.",
+    "big": "3 WEEKS.",
+    "big_at": "weeks.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Group one: everything due on the very last day.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "1 BIG DEADLINE"
+   },
+   "caption": {
+    "pre": "Group one:",
+    "big": "ALL DUE ON THE LAST DAY.",
+    "big_at": "last",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Group two: one text due every week.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "text": "1 TEXT / WEEK"
+   },
+   "caption": {
+    "pre": "Group two:",
+    "big": "ONE TEXT EVERY WEEK.",
+    "big_at": "every",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Weekly deadlines caught the most errors... and earned the most money.",
+   "scene": "domino_cascade",
+   "params": {
+    "at": 0.3
+   },
+   "caption": {
+    "pre": "Weekly deadlines caught the most errors...",
+    "big": "AND EARNED THE MOST MONEY.",
+    "big_at": "earned",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "The last-day group? Fewest errors caught. Most days late.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "The last-day group?",
+    "big": "FEWEST ERRORS. MOST DAYS LATE.",
+    "big_at": "fewest",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's your \"get in shape next year.\" One giant deadline. Zero pressure today.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "DAY",
+    "to": 365
+   },
+   "caption": {
+    "pre": "One giant deadline.",
+    "big": "ZERO PRESSURE TODAY.",
+    "big_at": "zero",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every single day has a deadline.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "20 MIN WORKOUT",
+      "+20 XP"
+     ],
+     [
+      "SEND 1 PITCH",
+      "+40 XP"
+     ],
+     [
+      "10 PAGES WRITTEN",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Shrink the deadline... or keep losing to \"later.\"",
+   "scene": "level_up",
+   "params": {
+    "from": "01",
+    "to": "02"
+   },
+   "caption": {
+    "pre": "Shrink the deadline...",
+    "big": "OR KEEP LOSING TO \"LATER\".",
+    "big_at": "losing",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "One giant deadline = zero pressure today. Shrink it. ⏳\n\n#procrastination #deadlines #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOUR \"SOMEDAY\"",
+   "DEADLINE IS",
+   "WHY YOU STALL"
+  ]
+ }
+}
