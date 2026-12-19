@@ -1,0 +1,158 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/HE4QTIevwDw1P6Q5XT4j/DwXysU43c9SZQdemePXF/content.mp3?Expires=1797843600&KeyName=assets-cdn-key-1&Signature=GAx1q9LCJ1HPf2wMps8pqiwbnNY=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-19-broken-promise",
+ "lines": [
+  {
+   "text": "You're not undisciplined. You've lied to yourself too many times.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "LIAR",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not undisciplined.",
+    "big": "YOU'VE LIED TO YOURSELF TOO MANY TIMES.",
+    "big_at": "lied",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Rochester scientists proved it... with a marshmallow.",
+   "scene": "black",
+   "hot": [
+    "marshmallow."
+   ]
+  },
+  {
+   "text": "Kids were promised better crayons.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "pose": "up",
+    "text": "BETTER CRAYONS SOON"
+   },
+   "caption": {
+    "pre": "Kids were promised",
+    "big": "BETTER CRAYONS.",
+    "big_at": "crayons.",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "For half of them... the adult came back empty-handed.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "BROKEN PROMISE"
+   },
+   "caption": {
+    "pre": "For half of them...",
+    "big": "THE ADULT CAME BACK EMPTY-HANDED.",
+    "big_at": "empty-handed.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Then: one marshmallow now, or two if you wait.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "1 NOW · 2 LATER"
+   },
+   "caption": {
+    "pre": "One marshmallow now...",
+    "big": "OR TWO IF YOU WAIT.",
+    "big_at": "two",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Lied-to kids waited three minutes. The others? Twelve.",
+   "scene": "flame_dies",
+   "caption": {
+    "pre": "Lied-to kids waited 3 minutes.",
+    "big": "THE OTHERS? 12.",
+    "big_at": "twelve.",
+    "color": "red",
+    "post": "Kidd et al., Rochester, 2013"
+   }
+  },
+  {
+   "text": "Every \"tomorrow\" you break teaches your brain: why wait?",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "TOMORROW"
+   },
+   "caption": {
+    "pre": "Every \"tomorrow\" you break teaches your brain:",
+    "big": "WHY WAIT?",
+    "big_at": "why",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you finally keep your own promises.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "10 MIN WALK",
+      "+10 XP"
+     ],
+     [
+      "READ 10 PAGES",
+      "+10 XP"
+     ],
+     [
+      "1 PROMISE KEPT",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Keep one small promise today... or keep training yourself to quit.",
+   "scene": "level_up",
+   "params": {
+    "from": "01",
+    "to": "02"
+   },
+   "caption": {
+    "pre": "Keep one small promise today...",
+    "big": "OR KEEP TRAINING YOURSELF TO QUIT.",
+    "big_at": "training",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Every broken \"tomorrow\" teaches your brain not to wait. Keep one small promise today. 🤝\n\n#discipline #selftrust #psychology #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT",
+   "UNDISCIPLINED.",
+   "YOU LIED TO YOURSELF"
+  ]
+ }
+}

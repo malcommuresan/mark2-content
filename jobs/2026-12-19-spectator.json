@@ -1,0 +1,170 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/mV7iQ1NJV5ogokFtb4Kk/GSckkH8kxRwfa1mBlkLT/content.mp3?Expires=1797843600&KeyName=assets-cdn-key-1&Signature=ZKC7u4BKDVTJVZoozRB8djNr_TI=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-19-spectator",
+ "lines": [
+  {
+   "text": "Stop being a fucking spectator in your own life.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "SPECTATOR",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Stop being a",
+    "big": "FUCKING SPECTATOR IN YOUR OWN LIFE.",
+    "big_at": "fucking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You bought a ticket... to your own game.",
+   "scene": "black",
+   "hot": [
+    "ticket...",
+    "own",
+    "game."
+   ]
+  },
+  {
+   "text": "Every night you watch strangers build their lives... from bed.",
+   "scene": "dreamer",
+   "params": {
+    "badge": "WATCHING"
+   },
+   "caption": {
+    "pre": "Every night you watch strangers build their lives...",
+    "big": "FROM BED.",
+    "big_at": "bed.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Cheering their wins. Zero reps of your own.",
+   "scene": "screen_time",
+   "params": {
+    "label": "WATCHING OTHERS",
+    "minutes": 318
+   },
+   "caption": {
+    "pre": "Cheering their wins.",
+    "big": "ZERO REPS OF YOUR OWN.",
+    "big_at": "zero",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Then one December you look up... and your scoreboard still says zero.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "DECEMBER"
+   },
+   "caption": {
+    "pre": "Then one December you look up...",
+    "big": "SCOREBOARD: ZERO.",
+    "big_at": "scoreboard",
+    "color": "red"
+   }
+  },
+  {
+   "text": "No coach is coming to sub you in.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "NO COACH. NO SUB."
+   },
+   "caption": {
+    "pre": "No coach is coming",
+    "big": "TO SUB YOU IN.",
+    "big_at": "sub",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Get off the bench. Lace up. Ship the thing.",
+   "scene": "system_blocks",
+   "caption": {
+    "pre": "Get off the bench. Lace up.",
+    "big": "SHIP THE THING.",
+    "big_at": "ship",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "The clock doesn't pause for people in the stands.",
+   "scene": "standing_still",
+   "params": {
+    "counter": "DAY",
+    "to": 365
+   },
+   "caption": {
+    "pre": "The clock doesn't pause",
+    "big": "FOR PEOPLE IN THE STANDS.",
+    "big_at": "stands.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you finally score your own points.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "GYM BEFORE 8AM",
+      "+20 XP"
+     ],
+     [
+      "SHIP 1 THING",
+      "+40 XP"
+     ],
+     [
+      "ZERO SCROLL NIGHT",
+      "+10 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Play so fucking hard... the people you used to watch start watching you.",
+   "scene": "stairs",
+   "params": {
+    "from": "00",
+    "to": "01"
+   },
+   "caption": {
+    "pre": "Play so fucking hard...",
+    "big": "THEY START WATCHING YOU.",
+    "big_at": "watching",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Get out of the stands. Your game, your points. 🏟️\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "STOP BEING A",
+   "FUCKING SPECTATOR",
+   "IN YOUR OWN LIFE"
+  ]
+ }
+}

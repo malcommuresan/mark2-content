@@ -1,0 +1,177 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/UCdzL6TzPZwcEfqLU3LQ/z9NsmWNirBX2IKJkGrkM/content.mp3?Expires=1797843600&KeyName=assets-cdn-key-1&Signature=tMdE4BkV7I9015etOtDLp9r8FHU=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-19-dont-vs-cant",
+ "lines": [
+  {
+   "text": "One word you say every day is killing your discipline.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "I CAN'T",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "One word you say every day",
+    "big": "IS KILLING YOUR DISCIPLINE.",
+    "big_at": "killing",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Two researchers proved it... with a candy bar.",
+   "scene": "black",
+   "hot": [
+    "candy",
+    "bar."
+   ]
+  },
+  {
+   "text": "Group one told themselves: \"I can't eat that.\"",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "\"I CAN'T\""
+   },
+   "caption": {
+    "pre": "Group one told themselves:",
+    "big": "\"I CAN'T EAT THAT.\"",
+    "big_at": "can't",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Group two: \"I don't eat that.\"",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "text": "\"I DON'T\""
+   },
+   "caption": {
+    "pre": "Group two:",
+    "big": "\"I DON'T EAT THAT.\"",
+    "big_at": "don't",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "Then a free snack. Chocolate... or granola?",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "CHOCOLATE OR GRANOLA?"
+   },
+   "caption": {
+    "pre": "Then a free snack.",
+    "big": "CHOCOLATE... OR GRANOLA?",
+    "big_at": "chocolate...",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "\"Can't\" picked healthy thirty-nine percent of the time. \"Don't\"? Sixty-four.",
+   "scene": "crowd_pct",
+   "params": {
+    "pct": 64,
+    "at": 2.2,
+    "source": "Patrick & Hagtvedt, J. Consumer Research, 2012"
+   },
+   "caption": {
+    "pre": "\"Can't\" picked healthy 39%.",
+    "big": "\"DON'T\"? 64%.",
+    "big_at": "sixty-four.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "\"Can't\" is a rule. \"Don't\" is who you are.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "badge": "IDENTITY"
+   },
+   "caption": {
+    "pre": "\"Can't\" is a rule.",
+    "big": "\"DON'T\" IS WHO YOU ARE.",
+    "big_at": "who",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "You're not weak. You talk like a prisoner.",
+   "scene": "domino_hesitate",
+   "params": {
+    "badge": "I CAN'T..."
+   },
+   "caption": {
+    "pre": "You're not weak.",
+    "big": "YOU TALK LIKE A PRISONER.",
+    "big_at": "prisoner.",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so \"I don't skip\" becomes your identity.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "NO SUGAR TODAY",
+      "+20 XP"
+     ],
+     [
+      "30 MIN WORKOUT",
+      "+20 XP"
+     ],
+     [
+      "1H DEEP WORK",
+      "+40 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Change one word... or keep losing the fight.",
+   "scene": "level_up",
+   "params": {
+    "from": "04",
+    "to": "05"
+   },
+   "caption": {
+    "pre": "Change one word...",
+    "big": "OR KEEP LOSING THE FIGHT.",
+    "big_at": "losing",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Stop saying \"I can't\". Say \"I don't\". One word changes who you are. 🧠\n\n#discipline #mindset #selfcontrol #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "ONE WORD",
+   "IS KILLING",
+   "YOUR DISCIPLINE"
+  ]
+ }
+}
