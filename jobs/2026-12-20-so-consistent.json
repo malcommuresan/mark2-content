@@ -1,0 +1,157 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/nqQFTyp9PC9oTU2p7DE0/cf68wr17RkamOQQFSBLo/content.mp3?Expires=1797930000&KeyName=assets-cdn-key-1&Signature=dHuYR4Uu13-zA_4Ow_F-Wpb3HbA=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-20-so-consistent",
+ "lines": [
+  {
+   "text": "Be so fucking consistent that quitting stops being an option.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "NO QUIT",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Be so",
+    "big": "FUCKING CONSISTENT THAT QUITTING STOPS BEING AN OPTION.",
+    "big_at": "fucking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Not motivated. Not inspired. Just... there.",
+   "scene": "black",
+   "hot": [
+    "just...",
+    "there."
+   ]
+  },
+  {
+   "text": "Show up tired. Show up bored. Show up when nobody claps.",
+   "scene": "day_streak",
+   "params": {
+    "days": 9
+   },
+   "caption": {
+    "pre": "Show up tired. Show up bored.",
+    "big": "SHOW UP WHEN NOBODY CLAPS.",
+    "big_at": "nobody",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Because the worst pain isn't failing...",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "NOT FAILING"
+   },
+   "caption": {
+    "pre": "Because the worst pain",
+    "big": "ISN'T FAILING...",
+    "big_at": "failing...",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "It's meeting the person you could've been... and looking away.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "badge": "WHO YOU COULD'VE BEEN"
+   },
+   "caption": {
+    "pre": "It's meeting the person you could've been...",
+    "big": "AND LOOKING AWAY.",
+    "big_at": "looking",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Every skipped day is a vote against him.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "SKIPPED"
+   },
+   "caption": {
+    "pre": "Every skipped day is",
+    "big": "A VOTE AGAINST HIM.",
+    "big_at": "vote",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Stack the days until people call it talent.",
+   "scene": "domino_cascade",
+   "params": {},
+   "caption": {
+    "pre": "Stack the days until",
+    "big": "PEOPLE CALL IT TALENT.",
+    "big_at": "talent.",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so showing up becomes the game.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "SHOW UP TIRED",
+      "+10 XP"
+     ],
+     [
+      "SHOW UP BORED",
+      "+20 XP"
+     ],
+     [
+      "DAY 100 STREAK",
+      "+40 XP"
+     ]
+    ],
+    "amount": "+40 XP"
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Stay so fucking steady... your worst day still beats your old best.",
+   "scene": "stairs",
+   "params": {
+    "from": "00",
+    "to": "01"
+   },
+   "caption": {
+    "pre": "Stay so fucking steady...",
+    "big": "YOUR WORST DAY BEATS YOUR OLD BEST.",
+    "big_at": "worst",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Not motivated. Not inspired. Just there, every day. 🧱\n\n#lockin #consistency #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "BE SO",
+   "FUCKING CONSISTENT",
+   "QUITTING ISN'T AN OPTION"
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/DiZTy5whbo70q6JSKAI0/sFNC3AC5uRmkNYGjeCrC/content.mp3?Expires=1797930000&KeyName=assets-cdn-key-1&Signature=bMnq4vQN10PlZjO3dcFCP8FhmRQ=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-20-fewer-fights",
+ "lines": [
+  {
+   "text": "You're not weak. You're fighting fights disciplined people avoid.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "WEAK?",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not weak.",
+    "big": "YOU'RE FIGHTING FIGHTS DISCIPLINED PEOPLE AVOID.",
+    "big_at": "fighting",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Psychologists proved it... with buzzing phones.",
+   "scene": "black",
+   "hot": [
+    "buzzing",
+    "phones."
+   ]
+  },
+  {
+   "text": "They pinged over two hundred people, seven times a day.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "7 PINGS A DAY"
+   },
+   "caption": {
+    "pre": "They pinged 200+ people",
+    "big": "7 TIMES A DAY.",
+    "big_at": "seven",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "What do you want right now... and are you fighting it?",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "RESISTING?"
+   },
+   "caption": {
+    "pre": "What do you want right now...",
+    "big": "AND ARE YOU FIGHTING IT?",
+    "big_at": "fighting",
+    "color": "red"
+   }
+  },
+  {
+   "text": "The most disciplined ones resisted less... because they got tempted less.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "good",
+    "pose": "up",
+    "badge": "LESS TEMPTATION"
+   },
+   "caption": {
+    "pre": "The most disciplined ones resisted less...",
+    "big": "THEY GOT TEMPTED LESS.",
+    "big_at": "tempted",
+    "color": "cyan",
+    "post": "Hofmann et al., 2012"
+   }
+  },
+  {
+   "text": "Junk in the kitchen, then you call yourself weak at midnight?",
+   "scene": "domino_hesitate",
+   "params": {
+    "badge": "MIDNIGHT"
+   },
+   "caption": {
+    "pre": "Junk in the kitchen, then you call yourself",
+    "big": "WEAK AT MIDNIGHT?",
+    "big_at": "weak",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so temptation finds no room.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "PHONE OUT OF ROOM",
+      "+10 XP"
+     ],
+     [
+      "GYM BAG BY DOOR",
+      "+10 XP"
+     ],
+     [
+      "NO JUNK AT HOME",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Build your day... or keep losing fights you never had to fight.",
+   "scene": "system_blocks",
+   "caption": {
+    "pre": "Build your day...",
+    "big": "OR KEEP LOSING FIGHTS YOU NEVER HAD TO FIGHT.",
+    "big_at": "losing",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Disciplined people don't resist more. They just set up days with less to resist. 🧱\n\n#discipline #willpower #psychology #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT WEAK.",
+   "YOU'RE FIGHTING",
+   "THE WRONG FIGHTS"
+  ]
+ }
+}
