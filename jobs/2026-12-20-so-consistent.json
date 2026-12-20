@@ -1,6 +1,6 @@
 {
  "language": "en",
- "rev": 1,
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/nqQFTyp9PC9oTU2p7DE0/cf68wr17RkamOQQFSBLo/content.mp3?Expires=1797930000&KeyName=assets-cdn-key-1&Signature=dHuYR4Uu13-zA_4Ow_F-Wpb3HbA=",
  "music": "assets/music/track.mp3",
  "music_offset": 10.0,
@@ -10,13 +10,13 @@
    "text": "Be so fucking consistent that quitting stops being an option.",
    "scene": "neon_sign",
    "params": {
-    "text": "NO QUIT",
+    "text": "DAILY",
     "mood": "bad"
    },
    "caption": {
-    "pre": "Be so",
-    "big": "FUCKING CONSISTENT THAT QUITTING STOPS BEING AN OPTION.",
-    "big_at": "fucking",
+    "pre": "Be so fucking",
+    "big": "CONSISTENT.",
+    "big_at": "consistent",
     "color": "red"
    }
   },
@@ -36,7 +36,7 @@
    },
    "caption": {
     "pre": "Show up tired. Show up bored.",
-    "big": "SHOW UP WHEN NOBODY CLAPS.",
+    "big": "NOBODY CLAPS.",
     "big_at": "nobody",
     "color": "yellow"
    }
@@ -63,8 +63,8 @@
     "badge": "WHO YOU COULD'VE BEEN"
    },
    "caption": {
-    "pre": "It's meeting the person you could've been...",
-    "big": "AND LOOKING AWAY.",
+    "pre": "Meeting who you could've been...",
+    "big": "LOOKING AWAY.",
     "big_at": "looking",
     "color": "red"
    }
@@ -76,9 +76,9 @@
     "word": "SKIPPED"
    },
    "caption": {
-    "pre": "Every skipped day is",
-    "big": "A VOTE AGAINST HIM.",
-    "big_at": "vote",
+    "pre": "Every skipped day is a vote",
+    "big": "AGAINST HIM.",
+    "big_at": "against",
     "color": "red"
    }
   },
@@ -87,8 +87,8 @@
    "scene": "domino_cascade",
    "params": {},
    "caption": {
-    "pre": "Stack the days until",
-    "big": "PEOPLE CALL IT TALENT.",
+    "pre": "Stack the days until people",
+    "big": "CALL IT TALENT.",
     "big_at": "talent.",
     "color": "cyan"
    }
@@ -129,9 +129,9 @@
     "to": "01"
    },
    "caption": {
-    "pre": "Stay so fucking steady...",
-    "big": "YOUR WORST DAY BEATS YOUR OLD BEST.",
-    "big_at": "worst",
+    "pre": "So fucking steady... worst day beats",
+    "big": "YOUR OLD BEST.",
+    "big_at": "old",
     "color": "yellow"
    }
   },

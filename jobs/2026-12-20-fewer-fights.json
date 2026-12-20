@@ -1,6 +1,6 @@
 {
  "language": "en",
- "rev": 1,
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/DiZTy5whbo70q6JSKAI0/sFNC3AC5uRmkNYGjeCrC/content.mp3?Expires=1797930000&KeyName=assets-cdn-key-1&Signature=bMnq4vQN10PlZjO3dcFCP8FhmRQ=",
  "music": "assets/music/track.mp3",
  "music_offset": 10.0,
@@ -14,9 +14,9 @@
     "mood": "bad"
    },
    "caption": {
-    "pre": "You're not weak.",
-    "big": "YOU'RE FIGHTING FIGHTS DISCIPLINED PEOPLE AVOID.",
-    "big_at": "fighting",
+    "pre": "You're not weak. You're fighting fights",
+    "big": "THEY AVOID.",
+    "big_at": "avoid.",
     "color": "red"
    }
   },
@@ -51,7 +51,7 @@
    },
    "caption": {
     "pre": "What do you want right now...",
-    "big": "AND ARE YOU FIGHTING IT?",
+    "big": "FIGHTING IT?",
     "big_at": "fighting",
     "color": "red"
    }
@@ -65,8 +65,8 @@
     "badge": "LESS TEMPTATION"
    },
    "caption": {
-    "pre": "The most disciplined ones resisted less...",
-    "big": "THEY GOT TEMPTED LESS.",
+    "pre": "The most disciplined resisted less...",
+    "big": "LESS TEMPTED.",
     "big_at": "tempted",
     "color": "cyan",
     "post": "Hofmann et al., 2012"
@@ -79,7 +79,7 @@
     "badge": "MIDNIGHT"
    },
    "caption": {
-    "pre": "Junk in the kitchen, then you call yourself",
+    "pre": "Junk in the kitchen... then you're",
     "big": "WEAK AT MIDNIGHT?",
     "big_at": "weak",
     "color": "red"
@@ -116,8 +116,8 @@
    "text": "Build your day... or keep losing fights you never had to fight.",
    "scene": "system_blocks",
    "caption": {
-    "pre": "Build your day...",
-    "big": "OR KEEP LOSING FIGHTS YOU NEVER HAD TO FIGHT.",
+    "pre": "Build your day... or keep losing",
+    "big": "USELESS FIGHTS.",
     "big_at": "losing",
     "color": "yellow"
    }

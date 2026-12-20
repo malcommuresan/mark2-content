@@ -1,6 +1,6 @@
 {
  "language": "en",
- "rev": 1,
+ "rev": 2,
  "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/LFkAO554ql0ShXoaEkwf/0LUTiCJ2rb7IsSZQ87AA/content.mp3?Expires=1797930000&KeyName=assets-cdn-key-1&Signature=CjpTBYqMt_Xf7nzPAWUucKbEI1o=",
  "music": "assets/music/track.mp3",
  "music_offset": 10.0,
@@ -10,13 +10,13 @@
    "text": "You're smart. You're driven. Your daydreams are keeping you broke.",
    "scene": "neon_sign",
    "params": {
-    "text": "DAYDREAM",
+    "text": "DREAM",
     "mood": "bad"
    },
    "caption": {
-    "pre": "You're smart. You're driven.",
-    "big": "YOUR DAYDREAMS ARE KEEPING YOU BROKE.",
-    "big_at": "daydreams",
+    "pre": "Smart. Driven. And your daydreams",
+    "big": "KEEP YOU BROKE.",
+    "big_at": "broke.",
     "color": "red"
    }
   },
@@ -33,9 +33,9 @@
    "scene": "dreamer",
    "params": {},
    "caption": {
-    "pre": "They asked how often grads fantasized about",
-    "big": "THEIR DREAM JOB.",
-    "big_at": "dream",
+    "pre": "They asked grads how often they",
+    "big": "FANTASIZED.",
+    "big_at": "fantasized",
     "color": "yellow"
    }
   },
@@ -43,8 +43,8 @@
    "text": "Two years later, the biggest dreamers had fewer offers... and lower salaries.",
    "scene": "flame_dies",
    "caption": {
-    "pre": "Two years later, the biggest dreamers had",
-    "big": "FEWER OFFERS. LOWER SALARIES.",
+    "pre": "2 years later, the big dreamers had",
+    "big": "FEWER OFFERS.",
     "big_at": "fewer",
     "color": "red",
     "post": "Oettingen & Mayer, 2002"
@@ -58,7 +58,7 @@
    },
    "caption": {
     "pre": "Your brain tastes the win...",
-    "big": "AND SKIPS THE WORK.",
+    "big": "SKIPS THE WORK.",
     "big_at": "skips",
     "color": "red"
    }
@@ -69,7 +69,7 @@
    "params": {},
    "caption": {
     "pre": "You don't need a bigger dream.",
-    "big": "YOU NEED A SMALLER STEP.",
+    "big": "SMALLER STEPS.",
     "big_at": "smaller",
     "color": "cyan"
    }
@@ -109,9 +109,9 @@
     "to": "03"
    },
    "caption": {
-    "pre": "Do one rep today...",
-    "big": "OR KEEP STARRING IN A MOVIE NOBODY WILL SEE.",
-    "big_at": "starring",
+    "pre": "Do one rep... or star in a movie",
+    "big": "NOBODY SEES.",
+    "big_at": "nobody",
     "color": "yellow"
    }
   },
