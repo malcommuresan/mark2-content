@@ -1,0 +1,159 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/bCIbTFgXL0x0tenbepw5/xyuGKhEKTWF4wiDYPdWl/content.mp3?Expires=1798016400&KeyName=assets-cdn-key-1&Signature=xh-NYQuVH0I6YhQYGSci7QKaC2g=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-21-guilt-trap",
+ "lines": [
+  {
+   "text": "Hating yourself for slacking is exactly why you keep slacking.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "GUILT",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Hating yourself for slacking",
+    "big": "KEEPS YOU SLACKING.",
+    "big_at": "keep",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Psychologists proved it... with first-year students and their midterms.",
+   "scene": "black",
+   "hot": [
+    "first-year",
+    "students"
+   ]
+  },
+  {
+   "text": "First exam. The worst procrastinators stalled... as usual.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "EXAM 1"
+   },
+   "caption": {
+    "pre": "First exam. The worst ones stalled",
+    "big": "AS USUAL.",
+    "big_at": "usual",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Some beat themselves up. Others forgave themselves.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "badge": "GUILT OR MOVE ON?"
+   },
+   "caption": {
+    "pre": "Some beat themselves up.",
+    "big": "OTHERS FORGAVE.",
+    "big_at": "others",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Next exam? The ones who let it go procrastinated less.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "text": "EXAM 2",
+    "pose": "up"
+   },
+   "caption": {
+    "pre": "Next exam? The ones who let it go",
+    "big": "STALLED LESS.",
+    "big_at": "procrastinated",
+    "color": "cyan",
+    "post": "Wohl et al., 2010"
+   }
+  },
+  {
+   "text": "Guilt feels like discipline. It's just stalling, dressed up.",
+   "scene": "couch_promise",
+   "params": {
+    "bubble": "I'M SO USELESS..."
+   },
+   "caption": {
+    "pre": "Guilt feels like discipline.",
+    "big": "IT'S STALLING.",
+    "big_at": "stalling",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You blew yesterday? Fine. Skip the drama. Do today.",
+   "scene": "domino_push",
+   "params": {},
+   "caption": {
+    "pre": "Blew yesterday? Skip the drama.",
+    "big": "DO TODAY.",
+    "big_at": "today",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so one bad day never ends the game.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "10 PUSH-UPS",
+      "+10 XP"
+     ],
+     [
+      "STUDY 25 MIN",
+      "+20 XP"
+     ],
+     [
+      "PLAN TOMORROW",
+      "+10 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Drop the guilt and move... or keep punishing yourself for nothing.",
+   "scene": "level_up",
+   "params": {
+    "from": "03",
+    "to": "04"
+   },
+   "caption": {
+    "pre": "Drop the guilt and move... or suffer",
+    "big": "FOR NOTHING.",
+    "big_at": "nothing",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Guilt isn't discipline. It's procrastination with better marketing. Do today. 🔥\n\n#procrastination #discipline #psychology #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "HATING YOURSELF",
+   "IS WHY YOU",
+   "KEEP SLACKING"
+  ]
+ }
+}

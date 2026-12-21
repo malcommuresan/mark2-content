@@ -1,0 +1,178 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/2EgBxsMwH8qmiKuzbEd4/CCitHRiltNuL0zjnNzh1/content.mp3?Expires=1798016400&KeyName=assets-cdn-key-1&Signature=IvQRdrcWg_rI0mPO9y7v-DKDEDo=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-21-check-the-score",
+ "lines": [
+  {
+   "text": "You're not stuck. You're scared to look at the score.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "SCORE",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not stuck. You're",
+    "big": "SCARED TO LOOK.",
+    "big_at": "scared",
+    "color": "red"
+   }
+  },
+  {
+   "text": "A hundred thirty-eight studies show... what that's costing you.",
+   "scene": "black",
+   "hot": [
+    "costing",
+    "you"
+   ]
+  },
+  {
+   "text": "Nearly twenty thousand people. All chasing a goal.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "138 STUDIES"
+   },
+   "caption": {
+    "pre": "Nearly",
+    "big": "20,000 PEOPLE.",
+    "big_at": "twenty",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Some tracked their progress. The rest just hoped.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "badge": "TRACK OR HOPE?"
+   },
+   "caption": {
+    "pre": "Some tracked their progress. The rest",
+    "big": "JUST HOPED.",
+    "big_at": "hoped",
+    "color": "red"
+   }
+  },
+  {
+   "text": "The trackers won more. Writing it down? Even stronger.",
+   "scene": "stairs",
+   "params": {
+    "from": "01",
+    "to": "02"
+   },
+   "caption": {
+    "pre": "The trackers won more. Even more if",
+    "big": "WRITTEN DOWN.",
+    "big_at": "writing",
+    "color": "cyan",
+    "post": "Harkin et al., 2016"
+   }
+  },
+  {
+   "text": "But you? You dodge the bank app. The gym log. The calendar.",
+   "scene": "goal_list",
+   "params": {
+    "items": [
+     "THE BANK APP",
+     "THE GYM LOG",
+     "THE CALENDAR",
+     "SCREEN TIME"
+    ]
+   },
+   "caption": {
+    "pre": "But you?",
+    "big": "YOU DODGE IT.",
+    "big_at": "dodge",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You know the number is ugly. That's why you won't check.",
+   "scene": "screen_time",
+   "params": {
+    "minutes": 372
+   },
+   "caption": {
+    "pre": "You know the number",
+    "big": "IS UGLY.",
+    "big_at": "ugly",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so the score is in your face.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "LOG WORKOUT",
+      "+10 XP"
+     ],
+     [
+      "LOG SPENDING",
+      "+10 XP"
+     ],
+     [
+      "STUDY 25 MIN",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Check the score... or keep losing a game you won't even watch.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "LOG WORKOUT",
+      "+10 XP"
+     ],
+     [
+      "LOG SPENDING",
+      "+10 XP"
+     ],
+     [
+      "STUDY 25 MIN",
+      "+20 XP"
+     ]
+    ],
+    "amount": "+20 XP"
+   },
+   "caption": {
+    "pre": "Check the score... or",
+    "big": "KEEP LOSING.",
+    "big_at": "losing",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "The number you refuse to check is the one running your life. 📉\n\n#discipline #goals #psychology #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT STUCK.",
+   "YOU'RE SCARED",
+   "OF THE SCORE"
+  ]
+ }
+}

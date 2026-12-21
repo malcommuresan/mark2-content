@@ -1,0 +1,170 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/q3sITYAfFUafvmC3668u/0BoXLZ05JhSAaDitNjsG/content.mp3?Expires=1798016400&KeyName=assets-cdn-key-1&Signature=apMUp8vRVzcZC-Gpe56U8Bm8k5M=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-21-no-deals",
+ "lines": [
+  {
+   "text": "Stop fucking negotiating with yourself. You lose every time.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "DEAL?",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "Stop fucking negotiating.",
+    "big": "YOU LOSE.",
+    "big_at": "lose",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Five more minutes. One more episode. After the holidays.",
+   "scene": "black",
+   "hot": [
+    "after",
+    "the",
+    "holidays"
+   ]
+  },
+  {
+   "text": "Same meeting every morning. You versus the softest voice in your head.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "badge": "YOU VS YOU"
+   },
+   "caption": {
+    "pre": "Every morning. You versus the",
+    "big": "SOFTEST VOICE.",
+    "big_at": "softest",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "It knows your price. A warm blanket and a scroll.",
+   "scene": "dreamer",
+   "params": {
+    "badge": "5 MORE MINUTES"
+   },
+   "caption": {
+    "pre": "It knows your price.",
+    "big": "A WARM BLANKET.",
+    "big_at": "warm",
+    "color": "red"
+   }
+  },
+  {
+   "text": "You're not tired. You're for sale. Cheap.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "SOLD"
+   },
+   "caption": {
+    "pre": "You're not tired. You're",
+    "big": "FOR SALE.",
+    "big_at": "sale",
+    "color": "red"
+   }
+  },
+  {
+   "text": "Remember the week you didn't ask how you felt? You were dangerous.",
+   "scene": "day_streak",
+   "params": {
+    "days": 7
+   },
+   "caption": {
+    "pre": "The week you didn't ask how you felt?",
+    "big": "DANGEROUS.",
+    "big_at": "dangerous",
+    "color": "cyan"
+   }
+  },
+  {
+   "text": "That's still you. Buried under a thousand tiny surrenders.",
+   "scene": "calendar_flip",
+   "params": {
+    "word": "GAVE IN"
+   },
+   "caption": {
+    "pre": "That's still you. Buried under",
+    "big": "TINY SURRENDERS.",
+    "big_at": "tiny",
+    "color": "red"
+   }
+  },
+  {
+   "text": "End the talks. Feet on the floor. Shoes on. Out the door.",
+   "scene": "domino_push",
+   "params": {},
+   "caption": {
+    "pre": "Feet on the floor. Shoes on.",
+    "big": "END THE TALKS.",
+    "big_at": "end",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so there's nothing left to debate.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "UP AT FIRST ALARM",
+      "+20 XP"
+     ],
+     [
+      "TRAIN 45 MIN",
+      "+40 XP"
+     ],
+     [
+      "NO PHONE TILL 9",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Keep your word so fucking hard... your excuses stop calling.",
+   "scene": "level_up",
+   "params": {
+    "from": "06",
+    "to": "07"
+   },
+   "caption": {
+    "pre": "Keep your word so fucking hard...",
+    "big": "EXCUSES QUIT.",
+    "big_at": "excuses",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "You don't need more motivation. You need to stop taking the deal. 🤝🚫\n\n#lockin #discipline #noexcuses #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "STOP FUCKING",
+   "NEGOTIATING",
+   "WITH YOURSELF"
+  ]
+ }
+}
