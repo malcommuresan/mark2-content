@@ -1,0 +1,150 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/y6QAAKFOnCZgS3mWKMd9/Qv5PRwgQ2B3kPwRwWTix/content.mp3?Expires=1798102800&KeyName=assets-cdn-key-1&Signature=fRAHkAwKVECGC3D1xB_McWr5_9A=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-22-three-minutes",
+ "lines": [
+  {
+   "text": "You're not busy. You're interrupted every three minutes.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "BUSY?",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You're not busy. You're",
+    "big": "INTERRUPTED.",
+    "big_at": "interrupted",
+    "color": "red"
+   }
+  },
+  {
+   "text": "A researcher proved it... with a stopwatch.",
+   "scene": "black",
+   "hot": [
+    "stopwatch"
+   ]
+  },
+  {
+   "text": "Time on one task before switching? About three minutes.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "3 MIN"
+   },
+   "caption": {
+    "pre": "Time on one task?",
+    "big": "ABOUT 3 MINUTES.",
+    "big_at": "about",
+    "color": "red",
+    "post": "Gloria Mark, UC Irvine"
+   }
+  },
+  {
+   "text": "After an interruption? Often twenty minutes to get back.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "bad",
+    "badge": "20 MIN TO RETURN"
+   },
+   "caption": {
+    "pre": "After an interruption?",
+    "big": "20 MINUTES BACK.",
+    "big_at": "twenty",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "One text. One tab. Morning gone.",
+   "scene": "goal_list",
+   "params": {
+    "items": [
+     "ONE TEXT",
+     "ONE TAB",
+     "ONE QUICK CHECK",
+     "ONE MORE TAB"
+    ]
+   },
+   "caption": {
+    "pre": "One text. One tab.",
+    "big": "MORNING GONE.",
+    "big_at": "morning",
+    "color": "red"
+   }
+  },
+  {
+   "text": "That's not multitasking. That's bleeding.",
+   "scene": "screen_time",
+   "params": {
+    "minutes": 372
+   },
+   "caption": {
+    "pre": "That's not multitasking.",
+    "big": "THAT'S BLEEDING.",
+    "big_at": "bleeding",
+    "color": "red"
+   }
+  },
+  {
+   "text": "MARK II turns goals into daily missions, with XP and levels, so you know your next move.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "PHONE IN OTHER ROOM",
+      "+10 XP"
+     ],
+     [
+      "DEEP WORK 25 MIN",
+      "+30 XP"
+     ],
+     [
+      "ONE TAB ONLY",
+      "+10 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Guard your focus... or keep losing it three minutes at a time.",
+   "scene": "level_up",
+   "params": {
+    "from": "04",
+    "to": "05"
+   },
+   "caption": {
+    "pre": "Guard your focus... or keep",
+    "big": "LOSING IT.",
+    "big_at": "losing",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "You're not busy. You're interrupted. Guard your focus like it's money. 🎯\n\n#focus #productivity #psychology #discipline #levelup",
+ "cover": {
+  "title": [
+   "YOU'RE NOT BUSY.",
+   "YOU'RE INTERRUPTED",
+   "EVERY 3 MINUTES"
+  ]
+ }
+}

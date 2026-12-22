@@ -1,0 +1,173 @@
+{
+ "language": "en",
+ "rev": 1,
+ "audio_url": "https://elevenlabsusercontent.com/database/workspace/2cb9986316804b28bdb4c8088c6b252e/content_generation/spmFWACZ01VHAZBXuEjZ/HqzCvHogpPWIzMNBMUbX/content.mp3?Expires=1798102800&KeyName=assets-cdn-key-1&Signature=KXl-nMwlewFPZjA6AZ0KJngV1-g=",
+ "music": "assets/music/track.mp3",
+ "music_offset": 10.0,
+ "id": "2026-12-22-open-loop",
+ "lines": [
+  {
+   "text": "You can't start because you think you have to finish.",
+   "scene": "neon_sign",
+   "params": {
+    "text": "FINISH?",
+    "mood": "bad"
+   },
+   "caption": {
+    "pre": "You can't start because you think",
+    "big": "YOU MUST FINISH.",
+    "big_at": "finish",
+    "color": "red"
+   }
+  },
+  {
+   "text": "A psychologist proved the opposite... with waiters.",
+   "scene": "black",
+   "hot": [
+    "opposite",
+    "waiters"
+   ]
+  },
+  {
+   "text": "They remembered every unpaid order.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "neutral",
+    "text": "UNPAID"
+   },
+   "caption": {
+    "pre": "They remembered every",
+    "big": "UNPAID ORDER.",
+    "big_at": "unpaid",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "Bill paid? Gone.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "bad",
+    "text": "PAID"
+   },
+   "caption": {
+    "pre": "Bill paid?",
+    "big": "GONE.",
+    "big_at": "gone",
+    "color": "red"
+   }
+  },
+  {
+   "text": "In the lab, unfinished tasks were recalled almost twice as often.",
+   "scene": "text_badge",
+   "params": {
+    "mood": "good",
+    "text": "2X REMEMBERED",
+    "pose": "up"
+   },
+   "caption": {
+    "pre": "Unfinished tasks were recalled",
+    "big": "ALMOST 2X MORE.",
+    "big_at": "twice",
+    "color": "cyan",
+    "post": "Zeigarnik, 1927"
+   }
+  },
+  {
+   "text": "Your brain hates open loops.",
+   "scene": "spotlight",
+   "params": {
+    "mood": "neutral",
+    "badge": "OPEN LOOP"
+   },
+   "caption": {
+    "pre": "Your brain hates",
+    "big": "OPEN LOOPS.",
+    "big_at": "open",
+    "color": "red"
+   }
+  },
+  {
+   "text": "So start badly. Two minutes.",
+   "scene": "domino_push",
+   "params": {},
+   "caption": {
+    "pre": "So start badly.",
+    "big": "TWO MINUTES.",
+    "big_at": "two",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "MARK II turns goals into daily missions, with XP and levels, so a loop always pulls you back.",
+   "scene": "missions",
+   "params": {
+    "items": [
+     [
+      "OPEN THE DOC",
+      "+10 XP"
+     ],
+     [
+      "WRITE 2 MINUTES",
+      "+10 XP"
+     ],
+     [
+      "LEAVE IT HALF DONE",
+      "+20 XP"
+     ]
+    ]
+   },
+   "caption": {
+    "pre": "MARK II turns your goals into",
+    "big": "DAILY MISSIONS.",
+    "big_at": "missions,",
+    "color": "cyan",
+    "post": "XP. Levels."
+   }
+  },
+  {
+   "text": "Open the loop... or wait forever for the mood.",
+   "scene": "xp_gain",
+   "params": {
+    "items": [
+     [
+      "OPEN THE DOC",
+      "+10 XP"
+     ],
+     [
+      "WRITE 2 MINUTES",
+      "+10 XP"
+     ],
+     [
+      "LEAVE IT HALF DONE",
+      "+20 XP"
+     ]
+    ],
+    "amount": "+20 XP"
+   },
+   "caption": {
+    "pre": "Open the loop... or",
+    "big": "WAIT FOREVER.",
+    "big_at": "wait",
+    "color": "yellow"
+   }
+  },
+  {
+   "text": "That's why I built... MARK II.",
+   "scene": "phone_app",
+   "caption": {
+    "pre": "That's why I built",
+    "big": "MARK II.",
+    "big_at": "mark",
+    "color": "cyan"
+   }
+  }
+ ],
+ "caption": "Finishing was never the hard part. Starting is. So start badly. 🔁\n\n#procrastination #psychology #discipline #selfimprovement #levelup",
+ "cover": {
+  "title": [
+   "YOU CAN'T START",
+   "BECAUSE YOU THINK",
+   "YOU MUST FINISH"
+  ]
+ }
+}
