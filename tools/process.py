@@ -1,10 +1,11 @@
 """GitHub Actions entry point: render every job in jobs/ that has no video yet.
 
 For each jobs/<id>.json without status/<id>.json:
-  download the voice (audio_url), transcribe it with word timings, render the video and the cover,
+  get the voice (voices/<id>.mp3 if already made, else audio_url, else one ElevenLabs text-to-speech call
+  from job.tts with the ELEVENLABS_API_KEY secret; the mp3 is kept in voices/ so a re-render never pays twice), transcribe it with word timings, render the video and the cover,
   attach both to a GitHub release named <id>, and write status/<id>.json with the public links.
 """
-import json, os, subprocess, sys, urllib.request, glob
+import json, os, subprocess, sys, urllib.request, urllib.error, glob
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'malcommuresan/mark2-content')
 
@@ -21,6 +22,45 @@ def transcribe(audio, lang):
             words.append({'w': w.word.strip(), 's': round(w.start, 3), 'e': round(w.end, 3)})
     return words
 
+XI = 'https://api.elevenlabs.io/v1'
+
+def xi_request(path, body=None):
+    key = os.environ.get('ELEVENLABS_API_KEY')
+    if not key:
+        raise RuntimeError('ELEVENLABS_API_KEY secret is missing in the repository (Settings > Secrets and variables > Actions)')
+    req = urllib.request.Request(XI + path, data=json.dumps(body).encode() if body is not None else None,
+                                 headers={'xi-api-key': key, 'Content-Type': 'application/json', 'Accept': '*/*'},
+                                 method='POST' if body is not None else 'GET')
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            return r.read()
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f'ElevenLabs {e.code} on {path}: {e.read()[:300]!r}')
+
+def credits_left():
+    try:
+        sub = json.loads(xi_request('/user/subscription'))
+        return sub.get('character_limit', 0) - sub.get('character_count', 0)
+    except Exception as e:
+        print('credits check failed:', e, flush=True); return None
+
+def voice_for(job, jid, audio):
+    """Get the voice: reuse voices/<id>.mp3 if it exists (never pay twice), else audio_url, else ONE ElevenLabs call."""
+    kept = f'voices/{jid}.mp3'
+    if os.path.exists(kept):
+        subprocess.run(['cp', kept, audio], check=True); return
+    if job.get('audio_url'):
+        urllib.request.urlretrieve(job['audio_url'], audio); return
+    t = job.get('tts')
+    if not t or not t.get('text'):
+        raise RuntimeError('job has neither audio_url nor tts.text')
+    voice = t.get('voice_id', 'QAmlwgbPtjxpk7u98Qs9')
+    body = {'text': t['text'], 'model_id': t.get('model_id', 'eleven_v4')}
+    data = xi_request(f'/text-to-speech/{voice}?output_format=mp3_44100_128', body)  # one take, no retry
+    os.makedirs('voices', exist_ok=True)
+    open(kept, 'wb').write(data)
+    subprocess.run(['cp', kept, audio], check=True)
+
 def main():
     os.makedirs('status', exist_ok=True); os.makedirs('work', exist_ok=True)
     def done(p):
@@ -34,7 +74,7 @@ def main():
         print('==>', jid, flush=True)
         audio = f'work/{jid}.mp3'
         try:
-            urllib.request.urlretrieve(job['audio_url'], audio)
+            voice_for(job, jid, audio)
             m = job.get('music')
             if m and not os.path.exists(m):
                 if not job.get('music_url'):
@@ -53,6 +93,8 @@ def main():
             base = f'https://github.com/{REPO}/releases/download/{jid}'
             status = {'id': jid, 'ok': True, 'video_url': f'{base}/{jid}.mp4', 'cover_url': f'{base}/{jid}.jpg',
                       'caption': job.get('caption', ''), 'publish_at': job.get('publish_at'), 'published': False}
+            if job.get('tts') and not job.get('audio_url'):
+                status['elevenlabs_credits_left'] = credits_left()
         except Exception as e:
             status = {'id': jid, 'ok': False, 'error': repr(e)[:500]}
             print('FAILED', jid, e, flush=True)

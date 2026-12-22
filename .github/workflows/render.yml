@@ -27,10 +27,11 @@ jobs:
       - name: Render new jobs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python tools/process.py
       - name: Save status
         run: |
           git config user.name "mark2-bot"
           git config user.email "mark2-bot@users.noreply.github.com"
-          git add status assets/music 2>/dev/null || git add status
+          git add status voices assets/music 2>/dev/null || git add status voices 2>/dev/null || git add status
           git diff --cached --quiet || (git commit -m "render status" && git pull --rebase -q && git push)
