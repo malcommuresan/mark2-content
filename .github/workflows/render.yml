@@ -24,6 +24,9 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-small
+      - name: Install the film renderer
+        run: |
+          if grep -lq '"stage": *"film"' jobs/*.json; then cd motion && npm ci --no-audit --no-fund && npm install --no-save --no-audit --no-fund playwright@1.55.0 && npx playwright install --with-deps chromium; fi
       - name: Render new jobs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

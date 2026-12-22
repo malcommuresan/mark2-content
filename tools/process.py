@@ -61,6 +61,16 @@ def voice_for(job, jid, audio):
     open(kept, 'wb').write(data)
     subprocess.run(['cp', kept, audio], check=True)
 
+def release(job, jid, out, cover):
+    if subprocess.run(['gh', 'release', 'view', jid], capture_output=True).returncode == 0:
+        subprocess.run(['gh', 'release', 'upload', jid, out, cover, '--clobber'], check=True)  # re-render (rev bump)
+    else:
+        subprocess.run(['gh', 'release', 'create', jid, out, cover, '--title', jid, '--notes', job.get('caption', '')], check=True)
+
+def publish(job, jid, out, cover):
+    release(job, jid, out, cover); base = f'https://github.com/{REPO}/releases/download/{jid}'
+    json.dump({'id': jid, 'ok': True, 'stage': 'film', 'video_url': f'{base}/{jid}.mp4', 'cover_url': f'{base}/{jid}.jpg', 'caption': job.get('caption', ''), 'elevenlabs_credits_left': credits_left(), 'published': False}, open(f'status/{jid}.json', 'w'), indent=1)
+
 def main():
     os.makedirs('status', exist_ok=True); os.makedirs('work', exist_ok=True)
     def done(p):
@@ -76,6 +86,9 @@ def main():
         print('==>', jid, flush=True)
         audio = f'work/{jid}.mp3'
         try:
+            if job.get('stage') == 'film':  # hand-animated stick film: motion/videos/<id>/scene.js, voice already in voices/
+                out, cover = f'work/{jid}.mp4', f'work/{jid}.jpg'
+                subprocess.run([sys.executable, 'motion/build.py', jid, out, cover], check=True); publish(job, jid, out, cover); continue
             voice_for(job, jid, audio)
             m = job.get('music')
             if m and not os.path.exists(m):
@@ -92,10 +105,7 @@ def main():
             out, cover = f'work/{jid}.mp4', f'work/{jid}.jpg'
             subprocess.run([sys.executable, 'engine/run.py', path, '--audio', audio, '--words', f'work/{jid}.words.json',
                             '--out', out, '--cover', cover], check=True)
-            if subprocess.run(['gh', 'release', 'view', jid], capture_output=True).returncode == 0:
-                subprocess.run(['gh', 'release', 'upload', jid, out, cover, '--clobber'], check=True)  # re-render (rev bump)
-            else:
-                subprocess.run(['gh', 'release', 'create', jid, out, cover, '--title', jid, '--notes', job.get('caption', '')], check=True)
+            release(job, jid, out, cover)
             base = f'https://github.com/{REPO}/releases/download/{jid}'
             status = {'id': jid, 'ok': True, 'video_url': f'{base}/{jid}.mp4', 'cover_url': f'{base}/{jid}.jpg',
                       'caption': job.get('caption', ''), 'publish_at': job.get('publish_at'), 'published': False}
