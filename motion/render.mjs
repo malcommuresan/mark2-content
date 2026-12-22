@@ -1,7 +1,7 @@
 // node render.mjs <video-id> [--still 1.2,5.5] [--from a --to b] [--scale .5] [--out file]
 // Bundles videos/<id>/scene.js, plays it frame by frame in headless Chromium and pipes the frames to ffmpeg.
 import { createRequire } from 'module'; import http from 'http'; import fs from 'fs'; import path from 'path'; import { spawn } from 'child_process'; import * as esbuild from 'esbuild';
-const require = createRequire(import.meta.url); const { chromium } = require('playwright');
+const require = createRequire(import.meta.url); let pw; try { pw = require('playwright-core'); } catch { pw = require('playwright'); } const { chromium } = pw;
 const id = process.argv[2], arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i > 0 ? process.argv[i + 1] : d; };
 const root = path.dirname(new URL(import.meta.url).pathname), scale = +arg('scale', 1), W = Math.round(1080 * scale), H = Math.round(1920 * scale), FPS = 30;
 const T00 = Date.now();
@@ -9,7 +9,7 @@ const js = (await esbuild.build({ entryPoints: [`${root}/videos/${id}/scene.js`]
 const vf = `${root}/videos/${id}/voice.wav`, VO = fs.existsSync(vf) ? (fs.statSync(vf).size - 78) / 176400 : 0;
 const html = `<!doctype html><meta charset=utf8><body style="margin:0;background:#000"><canvas id=gl width=${W} height=${H}></canvas><canvas id=out width=${W} height=${H}></canvas><script>window.SCALE=${scale};window.FAST=${process.argv.includes('--fast')};window.VO=${VO}</script><script type=module src=/scene.js></script>`;
 const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') { r.setHeader('content-type', 'text/html'); return r.end(html); } if (u === '/scene.js') { r.setHeader('content-type', 'text/javascript'); return r.end(js); } const f = path.join(root, path.normalize(u)); if (!f.startsWith(root) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); } r.end(fs.readFileSync(f)); }).listen(0);
-const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage(); p.setDefaultTimeout(0);
+const b = await chromium.launch({ ...(process.env.CHROME_BIN ? { executablePath: process.env.CHROME_BIN } : {}), args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage(); p.setDefaultTimeout(0);
 p.on('console', m => { if (m.type() === 'error' || process.env.DEBUG) console.error(((Date.now() - T00) / 1000).toFixed(1), 'page:', m.text()); }); p.on('pageerror', e => { console.error('PAGE ERROR', e.stack || e.message); process.exit(1); });
 await p.goto(`http://localhost:${srv.address().port}/`); await p.waitForFunction(() => window.ready); const D = await p.evaluate(() => window.duration);
 const grab = async (t, q) => Buffer.from(await p.evaluate(([t, q]) => window.frame(t, q), [t, q]), 'base64');
