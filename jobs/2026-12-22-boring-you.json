@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-22-boring-you",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[serious] The most boring version of you is the one who wins. Four versions of you. Same wall. Same day. Motivated you goes first. Sprinting. Screaming. Unstoppable. Day three... he's on fire. Day four... he's gone. Perfect you is still on the ground. Choosing the shoes. Scrolling you stopped for five minutes. That was in March. And boring you? One step. Every day. Nobody claps. Rain. One step. Tired. One step. Alone. One step. Then the clouds end... and there's nobody above him. MARK II turns goals into daily missions, with XP and levels, so every step counts. Be boring today... or start over every Monday. That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "The most boring version of you is the one who wins."
+  },
+  {
+   "text": "Four versions of you. Same wall. Same day."
+  },
+  {
+   "text": "Motivated you goes first. Sprinting. Screaming. Unstoppable."
+  },
+  {
+   "text": "Day three... he's on fire. Day four... he's gone."
+  },
+  {
+   "text": "Perfect you is still on the ground. Choosing the shoes."
+  },
+  {
+   "text": "Scrolling you stopped for five minutes. That was in March."
+  },
+  {
+   "text": "And boring you? One step. Every day. Nobody claps."
+  },
+  {
+   "text": "Rain. One step. Tired. One step. Alone. One step."
+  },
+  {
+   "text": "Then the clouds end... and there's nobody above him."
+  },
+  {
+   "text": "MARK II turns goals into daily missions, with XP and levels, so every step counts."
+  },
+  {
+   "text": "Be boring today... or start over every Monday."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}

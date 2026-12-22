@@ -65,7 +65,9 @@ def main():
     os.makedirs('status', exist_ok=True); os.makedirs('work', exist_ok=True)
     def done(p):
         st = 'status/' + os.path.basename(p)
-        return os.path.exists(st) and json.load(open(st)).get('ok')
+        if not os.path.exists(st): return False
+        s = json.load(open(st))
+        return s.get('ok') and not (s.get('stage') == 'voice' and json.load(open(p)).get('stage') != 'voice')
     todo = [p for p in sorted(glob.glob('jobs/*.json')) if not done(p)]
     if not todo:
         print('nothing to render'); return
@@ -83,6 +85,10 @@ def main():
                 urllib.request.urlretrieve(job['music_url'], m)
             words = transcribe(audio, job.get('language', 'en'))
             json.dump(words, open(f'work/{jid}.words.json', 'w'))
+            if job.get('stage') == 'voice':  # only the voice and its word timings, the film is animated afterwards
+                os.makedirs('voices', exist_ok=True); json.dump(words, open(f'voices/{jid}.words.json', 'w'))
+                json.dump({'id': jid, 'ok': True, 'stage': 'voice', 'elevenlabs_credits_left': credits_left()}, open(f'status/{jid}.json', 'w'), indent=1)
+                continue
             out, cover = f'work/{jid}.mp4', f'work/{jid}.jpg'
             subprocess.run([sys.executable, 'engine/run.py', path, '--audio', audio, '--words', f'work/{jid}.words.json',
                             '--out', out, '--cover', cover], check=True)
