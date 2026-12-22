@@ -1,0 +1,17 @@
+// node render.mjs <video-id> [--still 1.2,5.5] [--from a --to b] [--scale .5] [--out file]
+// Bundles videos/<id>/scene.js, plays it frame by frame in headless Chromium and pipes the frames to ffmpeg.
+import { createRequire } from 'module'; import http from 'http'; import fs from 'fs'; import path from 'path'; import { spawn } from 'child_process'; import * as esbuild from 'esbuild';
+const require = createRequire(import.meta.url); const { chromium } = require('playwright');
+const id = process.argv[2], arg = (n, d) => { const i = process.argv.indexOf('--' + n); return i > 0 ? process.argv[i + 1] : d; };
+const root = path.dirname(new URL(import.meta.url).pathname), scale = +arg('scale', 1), W = Math.round(1080 * scale), H = Math.round(1920 * scale), FPS = 30;
+const T00 = Date.now();
+const js = (await esbuild.build({ entryPoints: [`${root}/videos/${id}/scene.js`], bundle: true, write: false, format: 'esm', minify: true, nodePaths: [`${root}/node_modules`], plugins: [{ name: 'local-opentype', setup(b) { b.onResolve({ filter: /cdn\.jsdelivr.*opentype/ }, () => ({ path: require.resolve('opentype.js/dist/opentype.module.js') })); } }] })).outputFiles[0].text;
+const html = `<!doctype html><meta charset=utf8><body style="margin:0;background:#000"><canvas id=gl width=${W} height=${H}></canvas><canvas id=out width=${W} height=${H}></canvas><script type=module src=/scene.js></script>`;
+const srv = http.createServer((q, r) => { const u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') { r.setHeader('content-type', 'text/html'); return r.end(html); } if (u === '/scene.js') { r.setHeader('content-type', 'text/javascript'); return r.end(js); } const f = path.join(root, path.normalize(u)); if (!f.startsWith(root) || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); } r.end(fs.readFileSync(f)); }).listen(0);
+const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage(); p.setDefaultTimeout(0);
+p.on('console', m => { if (m.type() === 'error' || process.env.DEBUG) console.error(((Date.now() - T00) / 1000).toFixed(1), 'page:', m.text()); }); p.on('pageerror', e => { console.error('PAGE ERROR', e.stack || e.message); process.exit(1); });
+await p.goto(`http://localhost:${srv.address().port}/`); await p.waitForFunction(() => window.ready); const D = await p.evaluate(() => window.duration);
+const grab = async (t, q) => Buffer.from(await p.evaluate(([t, q]) => window.frame(t, q), [t, q]), 'base64');
+if (arg('still')) { const d = arg('out', '/tmp/stills'); fs.mkdirSync(d, { recursive: true }); for (const t of arg('still').split(',')) { fs.writeFileSync(`${d}/${(+t).toFixed(2).padStart(5, '0')}.jpg`, await grab(+t, .9)); } }
+else { const out = arg('out', 'out.mp4'), a = Math.round(+arg('from', 0) * FPS), z = Math.round(+arg('to', D) * FPS); const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] }); const T0 = Date.now(); for (let i = a; i < z; i++) { const buf = await grab(i / FPS, .95); if (!ff.stdin.write(buf)) await new Promise(r => ff.stdin.once('drain', r)); if ((i - a) % 60 === 0) console.log(i - a, '/', z - a, ((Date.now() - T0) / 1000 / (i - a + 1)).toFixed(2), 's/frame'); } ff.stdin.end(); await new Promise(r => ff.on('close', r)); }
+await b.close(); srv.close();

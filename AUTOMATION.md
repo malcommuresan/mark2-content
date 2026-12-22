@@ -1,6 +1,6 @@
-# Daily run: 3 MARK II videos
+# Daily run: 2 MARK II videos
 
-Each daily run makes 3 new videos (2 regular ones + 1 "F-bomb lock-in" speech, see 2b) and schedules them through Buffer (YouTube fallback: Metricool, see step 5). Follow every step; don't ask the user anything (nobody is watching). If a step fails, retry once, then finish what you can and report clearly.
+Each daily run makes 2 new videos (1 regular one at 12:30 + 1 "F-bomb lock-in" speech at 18:30, see 2b) and schedules them through Buffer (YouTube fallback: Metricool, see step 5). Follow every step; don't ask the user anything (nobody is watching). If a step fails, retry once, then finish what you can and report clearly.
 
 ## 0. Setup
 - add_repo malcommuresan/mark2-content with access "push", clone it, work inside it.
@@ -24,7 +24,7 @@ Each daily run makes 3 new videos (2 regular ones + 1 "F-bomb lock-in" speech, s
 - Each line gets a `scene` from PRESETS (or `"black"` for a black screen with word-by-word subtitles; use `hot` for red words) and a `caption` {pre, big, post, big_at, color}. Use 1–2 black lines right after the hook.
 - Line 1 = hook. It must make sense with the sound off.
 
-## 2b. Video 3: the "F-bomb lock-in" speech (English)
+## 2b. Video 2: the "F-bomb lock-in" speech (English)
 - Pick one top-viewed direct "you" speech from the Monid results of step 1 (comeback, wasted time, people passing you, discipline) and get its transcript. Reuse ONLY its structure (the order of its beats) and its energy. Every sentence must be newly written: never copy or translate its lines or its payoff line.
 - Example of the target (2026-12-11-comeback): "Your comeback has to be so fucking brutal they won't recognize you. Enough. You've burned enough years warming up. Meanwhile, people with half your talent... lapped you. [...] Make this year so fucking good... the bad ones become your origin story."
 - Exactly 2 "fucking": one in the hook (line 1), one in the closer just before the final line. No other swearing, and never aimed at a group of people. Write "FUCKING" uncensored in captions/cover only where the voice says it.
@@ -45,7 +45,7 @@ Each daily run makes 3 new videos (2 regular ones + 1 "F-bomb lock-in" speech, s
   - If `ok` is false: read the error, fix the job or the engine, bump `rev` and push again.
 
 ## 5. Schedule (Buffer MCP; since 2026-12-22)
-Publishing now goes through **Buffer** (organization "My organization" `6b2a3ae9700e8107b89ce3d3`). Video 1 goes at 12:30, video 2 at 18:30, video 3 at 21:00 (Europe/Paris, same day).
+Publishing now goes through **Buffer** (organization "My organization" `6b2a3ae9700e8107b89ce3d3`). Video 1 (regular) goes at 12:30, video 2 (F-bomb lock-in) at 18:30 (Europe/Paris, same day).
 - Channels: Instagram `mark2_ai` = `6b2a3bba01be4a856cae1c40`, TikTok `getmark2.app` = `6b2a3c4101be4a856cae273c`, YouTube `Mark II ™` = `6b2a3c8001be4a856cae2e72`.
 - First check `list_posts` (dueAt = that day, status scheduled/sent) AND Metricool `getScheduledPosts` for the day: if a slot is already taken, skip making the video for that slot and say so.
 - `upload_asset` with `url` = the release `video_url` (one upload per video, reuse the asset id on the 3 channels).
@@ -53,7 +53,7 @@ Publishing now goes through **Buffer** (organization "My organization" `6b2a3ae9
   - Instagram: `{"instagram": {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}}`
   - TikTok: `{"tiktok": {"title": "<short title>", "isAiGenerated": true}}`
   - YouTube: `{"youtube": {"type": "short", "title": "<Title Case title> #shorts", "categoryId": "27", "privacy": "public", "madeForKids": false}}`
-- **Buffer allows only 1 YouTube post per day** on this account. Put video 1 on YouTube through Buffer; for the other videos, schedule YouTube only through Metricool (blogId `8735876`, `providers: [{"network": "youtube"}]`, only `youtubeData`, format below).
+- **Buffer allows only 1 YouTube post per day** on this account. Put video 1 on YouTube through Buffer; for video 2, schedule YouTube only through Metricool (blogId `8735876`, `providers: [{"network": "youtube"}]`, only `youtubeData`, format below).
 - Buffer free plan: max 10 scheduled posts at a time.
 
 ### Metricool (YouTube fallback only) — `createScheduledPost` with blogId `8735876`, `info` (JSON string):
