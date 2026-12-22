@@ -44,8 +44,19 @@ Each daily run makes 3 new videos (2 regular ones + 1 "F-bomb lock-in" speech, s
 - Then `git pull` every minute until `status/<id>.json` exists (up to 20 min).
   - If `ok` is false: read the error, fix the job or the engine, bump `rev` and push again.
 
-## 5. Schedule (Metricool MCP)
-`createScheduledPost` with blogId `8735876`. Video 1 goes at 12:30, video 2 at 18:30, video 3 at 21:00 (Europe/Paris, same day). First check `getScheduledPosts` for the day: if a slot is already taken (e.g. 21:00 on 2026-12-12 holds the comeback video), skip making the video for that slot and say so. `info` (JSON string):
+## 5. Schedule (Buffer MCP; since 2026-12-22)
+Publishing now goes through **Buffer** (organization "My organization" `6b2a3ae9700e8107b89ce3d3`). Video 1 goes at 12:30, video 2 at 18:30, video 3 at 21:00 (Europe/Paris, same day).
+- Channels: Instagram `mark2_ai` = `6b2a3bba01be4a856cae1c40`, TikTok `getmark2.app` = `6b2a3c4101be4a856cae273c`, YouTube `Mark II ™` = `6b2a3c8001be4a856cae2e72`.
+- First check `list_posts` (dueAt = that day, status scheduled/sent) AND Metricool `getScheduledPosts` for the day: if a slot is already taken, skip making the video for that slot and say so.
+- `upload_asset` with `url` = the release `video_url` (one upload per video, reuse the asset id on the 3 channels).
+- `create_post` once per channel, `schedulingType: "automatic"`, `mode: "customScheduled"`, `dueAt: "YYYY-MM-DDT12:30:00+01:00"`, `text` = caption, `assets: [{"video": {"id": "<asset id>"}}]`, and metadata:
+  - Instagram: `{"instagram": {"type": "reel", "shouldShareToFeed": true, "isAiGenerated": true}}`
+  - TikTok: `{"tiktok": {"title": "<short title>", "isAiGenerated": true}}`
+  - YouTube: `{"youtube": {"type": "short", "title": "<Title Case title> #shorts", "categoryId": "27", "privacy": "public", "madeForKids": false}}`
+- **Buffer allows only 1 YouTube post per day** on this account. Put video 1 on YouTube through Buffer; for the other videos, schedule YouTube only through Metricool (blogId `8735876`, `providers: [{"network": "youtube"}]`, only `youtubeData`, format below).
+- Buffer free plan: max 10 scheduled posts at a time.
+
+### Metricool (YouTube fallback only) — `createScheduledPost` with blogId `8735876`, `info` (JSON string):
 ```
 {"autoPublish": true, "draft": false, "descendants": [], "firstCommentText": "", "hasNotReadNotes": false,
  "media": ["<video_url>"], "videoThumbnailUrl": "<cover_url>", "mediaAltText": [], "shortener": false,
@@ -61,5 +72,5 @@ Each daily run makes 3 new videos (2 regular ones + 1 "F-bomb lock-in" speech, s
 - If the thumbnail is rejected, retry without it.
 
 ## 6. Finish
-- In `status/<id>.json`, set `"published": true`, add the Metricool post id, then commit.
+- In `status/<id>.json`, set `"published": true`, add the Buffer post ids (`buffer_post_ids`) and any Metricool post id, then commit.
 - Final message (in French, short): the titles, their times, credits left.
