@@ -12,7 +12,7 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - name: Install tools
@@ -28,7 +28,8 @@ jobs:
         continue-on-error: true
         run: |
           cd motion && npm ci --no-audit --no-fund && npm install --no-save --no-audit --no-fund playwright-core@1.63.0
-          command -v google-chrome && echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
+          # the light headless browser first, the runner's own Chrome if it cannot be installed
+          npx playwright-core install chromium-headless-shell || echo "CHROME_BIN=$(command -v google-chrome)" >> "$GITHUB_ENV"
       - name: Render new jobs
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
