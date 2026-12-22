@@ -1,6 +1,10 @@
-# 3D motion engine (test, waiting for Malcom's approval)
+# Motion engine
 
-- `lib.js`: shared toolbox (3D extruded text, bursts, lighting, bloom and camera effects, word-synced captions).
-- `videos/<id>/`: one hand-written film per video: `scene.js` (shots), `words.js` (word timings), `sfx.py` (sound effects). Never reuse a shot from another video.
-- `npm ci && node render.mjs <id> --still 1.2,5.5 --scale .4 --out dir` for check frames, `--from a --to b --out part.mp4` for the video (about 1.4 s per frame on 2 CPUs; run two halves in parallel).
-- Then mix the voice, music and `sfx.py` output with ffmpeg, and re-encode at about 10 Mbit/s.
+Style wanted by Malcom (2026-12-22): stick figures telling a story in ONE continuous side-view world, with the usual MARK II charter
+(yellow neon figure, dark navy, light cones, small lead-in + BIG glowing caption at the top). Reference: tiktok nutriclip.io. The 3D "ad" look was refused.
+
+- `stick.js`: toolbox (jointed figure with IK, climb/stand poses, fire, sparks, labels, captions, glow, camera). `sfxlib.py`: synthesised sounds.
+- `videos/<id>/`: one hand-written film per video (`scene.js`, `words.json`, `sfx.py`). Each film gets its own world, characters and gags: never reuse one.
+- Voice: push a job with `"stage": "voice"` and `tts`; the workflow writes `voices/<id>.mp3` and `voices/<id>.words.json`. Then `tighten.py` shortens the pauses.
+- `npm ci`, check frames with `node render.mjs <id> --fast --scale .4 --still 1.2,5.5 --out dir`, film with `--from a --to b --out part.mp4` (about 0.5 s per frame, two halves in parallel), then mix voice, music (`track.mp3` from 10 s) and `sfx.py`.
+- `lib.js` and `videos/2026-12-22-open-loop` are the refused 3D test, kept for reference only.
