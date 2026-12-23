@@ -1,6 +1,10 @@
 {
  "id": "2026-12-23-build-the-boat",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 38693
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-23-build-the-boat/2026-12-23-build-the-boat.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-23-build-the-boat/2026-12-23-build-the-boat.jpg",
+ "caption": "Nobody is sending a ship. Look at what you've got and start building. \ud83d\udef6\n\n#discipline #lockin #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 38693,
+ "published": false
 }
