@@ -1,25 +1,50 @@
 {
  "id": "2026-12-23-feeding-later",
  "language": "en",
- "rev": 1,
- "stage": "voice",
+ "rev": 2,
+ "stage": "film",
  "tts": {
   "text": "[confident] You're not lazy. [whispers] You're feeding a monster. [smirking] His name is Later. [warmly] And on Monday... he's adorable. [casual] You toss him one workout. [playful] One phone call. [laughs] He burps. [serious] By Friday... he's bigger than your couch. [exhausted] By spring... he's sitting on your whole future. [sarcastic] So you do what everyone does. You buy a planner. [deadpan] He eats the planner. [quietly] Then one night... [determined] you stop feeding him. You do the thing. [breathless] Badly. Ten minutes. [excited] He screams! He begs! [in awe] He... shrinks. [intense] He was never strong. [whispers] He only ate what you gave him. [confident] MARK II turns your goals into daily missions, with XP and levels, so Later goes hungry. [firm] Starve him today... [mocking] or work for him forever. [proud] That's why I built... MARK II.",
   "voice_id": "QAmlwgbPtjxpk7u98Qs9",
   "model_id": "eleven_v4"
  },
  "lines": [
-  {"text": "You're not lazy. You're feeding a monster."},
-  {"text": "His name is Later. And on Monday... he's adorable."},
-  {"text": "You toss him one workout. One phone call. He burps."},
-  {"text": "By Friday... he's bigger than your couch."},
-  {"text": "By spring... he's sitting on your whole future."},
-  {"text": "So you do what everyone does. You buy a planner. He eats the planner."},
-  {"text": "Then one night... you stop feeding him. You do the thing. Badly. Ten minutes."},
-  {"text": "He screams! He begs! He... shrinks."},
-  {"text": "He was never strong. He only ate what you gave him."},
-  {"text": "MARK II turns your goals into daily missions, with XP and levels, so Later goes hungry."},
-  {"text": "Starve him today... or work for him forever."},
-  {"text": "That's why I built... MARK II."}
- ]
+  {
+   "text": "You're not lazy. You're feeding a monster."
+  },
+  {
+   "text": "His name is Later. And on Monday... he's adorable."
+  },
+  {
+   "text": "You toss him one workout. One phone call. He burps."
+  },
+  {
+   "text": "By Friday... he's bigger than your couch."
+  },
+  {
+   "text": "By spring... he's sitting on your whole future."
+  },
+  {
+   "text": "So you do what everyone does. You buy a planner. He eats the planner."
+  },
+  {
+   "text": "Then one night... you stop feeding him. You do the thing. Badly. Ten minutes."
+  },
+  {
+   "text": "He screams! He begs! He... shrinks."
+  },
+  {
+   "text": "He was never strong. He only ate what you gave him."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so Later goes hungry."
+  },
+  {
+   "text": "Starve him today... or work for him forever."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ],
+ "caption": "Every \"I'll do it later\" is a meal. Stop feeding him. 👹\n\n#procrastination #discipline #motivation #selfimprovement #levelup"
 }
