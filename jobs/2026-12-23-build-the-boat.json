@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-23-build-the-boat",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[intense] The ship you're waiting for... is never FUCKING coming. [mocking] Look at you. [sarcastic] Same island. Same palm tree. [laughs] Waving at strangers. [whispers] The perfect moment? [deadpan] Sailed right past. [whispers] The lucky break? [cold] Didn't even slow down. [ominous] And the tide? Still rising. [shouting] So STOP waving! [intense] That tree isn't shade. [excited] It's WOOD. [firm] Cut it! Tie it! [shouting] Push it in the water! [whispers] Scared? [shouting] Push ANYWAY! [breathless] First wave... smacks you in the face. [laughs] Good! [excited] Now you're moving. [exhausted] Row tired. [determined] Row in the dark. [whispers] Row when nobody knows you left. [confident] MARK II turns your goals into daily missions, with XP and levels, so every stroke gets you closer. [mocking] Keep waving... [intense] or build the FUCKING boat. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "The ship you're waiting for is never fucking coming."
+  },
+  {
+   "text": "Look at you. Same island. Same palm tree. Waving at strangers."
+  },
+  {
+   "text": "The perfect moment? Sailed right past. The lucky break? Didn't even slow down."
+  },
+  {
+   "text": "And the tide? Still rising."
+  },
+  {
+   "text": "So stop waving! That tree isn't shade. It's wood."
+  },
+  {
+   "text": "Cut it. Tie it. Push it in the water. Scared? Push anyway!"
+  },
+  {
+   "text": "First wave... smacks you in the face. Good! Now you're moving."
+  },
+  {
+   "text": "Row tired. Row in the dark. Row when nobody knows you left."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every stroke gets you closer."
+  },
+  {
+   "text": "Keep waving... or build the fucking boat."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
