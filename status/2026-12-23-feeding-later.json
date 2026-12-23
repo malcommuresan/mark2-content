@@ -1,6 +1,10 @@
 {
  "id": "2026-12-23-feeding-later",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 39052
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-23-feeding-later/2026-12-23-feeding-later.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-23-feeding-later/2026-12-23-feeding-later.jpg",
+ "caption": "Every \"I'll do it later\" is a meal. Stop feeding him. \ud83d\udc79\n\n#procrastination #discipline #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 39052,
+ "published": false
 }
