@@ -1,8 +1,8 @@
 {
  "id": "2026-12-24-mood-driver",
  "language": "en",
- "rev": 1,
- "stage": "voice",
+ "rev": 2,
+ "stage": "film",
  "tts": {
   "text": "[confident] You're not lost. [whispers] You let your mood drive. [smirking] Meet Mood. [sarcastic] No license. No map. [playful] Monday... he feels great! [shouting] He FLOORS it! [curious] Tuesday... he sees a couch. [deadpan] He parks. [annoyed] Wednesday? It's raining. [laughs] He turns around. [exhausted] Now it's December... [sighs] and you're back at the start. [sarcastic] So you wait for him to feel ready. [whispers] He's asleep. [quietly] Then one morning... [determined] you grab the WHEEL. [excited] He kicks! He SCREAMS! [mocking] He wants donuts! [intense] Let him scream. [calm] From the back seat. [confident] MARK II turns your goals into daily missions, with XP and levels, so you always know the next turn. [firm] Take the wheel today... [mocking] or enjoy the ride to nowhere. [proud] That's why I built... MARK II.",
   "voice_id": "QAmlwgbPtjxpk7u98Qs9",
@@ -48,5 +48,6 @@
   {
    "text": "That's why I built... MARK II."
   }
- ]
+ ],
+ "caption": "Your mood never had a license. Put him in the back seat. 🚗\n\n#discipline #motivation #selfimprovement #habits #levelup"
 }

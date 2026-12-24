@@ -29,11 +29,11 @@ export class Stage {
 export const L = { torso: 98, uarm: 60, farm: 58, thigh: 78, shin: 78, head: 36, w: 25 };
 export function ik(ax, ay, bx, by, l1, l2, bend) { let dx = bx - ax, dy = by - ay, d = Math.hypot(dx, dy) || .001; const m = (l1 + l2) * .999; if (d > m) { dx *= m / d; dy *= m / d; bx = ax + dx; by = ay + dy; d = m; } const a = Math.acos(cl((l1 * l1 + d * d - l2 * l2) / (2 * l1 * d), -1, 1)), t = Math.atan2(dy, dx) + a * bend; return [[ax, ay], [ax + Math.cos(t) * l1, ay + Math.sin(t) * l1], [bx, by]]; }
 const poly = (c, p) => { c.beginPath(); p.forEach(([x, y], i) => i ? c.lineTo(x, y) : c.moveTo(x, y)); };
-// P: {hx,hy hip, lean (radians, + = forward), dir 1|-1, hands[2], feet[2], head:[dx,dy], tilt, eye:'open'|'flat'|'shut'|'wide'|'glad', mouth:0..1, elbow, knee}
+// P: {hx,hy hip, lean (radians, + = forward), dir 1|-1, hands[2], feet[2], head:[dx,dy], tilt, eye:'open'|'flat'|'shut'|'wide'|'glad', mouth:0..1, elbow (number or [near, far]), knee}
 // style: {col, glow, a, char 0..1}. index 0 = near limb, 1 = far limb. `props(c, joints, phase)` draws accessories, phase 'behind'|'front'
 export function figure(S, P, { col = C.yel, glow = .5, a = 1, w = L.w, props } = {}) {
   const d = P.dir || 1, ln = P.lean || 0, sx = P.hx + Math.sin(ln) * L.torso * d, sy = P.hy - Math.cos(ln) * L.torso, nx = sx + Math.sin(ln * 1.3) * 14 * d, hx = nx + (P.head?.[0] || 0) * d + 4 * d, hy = sy - L.head * 1.12 + (P.head?.[1] || 0);
-  const arm = i => ik(sx, sy + 10, ...P.hands[i], L.uarm, L.farm, (P.elbow ?? 1) * d), leg = i => ik(P.hx, P.hy, ...P.feet[i], L.thigh, L.shin, -(P.knee ?? 1) * d);
+  const arm = i => ik(sx, sy + 10, ...P.hands[i], L.uarm, L.farm, (P.elbow?.[i] ?? P.elbow ?? 1) * d), leg = i => ik(P.hx, P.hy, ...P.feet[i], L.thigh, L.shin, -(P.knee ?? 1) * d);
   const J = { sh: [sx, sy], head: [hx, hy], hip: [P.hx, P.hy], arm: [arm(0), arm(1)], leg: [leg(0), leg(1)], d }, far = mixc(col, '#05080f', .42);
   const paint = c => {
     c.save(); c.globalAlpha *= a; c.lineCap = c.lineJoin = 'round';
