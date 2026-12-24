@@ -1,6 +1,10 @@
 {
  "id": "2026-12-24-old-you",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 38358
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-24-old-you/2026-12-24-old-you.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-24-old-you/2026-12-24-old-you.jpg",
+ "caption": "The old you wants his life back. Turn around and chase him. \ud83d\udc5f\n\n#discipline #lockin #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 38054,
+ "published": false
 }
