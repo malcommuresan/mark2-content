@@ -1,6 +1,10 @@
 {
  "id": "2026-12-24-mood-driver",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 38693
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-24-mood-driver/2026-12-24-mood-driver.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-24-mood-driver/2026-12-24-mood-driver.jpg",
+ "caption": "Your mood never had a license. Put him in the back seat. \ud83d\ude97\n\n#discipline #motivation #selfimprovement #habits #levelup",
+ "elevenlabs_credits_left": 38358,
+ "published": false
 }
