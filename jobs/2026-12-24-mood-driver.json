@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-24-mood-driver",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[confident] You're not lost. [whispers] You let your mood drive. [smirking] Meet Mood. [sarcastic] No license. No map. [playful] Monday... he feels great! [shouting] He FLOORS it! [curious] Tuesday... he sees a couch. [deadpan] He parks. [annoyed] Wednesday? It's raining. [laughs] He turns around. [exhausted] Now it's December... [sighs] and you're back at the start. [sarcastic] So you wait for him to feel ready. [whispers] He's asleep. [quietly] Then one morning... [determined] you grab the WHEEL. [excited] He kicks! He SCREAMS! [mocking] He wants donuts! [intense] Let him scream. [calm] From the back seat. [confident] MARK II turns your goals into daily missions, with XP and levels, so you always know the next turn. [firm] Take the wheel today... [mocking] or enjoy the ride to nowhere. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "You're not lost. You let your mood drive."
+  },
+  {
+   "text": "Meet Mood. No license. No map."
+  },
+  {
+   "text": "Monday... he feels great! He floors it!"
+  },
+  {
+   "text": "Tuesday... he sees a couch. He parks."
+  },
+  {
+   "text": "Wednesday? It's raining. He turns around."
+  },
+  {
+   "text": "Now it's December... and you're back at the start."
+  },
+  {
+   "text": "So you wait for him to feel ready. He's asleep."
+  },
+  {
+   "text": "Then one morning... you grab the wheel."
+  },
+  {
+   "text": "He kicks! He screams! He wants donuts!"
+  },
+  {
+   "text": "Let him scream. From the back seat."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you always know the next turn."
+  },
+  {
+   "text": "Take the wheel today... or enjoy the ride to nowhere."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
