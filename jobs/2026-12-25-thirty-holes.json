@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-25-thirty-holes",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[confident] You start everything... [smirking] and finish NOTHING. [serious] Two of you. Same field. Same shovel. [whispers] The gold? Thirty feet down. [excited] Starter you digs one foot! [bored] Gets bored. [excited] NEW hole! [playful] The gym hole. [sarcastic] The guitar hole. [laughs] The podcast hole. [calm] Stubborn you? [deadpan] One hole. One foot a day. [exhausted] Day ten... rock. [sighs] Day twenty... water. [whispers] From up there, it looks like he quit. [intense] Day thirty... [in awe] GOLD. [serious] Now look up. [mocking] Thirty holes. One foot each. [whispers] The SAME thirty feet. [intense] He did all the work... [cold] and got none of the gold. [confident] MARK II turns your goals into daily missions, with XP and levels, so you keep digging the same hole. [firm] Pick one hole today... [mocking] or stay a beginner forever. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "You start everything... and finish nothing."
+  },
+  {
+   "text": "Two of you. Same field. Same shovel. The gold? Thirty feet down."
+  },
+  {
+   "text": "Starter you digs one foot. Gets bored. New hole!"
+  },
+  {
+   "text": "The gym hole. The guitar hole. The podcast hole."
+  },
+  {
+   "text": "Stubborn you? One hole. One foot a day."
+  },
+  {
+   "text": "Day ten... rock. Day twenty... water. From up there, it looks like he quit."
+  },
+  {
+   "text": "Day thirty... gold."
+  },
+  {
+   "text": "Now look up. Thirty holes. One foot each. The same thirty feet."
+  },
+  {
+   "text": "He did all the work... and got none of the gold."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you keep digging the same hole."
+  },
+  {
+   "text": "Pick one hole today... or stay a beginner forever."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
