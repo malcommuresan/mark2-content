@@ -1,6 +1,10 @@
 {
  "id": "2026-12-25-get-up",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 37317
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-25-get-up/2026-12-25-get-up.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-25-get-up/2026-12-25-get-up.jpg",
+ "caption": "Comfort is undefeated because nobody gets back up. Be the first. \ud83e\udd4a\n\n#discipline #lockin #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 37317,
+ "published": false
 }
