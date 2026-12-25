@@ -1,0 +1,43 @@
+{
+ "id": "2026-12-25-get-up",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[whispers] Get up. [intense] You're losing... to a FUCKING pillow. [mocking] Nobody hit you. [sarcastic] Comfort just... tucked you in. [shouting] ONE! [sleepy] Five more minutes. [shouting] FOUR! [yawns] Maybe next week. [shouting] SEVEN! [whispers] Where did the year go? [cold] Look at your corner. [deadpan] Empty. [whispers] Nobody's coming to pick you up. [determined] So get on one knee. [exhausted] Ugly. Shaking. [shouting] EIGHT! [breathless] Grab the rope. [shouting] NINE! STAND! [intense] Now hit back. [firm] Alarm? [shouting] JAB! [firm] Phone? [shouting] RIGHT HAND! [mocking] That soft little voice saying tomorrow? [shouting] UPPERCUT! [laughs] Look at that... [in awe] he was full of feathers. [confident] MARK II turns your goals into daily missions, with XP and levels, so you win a round every single day. [whispers] Stay down where it's soft... [shouting] or fight for your FUCKING life! [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "Get up. You're losing to a fucking pillow."
+  },
+  {
+   "text": "Nobody hit you. Comfort just tucked you in."
+  },
+  {
+   "text": "One! Five more minutes. Four! Maybe next week. Seven! Where did the year go?"
+  },
+  {
+   "text": "Look at your corner. Empty. Nobody's coming to pick you up."
+  },
+  {
+   "text": "So get on one knee. Ugly. Shaking. Eight! Grab the rope. Nine! Stand!"
+  },
+  {
+   "text": "Now hit back. Alarm? Jab. Phone? Right hand. That soft little voice saying tomorrow? Uppercut!"
+  },
+  {
+   "text": "Look at that... he was full of feathers."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you win a round every single day."
+  },
+  {
+   "text": "Stay down where it's soft... or fight for your fucking life."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
