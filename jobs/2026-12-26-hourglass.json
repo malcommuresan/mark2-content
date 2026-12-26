@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-26-hourglass",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[whispers] Wake up. [intense] That's not a beach... it's a FUCKING hourglass! [cold] Every grain is a day. [deadpan] You're lying on the ones you wasted. [ominous] Ankles. [mocking] You scroll. [ominous] Waist. [sarcastic] You plan. [whispers] Neck... [laughs] you promise. [cold] Nobody's digging you out. [whispers] Nobody can even hear you. [shouting] So MOVE! [firm] One hand. [exhausted] Then the other. [disgusted] Spit out the sand! [determined] Now stand on it. [intense] All those wasted days? [shouting] That's your LADDER! CLIMB! [breathless] Now hit the glass. [exhausted] Tired? [shouting] HIT IT! [whispers] Scared? [shouting] HIT IT! AGAIN! [in awe] It cracks... [excited] it BREAKS! [confident] MARK II turns your goals into daily missions, with XP and levels, so every single grain finally counts. [whispers] Get out tonight... [shouting] or get FUCKING buried! [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "Wake up. That's not a beach... it's a fucking hourglass."
+  },
+  {
+   "text": "Every grain is a day. You're lying on the ones you wasted."
+  },
+  {
+   "text": "Ankles. You scroll. Waist. You plan. Neck... you promise."
+  },
+  {
+   "text": "Nobody's digging you out. Nobody can even hear you."
+  },
+  {
+   "text": "So move! One hand. Then the other. Spit out the sand!"
+  },
+  {
+   "text": "Now stand on it. All those wasted days? That's your ladder! Climb!"
+  },
+  {
+   "text": "Now hit the glass. Tired? Hit it! Scared? Hit it! Again!"
+  },
+  {
+   "text": "It cracks... it breaks!"
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every single grain finally counts."
+  },
+  {
+   "text": "Get out tonight... or get fucking buried."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
