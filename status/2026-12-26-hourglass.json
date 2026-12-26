@@ -1,6 +1,10 @@
 {
  "id": "2026-12-26-hourglass",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 36914
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-26-hourglass/2026-12-26-hourglass.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-26-hourglass/2026-12-26-hourglass.jpg",
+ "caption": "You're not relaxing. You're sinking. Climb out tonight. \u23f3\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 36547,
+ "published": false
 }
