@@ -1,0 +1,52 @@
+{
+ "id": "2026-12-26-one-plate",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[confident] You dropped ONE plate... [laughs] so you smashed all THIRTY. [serious] Two of you. Thirty plates. Thirty days. [smirking] Flawless you? Perfect balance. [impressed] Day five. Day eight. [gasps] Day nine... [deadpan] one skipped workout. [whispers] One plate gone. Twenty-nine left. [curious] So what does he do? [shouting] He smashes them ALL! [mocking] I'll restart in January! [excited] January! [deadpan] Slip. Smash. [exhausted] March. [sighs] Slip. Smash. [warmly] Messy you drops one too. [whispers] He looks at it... [determined] and steps OVER it. [laughs] Soup in his hair. [annoyed] Drops another. [firm] Keeps walking. [in awe] Day thirty... he reaches the table. [proud] Twenty-six plates. [sarcastic] Flawless you? [whispers] Still in the kitchen. [cold] Zero. [confident] MARK II turns your goals into daily missions, with XP and levels, so one bad day never kills the stack. [firm] Step over it today... [mocking] or sweep the floor forever. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "You dropped one plate... so you smashed all thirty."
+  },
+  {
+   "text": "Two of you. Thirty plates. Thirty days."
+  },
+  {
+   "text": "Flawless you? Perfect balance. Day five. Day eight. Day nine... one skipped workout."
+  },
+  {
+   "text": "One plate gone. Twenty-nine left. So what does he do?"
+  },
+  {
+   "text": "He smashes them all! I'll restart in January!"
+  },
+  {
+   "text": "January. Slip. Smash. March. Slip. Smash."
+  },
+  {
+   "text": "Messy you drops one too. He looks at it... and steps over it."
+  },
+  {
+   "text": "Soup in his hair. Drops another. Keeps walking."
+  },
+  {
+   "text": "Day thirty... he reaches the table. Twenty-six plates."
+  },
+  {
+   "text": "Flawless you? Still in the kitchen. Zero."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so one bad day never kills the stack."
+  },
+  {
+   "text": "Step over it today... or sweep the floor forever."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
