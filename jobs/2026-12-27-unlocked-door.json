@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-27-unlocked-door",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[whispers] That cell door... [intense] isn't FUCKING locked! [cold] It never was. [deadpan] Same bunk. Same ceiling. [mocking] Same promise, scratched in the wall every January. [sarcastic] You're waiting for a key? [whispers] Listen... nobody's coming. [ominous] And the guard? Look closer. [laughs] That's YOU... in a bigger hat. [shouting] So GET UP! PUSH IT! [in awe] See? It just... opens. [calm] Now walk. [mocking] They'll laugh at you. [cold] From inside their cells. [shouting] ALARM? RUN! [whispers] Scared? [shouting] RUN! [breathless] Out of breath? [laughs] Good. [intense] That's freedom! [determined] Now the wall. [smirking] You've carried heavier excuses. [shouting] CLIMB! [confident] MARK II turns your goals into daily missions, with XP and levels, so every day takes you further from that cell. [whispers] Break out tonight... [shouting] or rot in there with the door wide FUCKING open! [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "That cell door... isn't fucking locked. It never was."
+  },
+  {
+   "text": "Same bunk. Same ceiling. Same promise, scratched in the wall every January."
+  },
+  {
+   "text": "You're waiting for a key? Listen... nobody's coming."
+  },
+  {
+   "text": "And the guard? Look closer. That's you... in a bigger hat."
+  },
+  {
+   "text": "So get up! Push it! See? It just... opens."
+  },
+  {
+   "text": "Now walk. They'll laugh at you. From inside their cells."
+  },
+  {
+   "text": "Alarm? Run! Scared? Run! Out of breath? Good. That's freedom."
+  },
+  {
+   "text": "Now the wall. You've carried heavier excuses. Climb!"
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every day takes you further from that cell."
+  },
+  {
+   "text": "Break out tonight... or rot in there with the door wide fucking open."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
