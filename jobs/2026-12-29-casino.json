@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-29-casino",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[cold] You're a gambling addict. [intense] You bet days... not FUCKING money! [deadpan] Look at the table. Monday? You bet it on the couch. [cold] Gone. [mocking] Your best years? All in... on someday. [cold] Gone. [ominous] And the dealer smiles. His name is Comfort. [whispers] He's never lost a hand. [sarcastic] Free drinks. Soft chair. No clocks on the walls. [intense] You think that's an ACCIDENT? [firm] Count your chips. Go on. Count them. [whispers] You don't know how many are left. Nobody does. [shouting] So stand UP! [mocking] One more hand? [shouting] NO! [whispers] Just tonight? [shouting] NO! FLIP THE TABLE! Take your days BACK! [confident] MARK II turns your goals into daily missions, with XP and levels, so every day you bet... you bet on yourself. [whispers] Walk out tonight... [shouting] or let the house take every FUCKING thing! [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "You're a gambling addict. You bet days... not fucking money!"
+  },
+  {
+   "text": "Look at the table. Monday? You bet it on the couch. Gone."
+  },
+  {
+   "text": "Your best years? All in... on someday. Gone."
+  },
+  {
+   "text": "And the dealer smiles. His name is Comfort. He's never lost a hand."
+  },
+  {
+   "text": "Free drinks. Soft chair. No clocks on the walls. You think that's an accident?"
+  },
+  {
+   "text": "Count your chips. Go on. Count them. You don't know how many are left. Nobody does."
+  },
+  {
+   "text": "So stand up! One more hand? No! Just tonight? No!"
+  },
+  {
+   "text": "Flip the table! Take your days back!"
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every day you bet... you bet on yourself."
+  },
+  {
+   "text": "Walk out tonight... or let the house take every fucking thing!"
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}

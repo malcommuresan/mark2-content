@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-30-midnight",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[cold] Midnight is not going to FUCKING save you! [mocking] Look at you. Party hat. Champagne. Staring up at a clock. [sarcastic] Waiting for two needles to touch... and turn you into somebody else. [deadpan] Last year? Same clock. Same hat. [laughs] Same you by January fourth. [whispers] It's not magic. [firm] It's a machine. [ominous] And you've never looked inside. [shouting] So climb IN! [nervous] Dark. Loud. Gears bigger than you. [firm] That one's called sleep. That one's called training. [sarcastic] That one's called shut up and do it. [shouting] PUSH! [exhausted] It won't move. [shouting] PUSH! [breathless] It hurts. [shouting] PUSH! [whispers] Tick. [in awe] Hear that? [proud] That was YOU! [confident] MARK II turns your goals into daily missions, with XP and levels, so any day can be day one. [firm] Start before midnight... [shouting] or toast to the same FUCKING year again! [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "Midnight is not going to fucking save you!"
+  },
+  {
+   "text": "Look at you. Party hat. Champagne. Staring up at a clock."
+  },
+  {
+   "text": "Waiting for two needles to touch... and turn you into somebody else."
+  },
+  {
+   "text": "Last year? Same clock. Same hat. Same you by January fourth."
+  },
+  {
+   "text": "It's not magic. It's a machine. And you've never looked inside."
+  },
+  {
+   "text": "So climb in! Dark. Loud. Gears bigger than you."
+  },
+  {
+   "text": "That one's called sleep. That one's called training. That one's called shut up and do it."
+  },
+  {
+   "text": "Push! It won't move. Push! It hurts. Push!"
+  },
+  {
+   "text": "Tick. Hear that? That was you!"
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so any day can be day one."
+  },
+  {
+   "text": "Start before midnight... or toast to the same fucking year again!"
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}

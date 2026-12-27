@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-30-museum",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[whispers] There's a museum of everything you never did. [sarcastic] Tickets are free. [deadpan] Room one. The guitar. Played twice. [mocking] Please don't touch. [deadpan] Room two. The business. It's a napkin. [sighs] It was a really good napkin. [sarcastic] Room three. The body you promised. [laughs] Still in the box. [ominous] And look who's giving the tour. [cold] You. Thirty years older. [whispers] He knows every piece by heart. [serious] He stops at the last room. It's empty. [whispers] The sign says... this year. [intense] He looks at you. [firm] And he hands you a hammer. [shouting] SMASH IT! Take the guitar! Take the napkin! [excited] Alarms? LET THEM RING! [confident] MARK II turns your goals into daily missions, with XP and levels, so nothing you want ends up behind glass. [firm] Steal your life back tonight... [sarcastic] or buy a ticket every December. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "There's a museum of everything you never did. Tickets are free."
+  },
+  {
+   "text": "Room one. The guitar. Played twice. Please don't touch."
+  },
+  {
+   "text": "Room two. The business. It's a napkin. It was a really good napkin."
+  },
+  {
+   "text": "Room three. The body you promised. Still in the box."
+  },
+  {
+   "text": "And look who's giving the tour. You. Thirty years older. He knows every piece by heart."
+  },
+  {
+   "text": "He stops at the last room. It's empty. The sign says... this year."
+  },
+  {
+   "text": "He looks at you. And he hands you a hammer."
+  },
+  {
+   "text": "Smash it! Take the guitar! Take the napkin! Alarms? Let them ring!"
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so nothing you want ends up behind glass."
+  },
+  {
+   "text": "Steal your life back tonight... or buy a ticket every December."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
