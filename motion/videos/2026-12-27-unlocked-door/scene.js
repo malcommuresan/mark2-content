@@ -150,6 +150,7 @@ const phoneOn = t => { if (t < tEnd - .3) return; const y = gh(PX) + 14; F.phone
 function party(t) { if (t < tEnd - .3) return; const l = t - tM2, s = eo(seg(t, tEnd - .1, tM2 - .08), 1.6), who = [[0, PX + 326, -1, 1], [1, PX + 436, -1, 2], [-1, PX - 344, 1, 0]]; for (const [i, x, d, n] of who) { const X = x - d * (1 - s) * 760, k = back(seg(l, n * .07, .25 + n * .07), 1.6), j = l > .1 ? 26 * Math.abs(Math.sin(l * 7 + n)) : 0, y = gh(X); let P; if (s < 1) P = walk(X, d, { y, SL: 200, lean: .24 }); else P = land(X, d, y - j, { h: [[lerp(30, 84, k), lerp(-134, -330, k)], [lerp(-30, -76, k), lerp(-134, -332, k)]], mouth: l > 0 ? .7 : 0 }); P.eye = 'glad'; if (i < 0) { cone(S, X, y + 8, C.yel, .18, 230, 820); hero(P, t); } else inmate(i, P, { free: 1, glow: .7 }); } rat(PX - 190, gh(PX - 190) - (l > 0 ? 20 * Math.abs(Math.sin(l * 9)) : 0) + 14, t, { up: 1, d: -1, s: 1 }); if (l > 0 && l < 1.8) S.emit(z => { for (let i = 0; i < 60; i++) { const sd = i % 2 ? 1 : -1, a = -Math.PI / 2 - sd * (.1 + .5 * hash(i, 80)), v = 620 + 700 * hash(i, 81), k = 1 - Math.exp(-2.4 * l); z.save(); z.translate(PX + sd * 380 + Math.cos(a) * v * k * .6, gh(PX) - 60 + Math.sin(a) * v * k * .95 + 330 * l * l); z.rotate(l * 7 + i); z.globalAlpha *= 1 - seg(l, 1.3, 1.8); z.fillStyle = [C.yel, C.cya, C.ora, '#ff7ac0'][i % 4]; z.fillRect(-9, -5, 18, 10); z.restore(); } }, .5); }
 // ---------- camera ----------
 const zk = (a, b, k) => Math.exp(lerp(Math.log(a), Math.log(b), k));
+const camRun = t => { const KK = [[tLd, WX + 680]]; TC.forEach((c, i) => KK.push([c - .15, 6230 + i * 520 - 10], [c + .15, 6230 + i * 520 + 14])); KK.push([tFar - .1, HILL + 60]); return keys(KK, t, ss); }; // stops on every card so it can be read
 const shots = [
   [0, 0, t => { const k = eio(seg(t, tIs - .1, tLk + .05)); return gy(lerp(716, 985, k), zk(1.34 + .05 * t, 2.5 + .12 * seg(t, tLk, tBk), k), lerp(1390, 1130, k), .012 * Math.sin(t * 1.5), lerp(0, -300, k)); }],
   [tBk, .5, t => gy(350, 1.42 + .05 * seg(t, tBk, tCe), 1250, 0, -90)],
@@ -166,7 +167,7 @@ const shots = [
   [tWl + .05, .6, t => gy(lerp(4900, 4950, seg(t, tWl, tCli)), .75 + .02 * seg(t, tCa, tTh), 1490, 0, 0)],
   [tCli - .02, .4, t => { const u = seg(t, tCli, tTop); return gy(WX - 40, .92, 1330, 0, lerp(0, -WH, eio(u))); }],
   [tJp, .4, t => { const u = seg(t, tJp, tLd); return gy(lerp(WX + 180, WX + 680, u), .84, lerp(1200, 1400, u), 0, lerp(-WH, 0, ei(u, 1.6))); }],
-  [tLd, .3, t => gy(runX(t) + 120, .92, 1390, 0, 0)],
+  [tLd, .3, t => gy(camRun(t), .92, 1390, 0, 0)],
   [tFar - .1, .8, t => gy(6750, .139 - .003 * seg(t, tFar, tBr), 1400, 0, 0)],
   [tBr - .02, .75, t => gy(790, 1.12, 1380, 0, 0)],
   [tRot, .5, t => { const k = eio(seg(t, tWide - .15, tF2 + .1)); return gy(lerp(500, 760, k), zk(1.55, 1.08, k), lerp(1330, 1380, k), 0, 0); }],
