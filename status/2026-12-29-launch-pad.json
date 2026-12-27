@@ -4,7 +4,13 @@
  "stage": "film",
  "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-29-launch-pad/2026-12-29-launch-pad.mp4",
  "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-29-launch-pad/2026-12-29-launch-pad.jpg",
- "caption": "You didn't fail. You ejected one day too early. \ud83d\ude80\n\n#discipline #consistency #motivation #selfimprovement #levelup",
+ "caption": "You didn't fail. You ejected one day too early. 🚀\n\n#discipline #consistency #motivation #selfimprovement #levelup",
  "elevenlabs_credits_left": 33529,
- "published": false
+ "published": true,
+ "slot": "2026-12-29 12:30",
+ "buffer_post_ids": {
+  "instagram": "6b3158a265381f754b4fd802",
+  "tiktok": "6b3158a37b4f623d928cfb3d",
+  "youtube": "6b3158a3463a1e3678803e33"
+ }
 }

@@ -4,7 +4,14 @@
  "stage": "film",
  "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-29-casino/2026-12-29-casino.mp4",
  "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-29-casino/2026-12-29-casino.jpg",
- "caption": "The house never runs out of chairs. You run out of days. Walk out. \ud83c\udfb0\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "caption": "The house never runs out of chairs. You run out of days. Walk out. 🎰\n\n#lockin #discipline #motivation #selfimprovement #levelup",
  "elevenlabs_credits_left": 33529,
- "published": false
+ "published": true,
+ "slot": "2026-12-29 18:30",
+ "buffer_post_ids": {
+  "instagram": "6b3158a34276e63d63a563e7",
+  "tiktok": "6b3158a4cd21efd262ae86fa"
+ },
+ "metricool_post_id": 488588669,
+ "note": "YouTube via Metricool (Buffer YouTube limit: 1/day)"
 }
