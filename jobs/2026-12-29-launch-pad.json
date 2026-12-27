@@ -1,8 +1,8 @@
 {
  "id": "2026-12-29-launch-pad",
  "language": "en",
- "rev": 1,
- "stage": "voice",
+ "rev": 2,
+ "stage": "film",
  "tts": {
   "text": "[cold] You always quit... [intense] right before it gets EASY! [serious] The moon rocket burned most of its fuel in under three minutes. [whispers] Just to leave. [confident] Two of you. Two rockets. Same moon. [excited] Day one! FIRE! NOISE! [shouting] EVERYTHING SHAKES! [nervous] Day four. Comfy you checks the gauge. Half the tank... gone. [mocking] And he can still see his couch. [annoyed] This isn't working! [deadpan] He ejects. [laughs] Home by dinner. [firm] Stubborn you? Same shaking. Same fear. [determined] He holds on. [exhausted] Day ten. It hurts. [breathless] Day twenty. It hurts less. [whispers] Then... silence. [in awe] No weight. No fight. He's flying... and the engine's barely on. [confident] MARK II turns your goals into daily missions, with XP and levels, so you never run out of fuel for the hard part. [firm] Hold on through the shaking... [sarcastic] or keep crashing on that couch. [proud] That's why I built... MARK II.",
   "voice_id": "QAmlwgbPtjxpk7u98Qs9",
@@ -45,5 +45,6 @@
   {
    "text": "That's why I built... MARK II."
   }
- ]
+ ],
+ "caption": "You didn't fail. You ejected one day too early. 🚀\n\n#discipline #consistency #motivation #selfimprovement #levelup"
 }
