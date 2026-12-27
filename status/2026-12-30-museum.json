@@ -4,7 +4,10 @@
  "stage": "film",
  "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-30-museum/2026-12-30-museum.mp4",
  "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-30-museum/2026-12-30-museum.jpg",
- "caption": "Everything you never did is waiting behind glass. Bring a hammer. \ud83d\udd28\n\n#discipline #motivation #selfimprovement #levelup #nevertoolate",
+ "caption": "Everything you never did is waiting behind glass. Bring a hammer. 🔨\n\n#discipline #motivation #selfimprovement #levelup #nevertoolate",
  "elevenlabs_credits_left": 33529,
- "published": false
+ "published": true,
+ "slot": "2026-12-30 12:30",
+ "metricool_post_id": 488605241,
+ "note": "All networks via Metricool (Buffer free plan: 10 scheduled posts max)"
 }
