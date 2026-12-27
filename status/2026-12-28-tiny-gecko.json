@@ -1,6 +1,10 @@
 {
  "id": "2026-12-28-tiny-gecko",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 35397
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-28-tiny-gecko/2026-12-28-tiny-gecko.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-28-tiny-gecko/2026-12-28-tiny-gecko.jpg",
+ "caption": "Your fear is 4 cm tall. It just has a good lamp. Walk in. \ud83e\udd8e\n\n#lockin #fear #discipline #motivation #levelup",
+ "elevenlabs_credits_left": 33529,
+ "published": false
 }
