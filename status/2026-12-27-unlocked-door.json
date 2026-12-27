@@ -1,6 +1,10 @@
 {
  "id": "2026-12-27-unlocked-door",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 36169
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-27-unlocked-door/2026-12-27-unlocked-door.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-27-unlocked-door/2026-12-27-unlocked-door.jpg",
+ "caption": "The door was never locked. Get up and push. \ud83d\udd13\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 35791,
+ "published": false
 }
