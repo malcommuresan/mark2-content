@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-27-being-fished",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[whispers] You're not scrolling... [intense] you're being FISHED! [serious] Three of you dive for the same treasure. [deadpan] Bored you sees something shiny. [excited] One funny video! [shouting] GULP! [deadpan] Gone. [smirking] Smart you knows it's a trap. [mocking] He'll just check one thing... [laughs] Gone. [suspicious] And up on the boat? [sarcastic] Somebody's selling your evenings... by the pound. [calm] Focused you gets tempted too. [whispers] A like. [excited] A sale! [nervous] His ex... [exhausted] He wants it. [determined] He keeps swimming. [curious] Then he stops staring at the bait... [ominous] and follows the line. [intense] He grabs it. [shouting] He PULLS! SPLASH! [laughs] Who's the fish now? [confident] MARK II turns your goals into daily missions, with XP and levels, so you finally get hooked on your own life. [firm] Cut the line tonight... [sarcastic] or stay on the menu. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "You're not scrolling... you're being fished."
+  },
+  {
+   "text": "Three of you dive for the same treasure."
+  },
+  {
+   "text": "Bored you sees something shiny. One funny video. Gulp! Gone."
+  },
+  {
+   "text": "Smart you knows it's a trap. He'll just check one thing... Gone."
+  },
+  {
+   "text": "And up on the boat? Somebody's selling your evenings... by the pound."
+  },
+  {
+   "text": "Focused you gets tempted too. A like. A sale. His ex."
+  },
+  {
+   "text": "He wants it. He keeps swimming."
+  },
+  {
+   "text": "Then he stops staring at the bait... and follows the line."
+  },
+  {
+   "text": "He grabs it. He pulls. Splash! Who's the fish now?"
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so you finally get hooked on your own life."
+  },
+  {
+   "text": "Cut the line tonight... or stay on the menu."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
