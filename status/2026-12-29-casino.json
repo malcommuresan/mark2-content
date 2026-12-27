@@ -1,6 +1,10 @@
 {
  "id": "2026-12-29-casino",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 34651
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-29-casino/2026-12-29-casino.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-29-casino/2026-12-29-casino.jpg",
+ "caption": "The house never runs out of chairs. You run out of days. Walk out. \ud83c\udfb0\n\n#lockin #discipline #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 33529,
+ "published": false
 }
