@@ -1,8 +1,8 @@
 {
  "id": "2026-12-28-tiny-gecko",
  "language": "en",
- "rev": 1,
- "stage": "voice",
+ "rev": 2,
+ "stage": "film",
  "tts": {
   "text": "[whispers] That monster you're running from? [intense] It's a FUCKING shadow! [ominous] Look at it. Huge. Teeth everywhere. [cold] It's been guarding your dream for years. [mocking] So you stay by the fire. You sharpen the sword. You polish the armor. [deadpan] You never go in. [shouting] ENOUGH! Pick up the torch! WALK! [firm] One step. [nervous] It roars! [firm] Ten steps. [shouting] It SCREAMS! [curious] But look... it's shrinking. [whispers] Every step you take... it gets smaller. [breathless] Knees shaking? [shouting] WALK! [nervous] Want to puke? [shouting] WALK! [whispers] Last corner. [in awe] There it is. The thing that stole five years from you... [laughs] is a gecko. [deadpan] With a lamp behind it. [confident] MARK II turns your goals into daily missions, with XP and levels, so fear gets smaller every single day. [whispers] Walk in tonight... [shouting] or spend your whole life hiding from a FUCKING gecko! [proud] That's why I built... MARK II.",
   "voice_id": "QAmlwgbPtjxpk7u98Qs9",
@@ -42,5 +42,6 @@
   {
    "text": "That's why I built... MARK II."
   }
- ]
+ ],
+ "caption": "Your fear is 4 cm tall. It just has a good lamp. Walk in. 🦎\n\n#lockin #fear #discipline #motivation #levelup"
 }
