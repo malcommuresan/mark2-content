@@ -8,6 +8,10 @@
  "elevenlabs_credits_left": 33529,
  "published": true,
  "slot": "2026-12-30 12:30",
- "metricool_post_id": 488605241,
- "note": "All networks via Metricool (Buffer free plan: 10 scheduled posts max)"
+ "metricool_post_id": 493709565,
+ "note": "Moved to Buffer on 2026-12-30: Metricool refuses every post since 2026-12-17 (account limit reached). YouTube left on Metricool, likely to fail; Buffer free plan refuses automatic YouTube posts (error seen 2026-12-30).",
+ "buffer_post_ids": {
+  "instagram": "6b34c5fa816c717eb78daa6e",
+  "tiktok": "6b34c5fbf825697b22ad29ba"
+ }
 }
