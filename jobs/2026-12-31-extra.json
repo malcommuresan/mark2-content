@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-31-extra",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[intense] You're an EXTRA... in your own FUCKING movie! [mocking] Look at you. Out of focus. Holding a sandwich. [sarcastic] The love scene? You walked behind it. [deadpan] The big fight? You hid behind a plant. [cold] And the lead role? [whispers] That chair has your name on it. [ominous] Ten years of dust. [firm] Nobody's calling you to set. [shouting] So DROP the sandwich! Walk into the LIGHT! [nervous] Forgot your lines? [shouting] SPEAK! [whispers] Hands shaking? [shouting] SPEAK! [mocking] They're staring? [laughs] Good. [intense] That's what an audience DOES! [firm] Now do your own stunts. [breathless] Fall. Fail. Get up. [shouting] ACTION! [confident] MARK II turns your goals into daily missions, with XP and levels, so every single day you've got a scene to shoot. [whispers] Take the lead tonight... [shouting] or watch the FUCKING credits roll! [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "You're an extra... in your own fucking movie!"
+  },
+  {
+   "text": "Look at you. Out of focus. Holding a sandwich."
+  },
+  {
+   "text": "The love scene? You walked behind it. The big fight? You hid behind a plant."
+  },
+  {
+   "text": "And the lead role? That chair has your name on it. Ten years of dust."
+  },
+  {
+   "text": "Nobody's calling you to set. So drop the sandwich! Walk into the light!"
+  },
+  {
+   "text": "Forgot your lines? Speak! Hands shaking? Speak! They're staring? Good. That's what an audience does!"
+  },
+  {
+   "text": "Now do your own stunts. Fall. Fail. Get up. Action!"
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so every single day you've got a scene to shoot."
+  },
+  {
+   "text": "Take the lead tonight... or watch the fucking credits roll!"
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ],
+ "caption": "That chair has had your name on it for years. Go sit in it. 🎬\n\n#lockin #maincharacter #discipline #motivation #levelup"
+}

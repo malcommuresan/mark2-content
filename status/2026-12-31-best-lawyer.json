@@ -6,5 +6,12 @@
  "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-31-best-lawyer/2026-12-31-best-lawyer.jpg",
  "caption": "Your excuses never lost a case. That's the problem. \u2696\ufe0f\n\n#discipline #noexcuses #motivation #selfimprovement #levelup",
  "elevenlabs_credits_left": 33104,
- "published": false
+ "published": true,
+ "slot": "2026-12-31 12:30",
+ "buffer_post_ids": {
+  "instagram": "6b361ad5066df54c82f951d7",
+  "tiktok": "6b361ad5066df54c82f951e6"
+ },
+ "metricool_post_id": 495779642,
+ "note": "YouTube: Buffer refused it (automatic YouTube publishing is not available on the Free plan), so it is scheduled in Metricool, where every YouTube post since 2026-12-29 failed with 'account limit reached'."
 }
