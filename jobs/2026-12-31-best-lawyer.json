@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-31-best-lawyer",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[smirking] You've got the best lawyer in the world... [cold] and he's RUINING your life! [deadpan] His name is Excuse. [serious] Monday. You're on trial for skipping the gym. [whispers] Your running shoes testify. [sarcastic] They've never been outside. [smirking] Excuse stands up. [mocking] Your Honor... it was raining! [shouting] NOT GUILTY! [serious] Wednesday. The book you never opened. [mocking] He was tired! [shouting] NOT GUILTY! [serious] Friday. The diet. [mocking] It was somebody's birthday! [laughs] NOT GUILTY! [ominous] Three hundred cases. He never lost one. [whispers] So why do you keep going home... to the same couch? [calm] Then one morning... [determined] you FIRE him. You stand up alone. [intense] Your Honor... I'm GUILTY! [whispers] Silence. [in awe] And the sentence? [firm] One mission. Every day. [confident] MARK II turns your goals into daily missions, with XP and levels, so there's nothing left to defend. [firm] Fire your lawyer today... [sarcastic] or win every case and lose your life. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "You've got the best lawyer in the world... and he's ruining your life!"
+  },
+  {
+   "text": "His name is Excuse."
+  },
+  {
+   "text": "Monday. You're on trial for skipping the gym. Your running shoes testify. They've never been outside."
+  },
+  {
+   "text": "Excuse stands up. Your Honor... it was raining! Not guilty!"
+  },
+  {
+   "text": "Wednesday. The book you never opened. He was tired! Not guilty!"
+  },
+  {
+   "text": "Friday. The diet. It was somebody's birthday! Not guilty!"
+  },
+  {
+   "text": "Three hundred cases. He never lost one. So why do you keep going home... to the same couch?"
+  },
+  {
+   "text": "Then one morning... you fire him. You stand up alone. Your Honor... I'm guilty!"
+  },
+  {
+   "text": "Silence. And the sentence? One mission. Every day."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so there's nothing left to defend."
+  },
+  {
+   "text": "Fire your lawyer today... or win every case and lose your life."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ],
+ "caption": "Your excuses never lost a case. That's the problem. ⚖️\n\n#discipline #noexcuses #motivation #selfimprovement #levelup"
+}
