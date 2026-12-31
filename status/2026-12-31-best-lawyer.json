@@ -1,6 +1,10 @@
 {
  "id": "2026-12-31-best-lawyer",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 33529
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-31-best-lawyer/2026-12-31-best-lawyer.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-31-best-lawyer/2026-12-31-best-lawyer.jpg",
+ "caption": "Your excuses never lost a case. That's the problem. \u2696\ufe0f\n\n#discipline #noexcuses #motivation #selfimprovement #levelup",
+ "elevenlabs_credits_left": 33104,
+ "published": false
 }
