@@ -1,6 +1,10 @@
 {
  "id": "2026-12-31-extra",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 32743
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-31-extra/2026-12-31-extra.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2026-12-31-extra/2026-12-31-extra.jpg",
+ "caption": "That chair has had your name on it for years. Go sit in it. \ud83c\udfac\n\n#lockin #maincharacter #discipline #motivation #levelup",
+ "elevenlabs_credits_left": 32743,
+ "published": false
 }
