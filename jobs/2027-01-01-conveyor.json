@@ -1,8 +1,8 @@
 {
  "id": "2027-01-01-conveyor",
  "language": "en",
- "rev": 1,
- "stage": "voice",
+ "rev": 2,
+ "stage": "film",
  "tts": {
   "text": "[intense] You're on a FUCKING conveyor belt... [cold] and you think you're WALKING! [mocking] Look down. Your feet aren't even moving. [deadpan] Station one. They glue the phone to your hand. [sarcastic] Station two. They bolt the couch to your back. [whispers] Station three. They install the voice... maybe tomorrow. [ominous] And at the end of the line? [cold] A box. Your size. [whispers] The label says... average. [firm] Nobody's coming to hit stop. [shouting] So turn AROUND! RUN! [breathless] Belt's faster than you? [shouting] RUN! [nervous] Everybody's staring? [laughs] Good! You're the only one MOVING! [intense] Rip off the couch! Drop the phone! [shouting] Now grab that lever... and PULL! [whispers] Silence. [in awe] Hear that? [proud] That's what a choice sounds like. [confident] MARK II turns your goals into daily missions, with XP and levels, so this time... you build YOU. [whispers] Break the machine tonight... [shouting] or get in the FUCKING box! [proud] That's why I built... MARK II.",
   "voice_id": "QAmlwgbPtjxpk7u98Qs9",
@@ -45,5 +45,6 @@
   {
    "text": "That's why I built... MARK II."
   }
- ]
+ ],
+ "caption": "Steps today: 0. The belt did the rest. Turn around. 🏭\n\n#lockin #discipline #2027 #motivation #levelup"
 }
