@@ -1,8 +1,8 @@
 {
  "id": "2027-01-01-last-stop",
  "language": "en",
- "rev": 1,
- "stage": "voice",
+ "rev": 2,
+ "stage": "film",
  "tts": {
   "text": "[cold] Everyone on this train is LYING... [smirking] including YOU! [excited] January first! The New You Express! Not ONE empty seat! [deadpan] First stop. Sore Legs. [mocking] Gym guy gets off. He'll catch the next one! [deadpan] Second stop. Free Pizza. [laughs] There goes the entire diet car. [ominous] Third stop. One Bad Day. [whispers] Nobody pushed them. The doors just... opened. [cold] February. [whispers] It's you... and a guy who fell asleep. [nervous] The lights flicker. And on the platform... your old couch. [sarcastic] Waving. [intense] You grab the handle! [exhausted] You... sit back down. [in awe] Then the tunnel ends. And the last stop... has YOUR name on it. [laughs] The sleeping guy made it too! [whispers] He wasn't motivated. [firm] He just never got OFF. [confident] MARK II turns your goals into daily missions, with XP and levels, so there's always a reason to stay on board. [firm] Stay on the train today... [sarcastic] or wave at it every January. [proud] That's why I built... MARK II.",
   "voice_id": "QAmlwgbPtjxpk7u98Qs9",
@@ -48,5 +48,6 @@
   {
    "text": "That's why I built... MARK II."
   }
- ]
+ ],
+ "caption": "300 people got on the train today. The guy who fell asleep beat 298 of them. 🚂\n\n#newyear2027 #discipline #consistency #motivation #levelup"
 }
