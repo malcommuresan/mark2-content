@@ -1,6 +1,10 @@
 {
  "id": "2027-01-01-last-stop",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 32743
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-01-last-stop/2027-01-01-last-stop.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-01-last-stop/2027-01-01-last-stop.jpg",
+ "caption": "300 people got on the train today. The guy who fell asleep beat 298 of them. \ud83d\ude82\n\n#newyear2027 #discipline #consistency #motivation #levelup",
+ "elevenlabs_credits_left": 32335,
+ "published": false
 }
