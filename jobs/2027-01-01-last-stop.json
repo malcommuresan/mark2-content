@@ -1,0 +1,52 @@
+{
+ "id": "2027-01-01-last-stop",
+ "language": "en",
+ "rev": 1,
+ "stage": "voice",
+ "tts": {
+  "text": "[cold] Everyone on this train is LYING... [smirking] including YOU! [excited] January first! The New You Express! Not ONE empty seat! [deadpan] First stop. Sore Legs. [mocking] Gym guy gets off. He'll catch the next one! [deadpan] Second stop. Free Pizza. [laughs] There goes the entire diet car. [ominous] Third stop. One Bad Day. [whispers] Nobody pushed them. The doors just... opened. [cold] February. [whispers] It's you... and a guy who fell asleep. [nervous] The lights flicker. And on the platform... your old couch. [sarcastic] Waving. [intense] You grab the handle! [exhausted] You... sit back down. [in awe] Then the tunnel ends. And the last stop... has YOUR name on it. [laughs] The sleeping guy made it too! [whispers] He wasn't motivated. [firm] He just never got OFF. [confident] MARK II turns your goals into daily missions, with XP and levels, so there's always a reason to stay on board. [firm] Stay on the train today... [sarcastic] or wave at it every January. [proud] That's why I built... MARK II.",
+  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+  "model_id": "eleven_v4"
+ },
+ "lines": [
+  {
+   "text": "Everyone on this train is lying... including you!"
+  },
+  {
+   "text": "January first! The New You Express! Not one empty seat!"
+  },
+  {
+   "text": "First stop. Sore Legs. Gym guy gets off. He'll catch the next one!"
+  },
+  {
+   "text": "Second stop. Free Pizza. There goes the entire diet car."
+  },
+  {
+   "text": "Third stop. One Bad Day. Nobody pushed them. The doors just... opened."
+  },
+  {
+   "text": "February. It's you... and a guy who fell asleep."
+  },
+  {
+   "text": "The lights flicker. And on the platform... your old couch. Waving."
+  },
+  {
+   "text": "You grab the handle! You... sit back down."
+  },
+  {
+   "text": "Then the tunnel ends. And the last stop... has your name on it."
+  },
+  {
+   "text": "The sleeping guy made it too! He wasn't motivated. He just never got off."
+  },
+  {
+   "text": "MARK II turns your goals into daily missions, with XP and levels, so there's always a reason to stay on board."
+  },
+  {
+   "text": "Stay on the train today... or wave at it every January."
+  },
+  {
+   "text": "That's why I built... MARK II."
+  }
+ ]
+}
