@@ -6,5 +6,12 @@
  "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-01-conveyor/2027-01-01-conveyor.jpg",
  "caption": "Steps today: 0. The belt did the rest. Turn around. \ud83c\udfed\n\n#lockin #discipline #2027 #motivation #levelup",
  "elevenlabs_credits_left": 31931,
- "published": false
+ "published": true,
+ "slot": "2027-01-01 18:30",
+ "buffer_post_ids": {
+  "instagram": "6b37710057624d7ef7a748d6",
+  "tiktok": "6b3771005871fb99d553fba5"
+ },
+ "metricool_post_id": 497461007,
+ "note": "YouTube via Metricool only; its YouTube posts from 2026-12-28 to 2026-12-31 failed with 'account limit reached', so this one may fail too."
 }
