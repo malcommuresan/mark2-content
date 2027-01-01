@@ -6,5 +6,12 @@
  "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-01-last-stop/2027-01-01-last-stop.jpg",
  "caption": "300 people got on the train today. The guy who fell asleep beat 298 of them. \ud83d\ude82\n\n#newyear2027 #discipline #consistency #motivation #levelup",
  "elevenlabs_credits_left": 32335,
- "published": false
+ "published": true,
+ "slot": "2027-01-01 12:30",
+ "buffer_post_ids": {
+  "instagram": "6b376dd77dc5efb27321f5cb",
+  "tiktok": "6b376dd75871fb99d552b019"
+ },
+ "metricool_post_id": 497449698,
+ "note": "YouTube: Buffer refused it again (automatic YouTube publishing is not on the Free plan), so it is scheduled in Metricool. Every Metricool YouTube post from 2026-12-28 to 2026-12-31 failed with 'account limit reached'; to be checked whether the limit resets with the new month."
 }
