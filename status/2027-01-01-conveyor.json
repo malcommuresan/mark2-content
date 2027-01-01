@@ -1,6 +1,10 @@
 {
  "id": "2027-01-01-conveyor",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 31931
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-01-conveyor/2027-01-01-conveyor.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-01-conveyor/2027-01-01-conveyor.jpg",
+ "caption": "Steps today: 0. The belt did the rest. Turn around. \ud83c\udfed\n\n#lockin #discipline #2027 #motivation #levelup",
+ "elevenlabs_credits_left": 31931,
+ "published": false
 }
