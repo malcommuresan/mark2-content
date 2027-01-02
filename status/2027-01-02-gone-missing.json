@@ -1,6 +1,10 @@
 {
  "id": "2027-01-02-gone-missing",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 31513
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-02-gone-missing/2027-01-02-gone-missing.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-02-gone-missing/2027-01-02-gone-missing.jpg",
+ "caption": "Last seen: online. Reward: 3 likes. Go missing tonight. \ud83d\udd73\ufe0f\n\n#lockin #discipline #2027 #motivation #levelup",
+ "elevenlabs_credits_left": 31110,
+ "published": false
 }
