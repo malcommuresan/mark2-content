@@ -1,6 +1,10 @@
 {
  "id": "2027-01-02-inside-job",
  "ok": true,
- "stage": "voice",
- "elevenlabs_credits_left": 31513
+ "stage": "film",
+ "video_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-02-inside-job/2027-01-02-inside-job.mp4",
+ "cover_url": "https://github.com/malcommuresan/mark2-content/releases/download/2027-01-02-inside-job/2027-01-02-inside-job.jpg",
+ "caption": "Stolen last night: 23 hours. Suspect: the guy holding the door. \ud83d\udeaa\n\n#timemanagement #procrastination #discipline #motivation #levelup",
+ "elevenlabs_credits_left": 31513,
+ "published": false
 }
