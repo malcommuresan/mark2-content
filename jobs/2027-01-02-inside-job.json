@@ -1,8 +1,8 @@
 {
  "id": "2027-01-02-inside-job",
  "language": "en",
- "rev": 1,
- "stage": "voice",
+ "rev": 2,
+ "stage": "film",
  "tts": {
   "text": "[cold] You get ROBBED every single night... [smirking] and YOU hold the door! [deadpan] The vault. Twenty-four gold bars. [firm] One for every hour of your day. [whispers] Here comes the crew. [mocking] Just Five Minutes. Tiny. Adorable. [shouting] Takes THREE bars! [sarcastic] One More Episode. [laughs] He never comes alone. [ominous] And the boss... I'll Start Tomorrow. [cold] He takes the whole SHELF. [shouting] The ALARM goes off! [deadpan] You hit snooze. [mocking] They wave goodbye. You wave BACK. [exhausted] One bar left. [sarcastic] And you tell everyone... you have no time. [whispers] Next night. Same crew. [excited] They kick in the vault... [in awe] EMPTY! [smirking] You already spent it. [proud] The gym. The book. The dream you kept postponing. [laughs] Five Minutes... is crying. [confident] MARK II turns your goals into daily missions, with XP and levels, so your best hours are gone before the thieves show up. [firm] Spend your day first... [sarcastic] or keep holding the door. [proud] That's why I built... MARK II.",
   "voice_id": "QAmlwgbPtjxpk7u98Qs9",
@@ -48,5 +48,6 @@
   {
    "text": "That's why I built... MARK II."
   }
- ]
+ ],
+ "caption": "Stolen last night: 23 hours. Suspect: the guy holding the door. 🚪\n\n#timemanagement #procrastination #discipline #motivation #levelup"
 }
